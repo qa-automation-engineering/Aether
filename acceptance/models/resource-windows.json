@@ -4,8 +4,8 @@
     1
   ],
   "jobMemoryLimitBytes": 4294967296,
-  "peakJobCommitBytes": 806998016,
-  "seconds": 35.734,
+  "peakJobCommitBytes": 812105728,
+  "seconds": 35.141,
   "timeout": false,
   "exit": 0
 }

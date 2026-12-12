@@ -10,6 +10,8 @@
 
 Распакуйте архив, откройте каталог Aether. Нужна Java 21. Пример поднимает дочерние процессы только на loopback и создаёт собственную временную БД. Запустите **java -jar distribution/aether-0.2.0.jar replay --case examples/document/reduced --mode durable**. Ожидаются COMPLETED и SATISFIED, код 0. С параметром --mode baseline ожидаются COMPLETED и VIOLATED, код 10.
 
+Готовый регрессионный тест редактора входит в [portable-regression.zip](examples/editor-model/portable-regression.zip). Пакет можно проверить отдельно от Aether.
+
 ## Полный путь пользователя
 
 1. Выполните ./aether doctor (в Windows aether.cmd doctor).

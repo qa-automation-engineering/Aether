@@ -8,4 +8,4 @@
 java --class-path target/aether-0.2.0.jar:editor.jar benchmarks/model-baseline/SequenceBaseline.java
 ```
 
-В результатах измеряется число переходов до первого наблюдения одного заранее известного дефекта. Каждая строка соответствует одному seed. Для сравнения с режимами random и coverage используйте acceptance/models/linux.json. Сторонние реализации jqwik и Filibuster в этом измерении не запускались.
+В результатах измеряется число переходов до первого наблюдения одного заранее известного дефекта. Каждая строка соответствует одному seed. Для сравнения с режимами random и coverage используйте acceptance/models/linux.json. Результаты отдельного сравнения с jqwik 1.8.5 приведены в [протоколе jqwik](../jqwik/README.md).

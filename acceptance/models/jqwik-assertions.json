@@ -1,0 +1,82 @@
+[
+  {
+    "seed": 0,
+    "tests": "1",
+    "errors": "0",
+    "failures": "1",
+    "assertion": "editor.visible-text expected=aaaa actual=b",
+    "witness": "0,7,30,7,FOUND"
+  },
+  {
+    "seed": 1,
+    "tests": "1",
+    "errors": "0",
+    "failures": "1",
+    "assertion": "editor.visible-text expected=bba actual=ba",
+    "witness": "1,2,15,11,FOUND"
+  },
+  {
+    "seed": 2,
+    "tests": "1",
+    "errors": "0",
+    "failures": "1",
+    "assertion": "editor.visible-text expected=ab actual=aa",
+    "witness": "2,8,54,10,FOUND"
+  },
+  {
+    "seed": 3,
+    "tests": "1",
+    "errors": "0",
+    "failures": "1",
+    "assertion": "editor.visible-text expected=abbb actual=abbba",
+    "witness": "3,1,11,11,FOUND"
+  },
+  {
+    "seed": 4,
+    "tests": "1",
+    "errors": "0",
+    "failures": "1",
+    "assertion": "editor.visible-text expected=aabaa actual=aabb",
+    "witness": "4,4,19,8,FOUND"
+  },
+  {
+    "seed": 5,
+    "tests": "1",
+    "errors": "0",
+    "failures": "1",
+    "assertion": "editor.visible-text expected=ba actual=b",
+    "witness": "5,3,16,6,FOUND"
+  },
+  {
+    "seed": 6,
+    "tests": "1",
+    "errors": "0",
+    "failures": "1",
+    "assertion": "editor.visible-text expected=aaabb actual=ab",
+    "witness": "6,4,26,10,FOUND"
+  },
+  {
+    "seed": 7,
+    "tests": "1",
+    "errors": "0",
+    "failures": "1",
+    "assertion": "editor.visible-text expected=aa actual=a",
+    "witness": "7,20,101,5,FOUND"
+  },
+  {
+    "seed": 8,
+    "tests": "1",
+    "errors": "0",
+    "failures": "1",
+    "assertion": "editor.visible-text expected=ab actual=aa",
+    "witness": "8,2,7,5,FOUND"
+  },
+  {
+    "seed": 9,
+    "tests": "1",
+    "errors": "0",
+    "failures": "1",
+    "assertion": "editor.visible-text expected=aab actual=aaa",
+    "witness": "9,21,132,8,FOUND"
+  }
+]

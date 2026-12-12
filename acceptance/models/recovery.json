@@ -1,0 +1,21 @@
+{
+  "checkpoint": "Aether_20261212T180711370603Z.zip",
+  "sourceRevision": "758cde6eaeeb1238fefb013ab6cd917cef5a26bf",
+  "filesVerified": 884,
+  "invalidLatestRejected": true,
+  "restoredJarDoctor": "Database OK: SQLite initial=Draft",
+  "commands": [
+    "./aether doctor",
+    "mvn -o -q verify"
+  ],
+  "exit": [
+    0,
+    0
+  ],
+  "suite": {
+    "tests": 36,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  }
+}

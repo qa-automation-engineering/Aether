@@ -1,0 +1,14 @@
+{
+  "seconds": 4.547,
+  "exit": 40,
+  "summary": {
+    "exit": 40,
+    "executed": 1,
+    "seed": 1,
+    "strategy": "guided",
+    "max": 24,
+    "inconclusive": 1,
+    "checked": 0,
+    "budgetSeconds": 1
+  }
+}
