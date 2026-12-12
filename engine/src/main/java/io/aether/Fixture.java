@@ -28,7 +28,7 @@ final class Fixture implements Scenario {
         String cp=System.getProperty("surefire.test.class.path",System.getProperty("java.class.path"));
         var builder=new ProcessBuilder(Path.of(System.getProperty("java.home"),"bin","java").toString(),
             "-Xmx192m","-XX:ActiveProcessorCount=2","-cp",cp,DocumentServer.class.getName(),db.schema,Boolean.toString(durable),marker.toString())
-            .redirectErrorStream(true).redirectOutput(runDir.resolve("server.log").toFile());
+            .redirectErrorStream(true).redirectOutput(ProcessBuilder.Redirect.DISCARD);
         builder.environment().put("AETHER_CHILD_JDBC",db.url);
         var controller=ProcessHandle.current();
         builder.environment().put("AETHER_OWNER_PID",Long.toString(controller.pid()));

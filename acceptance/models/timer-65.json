@@ -1,0 +1,26 @@
+{
+  "elapsed_s": 3900.7030000000013,
+  "checkpoints": [
+    "Aether_20261212T171413262134Z.zip",
+    "Aether_20261212T173913885967Z.zip",
+    "Aether_20261212T180413941387Z.zip"
+  ],
+  "restored": "Aether_20261212T180413941387Z.zip",
+  "gaps_s": [
+    1500.060269832611,
+    1500.0589032173157
+  ],
+  "environment": "Windows, timer started on the development tree preceding 0.2.0",
+  "additionalOldSnapshotBuild": {
+    "os": "Windows",
+    "database": "SQLite",
+    "exit": 1,
+    "affectedTests": [
+      "HttpBoundaryTest.lossBeforeForwardAndLossAfterCommitAreObservable",
+      "IntegrityTest.acceptedTransferSurvivesRestartAndRepeatedSubmission",
+      "IntegrityTest.twoCustomersCompeteForOneItem"
+    ],
+    "failure": "Windows file sharing violation while removing server.log after child shutdown",
+    "correction": "The current fixture discards child stdout/stderr and no longer creates this unused file."
+  }
+}
