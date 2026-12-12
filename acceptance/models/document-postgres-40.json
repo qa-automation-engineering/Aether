@@ -1,0 +1,371 @@
+{
+  "class": "document durability",
+  "machine": "Windows",
+  "postgresql": 16,
+  "remainingFixtureSchemas": 0,
+  "runtimeSha256": "0EE09ABB46F905002F7AA6F866193E5B11FE756DF12E787735C6504819157FF0",
+  "testSha256": "AAAFBB7D696E0D75E77113F05F87C9401DC882077EA9B657F328BD4FC5690559",
+  "recipeSha256": "51B0165F7B39DEEB31783E01C75003BCE133C5C384A1978F64CE9351CBF9EF2D",
+  "trials": [
+    {
+      "runId": "014a1429-570f-4ba7-a924-4f111dc8478d",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "19864",
+      "processAfter": "37280",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "0485ffe0-cb14-467f-959a-eb391eb7147f",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "39076",
+      "processAfter": "46392",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "1260c060-22a8-45c2-888a-67bb8d62c3e1",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "43932",
+      "processAfter": "31552",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "2ead7c1b-a343-4683-b76d-ad24b1640844",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "43600",
+      "processAfter": "42664",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "34a87097-506e-479c-ac81-b9645c833725",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "27264",
+      "processAfter": "1940",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "45fdf3d4-7c35-4e11-a93f-4c99aa7111d3",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "44888",
+      "processAfter": "48340",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "5566f7e9-23a2-4244-b636-2ea5361389ff",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "42352",
+      "processAfter": "19532",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "75606cc5-5200-4d50-a1dd-c333cbfad2c4",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "10904",
+      "processAfter": "41236",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "7b5f12a6-7885-42f9-98b7-a645e3d133b0",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "48624",
+      "processAfter": "21808",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "8b49058e-f8b3-479b-bfc4-085cc2f07b2b",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "45148",
+      "processAfter": "47616",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "a5ab9363-9e80-40ae-90f8-25f73c1183fb",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "7732",
+      "processAfter": "10852",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "acbab1fd-a59e-4e5e-970c-794d4787ac47",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "7532",
+      "processAfter": "32788",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "b1f3dc90-87d1-4e17-a8f3-20cad6395bbb",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "7028",
+      "processAfter": "19940",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "bb7ced49-494d-4d66-9745-79cedac85e4c",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "13108",
+      "processAfter": "11792",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "bcb17d97-24e3-4003-86c8-040ca9482d81",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "27816",
+      "processAfter": "45468",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "efb9b8d4-0699-43ce-a923-27267fd0956e",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "44012",
+      "processAfter": "2376",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "f1849e68-e05a-4e47-9474-55f8c09b406e",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "33132",
+      "processAfter": "43352",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "f3d41f2a-b102-40c8-bebb-288420d0c154",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "36812",
+      "processAfter": "44100",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "f56d69f1-4fd1-4067-8e55-f5d3196e4e5b",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "41936",
+      "processAfter": "47356",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "fcae6be1-5b94-497d-92b3-2a2ad8963027",
+      "mode": "baseline",
+      "verdict": "VIOLATED",
+      "processBefore": "7700",
+      "processAfter": "47860",
+      "expected": "Published",
+      "actual": "Draft"
+    },
+    {
+      "runId": "1245d87b-2c70-4e82-9606-8d4755bc9852",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "12360",
+      "processAfter": "46100",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "13b26849-2816-4868-86b7-99491fcd9810",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "28100",
+      "processAfter": "43836",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "14fe82f9-e9d4-4748-a402-be5a8baae137",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "42848",
+      "processAfter": "45208",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "2b801f33-911e-4b58-a259-269e18779fbb",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "46592",
+      "processAfter": "22032",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "3a5d8014-875b-45d4-b89d-5f25f27bbbe7",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "27748",
+      "processAfter": "9432",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "3c5aea74-918c-40d6-aa73-fc6917881c02",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "20224",
+      "processAfter": "13184",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "3e7a5f81-6e36-4120-b1fb-0cfa8b498042",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "41124",
+      "processAfter": "42628",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "41585da6-00f3-4a0b-ad7a-a638e91ad704",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "48088",
+      "processAfter": "26640",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "6630b821-20b7-4531-b665-4c425cf2d8cb",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "23612",
+      "processAfter": "45244",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "6c48dde9-f7fc-438f-98e1-54af5600e62e",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "10484",
+      "processAfter": "29484",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "6ea50c41-871b-4260-97ec-c314dfe15107",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "36708",
+      "processAfter": "24524",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "72ece15b-6fdb-4b58-afe9-d49ffe86680e",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "7056",
+      "processAfter": "11712",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "b13a405d-33e4-49d0-a9c2-2dffcd756910",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "23580",
+      "processAfter": "3472",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "bc13e5f6-7e74-47ac-a3f9-c91ca2b7b630",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "48360",
+      "processAfter": "21648",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "d96a1232-f0be-4013-abb8-1bc459a60cc8",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "44872",
+      "processAfter": "12224",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "dc283dc5-4dc7-4ee1-9917-cb6c6819edd7",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "48160",
+      "processAfter": "48916",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "e2e98b13-94e3-432b-a2d5-dda5bc7e645b",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "23220",
+      "processAfter": "21776",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "eb590c3b-65c9-4d60-b855-4e8e02637809",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "46108",
+      "processAfter": "28404",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "f6a9aa05-fa1d-44ca-b4f6-bcabb7d62c90",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "27164",
+      "processAfter": "47624",
+      "expected": "Published",
+      "actual": "Published"
+    },
+    {
+      "runId": "ffa085ae-cc43-4657-ae24-d7172cc95c92",
+      "mode": "durable",
+      "verdict": "SATISFIED",
+      "processBefore": "1840",
+      "processAfter": "14180",
+      "expected": "Published",
+      "actual": "Published"
+    }
+  ]
+}
