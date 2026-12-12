@@ -24,21 +24,21 @@
     "name": "confirmed",
     "expected": 10,
     "actual": 10,
-    "stdout": "{\n  \"runId\" : \"ff6dcd1b-8938-4be6-a4e0-05e08dc52643\",\n  \"execution\" : \"COMPLETED\",\n  \"verdict\" : \"VIOLATED\",\n  \"evidence\" : [ {\n    \"step\" : \"PUBLISH\",\n    \"phase\" : \"acknowledged\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  }, {\n    \"step\" : \"RESTART\",\n    \"phase\" : \"process-replaced\",\n    \"expected\" : \"103\",\n    \"actual\" : \"141\"\n  }, {\n    \"step\" : \"READ\",\n    \"phase\" : \"read-back\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Draft\"\n  } ],\n  \"detail\" : \"\"\n}\n",
+    "stdout": "{\n  \"runId\" : \"d44345e0-0b15-477c-b668-521671259577\",\n  \"execution\" : \"COMPLETED\",\n  \"verdict\" : \"VIOLATED\",\n  \"evidence\" : [ {\n    \"step\" : \"PUBLISH\",\n    \"phase\" : \"acknowledged\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  }, {\n    \"step\" : \"RESTART\",\n    \"phase\" : \"process-replaced\",\n    \"expected\" : \"168\",\n    \"actual\" : \"206\"\n  }, {\n    \"step\" : \"READ\",\n    \"phase\" : \"read-back\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Draft\"\n  } ],\n  \"detail\" : \"\"\n}\n",
     "stderr": ""
   },
   {
     "name": "satisfied",
     "expected": 0,
     "actual": 0,
-    "stdout": "{\n  \"runId\" : \"1a9fdfa4-d336-4857-8729-b3579289a9fb\",\n  \"execution\" : \"COMPLETED\",\n  \"verdict\" : \"SATISFIED\",\n  \"evidence\" : [ {\n    \"step\" : \"PUBLISH\",\n    \"phase\" : \"acknowledged\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  }, {\n    \"step\" : \"RESTART\",\n    \"phase\" : \"process-replaced\",\n    \"expected\" : \"208\",\n    \"actual\" : \"248\"\n  }, {\n    \"step\" : \"READ\",\n    \"phase\" : \"read-back\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  } ],\n  \"detail\" : \"\"\n}\n",
+    "stdout": "{\n  \"runId\" : \"63e7b8f4-2fbd-41e7-a5e0-bb597619f052\",\n  \"execution\" : \"COMPLETED\",\n  \"verdict\" : \"SATISFIED\",\n  \"evidence\" : [ {\n    \"step\" : \"PUBLISH\",\n    \"phase\" : \"acknowledged\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  }, {\n    \"step\" : \"RESTART\",\n    \"phase\" : \"process-replaced\",\n    \"expected\" : \"273\",\n    \"actual\" : \"313\"\n  }, {\n    \"step\" : \"READ\",\n    \"phase\" : \"read-back\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  } ],\n  \"detail\" : \"\"\n}\n",
     "stderr": ""
   },
   {
     "name": "missing-restart",
     "expected": 40,
     "actual": 40,
-    "stdout": "{\n  \"runId\" : \"f0515423-bf7d-45e1-82c6-897c632e6fca\",\n  \"execution\" : \"INVALID_REPLAY\",\n  \"verdict\" : \"UNKNOWN\",\n  \"evidence\" : [ {\n    \"step\" : \"PUBLISH\",\n    \"phase\" : \"acknowledged\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  }, {\n    \"step\" : \"READ\",\n    \"phase\" : \"read-back\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  } ],\n  \"detail\" : \"Required observations absent\"\n}\n",
+    "stdout": "{\n  \"runId\" : \"4571c11d-af0b-4b33-9c3e-1908678de612\",\n  \"execution\" : \"INVALID_REPLAY\",\n  \"verdict\" : \"UNKNOWN\",\n  \"evidence\" : [ {\n    \"step\" : \"PUBLISH\",\n    \"phase\" : \"acknowledged\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  }, {\n    \"step\" : \"READ\",\n    \"phase\" : \"read-back\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  } ],\n  \"detail\" : \"Required observations absent\"\n}\n",
     "stderr": ""
   },
   {

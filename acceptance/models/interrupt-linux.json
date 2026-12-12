@@ -1,20 +1,20 @@
 {
   "exit": 130,
   "search": {
-    "inconclusive": 0,
-    "checked": 0,
-    "budgetSeconds": 600,
     "exit": 130,
-    "executed": 1,
-    "seed": 17,
+    "budgetSeconds": 600,
+    "checked": 0,
+    "inconclusive": 0,
+    "max": 24,
     "strategy": "guided",
-    "max": 24
+    "seed": 17,
+    "executed": 1
   },
   "result": {
-    "runId": "d921b373-f5b6-42b6-b8b3-d18053e5d2d7",
+    "runId": "6ecb2580-bd5f-4690-806b-b32913f04745",
     "execution": "INTERRUPTED",
     "verdict": "UNKNOWN",
     "evidence": [],
-    "detail": "InterruptedException: sleep interrupted"
+    "detail": "InterruptedException: Search cancelled"
   }
 }
