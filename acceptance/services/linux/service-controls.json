@@ -1,0 +1,139 @@
+{
+  "checks": [
+    {
+      "case": "document-healthy",
+      "exit": 0,
+      "seconds": 4.357
+    },
+    {
+      "case": "document-baseline",
+      "exit": 10,
+      "seconds": 4.315
+    },
+    {
+      "case": "document-worker-deadline",
+      "exit": 30,
+      "seconds": 1.258
+    },
+    {
+      "case": "document-environment",
+      "exit": 30,
+      "seconds": 1.15
+    },
+    {
+      "case": "document-incomplete",
+      "exit": 40,
+      "seconds": 2.561
+    },
+    {
+      "case": "document-changed-file",
+      "exit": 20,
+      "seconds": 0.511
+    },
+    {
+      "case": "document-unknown-version",
+      "exit": 20,
+      "seconds": 0.552
+    },
+    {
+      "case": "document-missing-field",
+      "exit": 20,
+      "seconds": 0.457
+    },
+    {
+      "case": "document-missing-manifest",
+      "exit": 20,
+      "seconds": 0.488
+    },
+    {
+      "case": "catalog-healthy",
+      "exit": 0,
+      "seconds": 2.476
+    },
+    {
+      "case": "catalog-baseline",
+      "exit": 10,
+      "seconds": 2.479
+    },
+    {
+      "case": "catalog-worker-deadline",
+      "exit": 30,
+      "seconds": 1.346
+    },
+    {
+      "case": "catalog-environment",
+      "exit": 30,
+      "seconds": 1.168
+    },
+    {
+      "case": "catalog-incomplete",
+      "exit": 40,
+      "seconds": 2.597
+    },
+    {
+      "case": "catalog-changed-file",
+      "exit": 20,
+      "seconds": 0.513
+    },
+    {
+      "case": "catalog-unknown-version",
+      "exit": 20,
+      "seconds": 0.463
+    },
+    {
+      "case": "catalog-missing-field",
+      "exit": 20,
+      "seconds": 0.477
+    },
+    {
+      "case": "catalog-missing-manifest",
+      "exit": 20,
+      "seconds": 0.572
+    },
+    {
+      "case": "ascii-baseline",
+      "exit": 0,
+      "seconds": 2.719
+    },
+    {
+      "case": "composed-baseline",
+      "exit": 0,
+      "seconds": 2.623
+    },
+    {
+      "case": "ascii-durable",
+      "exit": 0,
+      "seconds": 2.857
+    },
+    {
+      "case": "composed-durable",
+      "exit": 0,
+      "seconds": 2.768
+    },
+    {
+      "case": "concurrent-publication",
+      "exit": [
+        0,
+        20
+      ]
+    },
+    {
+      "case": "existing-bundle",
+      "exit": 20,
+      "seconds": 0.241
+    },
+    {
+      "case": "private-jdbc",
+      "exit": 20,
+      "seconds": 0.105
+    },
+    {
+      "case": "config-outside",
+      "exit": 20,
+      "seconds": 0.707
+    }
+  ],
+  "scanned": 25646,
+  "secretMatches": 0,
+  "runtime": "c39af3cbec9c14f3f59813f0891377e4f36dbe5e7846f1eda157e71671584d37"
+}

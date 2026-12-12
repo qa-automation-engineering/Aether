@@ -1,14 +1,14 @@
 {
   "attempts" : [ {
-    "candidate" : [ "read" ],
-    "verdict" : "UNKNOWN",
+    "accepted" : false,
     "execution" : "INVALID_REPLAY",
-    "accepted" : false
-  }, {
-    "candidate" : [ "decomposed" ],
     "verdict" : "UNKNOWN",
+    "candidate" : [ "read" ]
+  }, {
+    "accepted" : false,
     "execution" : "INCOMPLETE",
-    "accepted" : false
+    "verdict" : "UNKNOWN",
+    "candidate" : [ "decomposed" ]
   } ],
   "order" : {
     "actions" : [ "decomposed", "read" ],
@@ -21,7 +21,7 @@
     "complete" : true
   },
   "schedules" : [ {
-    "runId" : "62114ea0-5486-4bf7-a624-5daf9d676ede",
+    "runId" : "64c2619f-40bd-41ed-8a6a-030a17fef020",
     "rule" : "read-title-in-nfc",
     "execution" : "INVALID_REPLAY",
     "verdict" : "UNKNOWN",

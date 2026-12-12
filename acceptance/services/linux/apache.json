@@ -1,0 +1,129 @@
+{
+  "upstream": {
+    "commons-lang3-3.12.0.jar": "d919d904486c037f8d193412da0c92e22a9fa24230b9d67a57855c5c31c7e94e",
+    "commons-lang3-3.14.0.jar": "7b96bf3ee68949abb5bc465559ac270e0551596fa34523fddf890ec418dde13c"
+  },
+  "adapterClass": "89e5e16432204d4e24bde8cf55ad65c94f38579d8e4f04ec628f574a8737c176",
+  "runtime": "c39af3cbec9c14f3f59813f0891377e4f36dbe5e7846f1eda157e71671584d37",
+  "discoveries": [
+    {
+      "seed": 0,
+      "input": "+0xF",
+      "executions": 15,
+      "expected": "15",
+      "actual": "NumberFormatException"
+    },
+    {
+      "seed": 1,
+      "input": "+0Xa",
+      "executions": 39,
+      "expected": "10",
+      "actual": "NumberFormatException"
+    },
+    {
+      "seed": 2,
+      "input": "+0x0F",
+      "executions": 49,
+      "expected": "15",
+      "actual": "NumberFormatException"
+    },
+    {
+      "seed": 3,
+      "input": "+0xF",
+      "executions": 46,
+      "expected": "15",
+      "actual": "NumberFormatException"
+    },
+    {
+      "seed": 4,
+      "input": "+0XF",
+      "executions": 95,
+      "expected": "15",
+      "actual": "NumberFormatException"
+    },
+    {
+      "seed": 5,
+      "input": "+#F",
+      "executions": 62,
+      "expected": "15",
+      "actual": "NumberFormatException"
+    },
+    {
+      "seed": 6,
+      "input": "+#F",
+      "executions": 15,
+      "expected": "15",
+      "actual": "NumberFormatException"
+    },
+    {
+      "seed": 7,
+      "input": "+#F",
+      "executions": 3,
+      "expected": "15",
+      "actual": "NumberFormatException"
+    },
+    {
+      "seed": 8,
+      "input": "+0XF",
+      "executions": 25,
+      "expected": "15",
+      "actual": "NumberFormatException"
+    },
+    {
+      "seed": 9,
+      "input": "+0XF",
+      "executions": 35,
+      "expected": "15",
+      "actual": "NumberFormatException"
+    }
+  ],
+  "reduced": {
+    "model": "apache.commons.lang.signed-hex",
+    "version": 1,
+    "rule": "hexadecimal-numeric-value",
+    "object": "model",
+    "effect": "value",
+    "actions": [
+      "+",
+      "0x",
+      "F"
+    ]
+  },
+  "fixedCoverage": {
+    "stop": "EXHAUSTED",
+    "executions": 191,
+    "checked": 180,
+    "unknown": 12,
+    "distinctStates": 192,
+    "pending": 0,
+    "truncated": false,
+    "recipe": null,
+    "observation": null
+  },
+  "junit": [
+    {
+      "version": "3.12.0",
+      "mavenExit": 1,
+      "evidence": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "version": "3.14.0",
+      "mavenExit": 0,
+      "evidence": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    }
+  ]
+}

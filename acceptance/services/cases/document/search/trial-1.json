@@ -1,0 +1,52 @@
+{
+  "runId" : "17241366-19ac-4c79-8028-162c5a6f9c27",
+  "rule" : "published-title-survives-restart",
+  "execution" : "COMPLETED",
+  "verdict" : "VIOLATED",
+  "events" : [ {
+    "ordinal" : 1,
+    "action" : "note",
+    "observed" : {
+      "phase" : "note",
+      "object" : "1",
+      "logicalObject" : "1",
+      "expected" : "",
+      "actual" : "",
+      "outcome" : "PENDING"
+    }
+  }, {
+    "ordinal" : 2,
+    "action" : "publish",
+    "observed" : {
+      "phase" : "acknowledged",
+      "object" : "1",
+      "logicalObject" : "1",
+      "expected" : "Published",
+      "actual" : "Published",
+      "outcome" : "PENDING"
+    }
+  }, {
+    "ordinal" : 3,
+    "action" : "replace",
+    "observed" : {
+      "phase" : "process-replaced",
+      "object" : "1",
+      "logicalObject" : "1",
+      "expected" : "503",
+      "actual" : "764",
+      "outcome" : "PENDING"
+    }
+  }, {
+    "ordinal" : 4,
+    "action" : "read",
+    "observed" : {
+      "phase" : "read-back",
+      "object" : "1",
+      "logicalObject" : "1",
+      "expected" : "Published",
+      "actual" : "Draft",
+      "outcome" : "VIOLATED"
+    }
+  } ],
+  "detail" : ""
+}

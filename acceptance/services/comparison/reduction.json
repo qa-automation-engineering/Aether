@@ -1,0 +1,180 @@
+{
+  "runtime": "c39af3cbec9c14f3f59813f0891377e4f36dbe5e7846f1eda157e71671584d37",
+  "rows": [
+    {
+      "fixture": "document",
+      "orderBudget": 0,
+      "seconds": 18.999,
+      "status": "ACTIONS_MINIMIZED",
+      "retained": [
+        "publish",
+        "replace",
+        "read"
+      ],
+      "original": [
+        "note",
+        "publish",
+        "replace",
+        "read"
+      ],
+      "order": null,
+      "signature": "published-title-survives-restart|1|read-back|Published|Draft"
+    },
+    {
+      "fixture": "document",
+      "orderBudget": 1,
+      "seconds": 19.391,
+      "status": "PARTIAL_MINIMIZATION",
+      "retained": [
+        "publish",
+        "replace",
+        "read"
+      ],
+      "original": [
+        "note",
+        "publish",
+        "replace",
+        "read"
+      ],
+      "order": {
+        "actions": [
+          "publish",
+          "replace",
+          "read"
+        ],
+        "constraints": [
+          {
+            "before": 0,
+            "after": 2
+          },
+          {
+            "before": 1,
+            "after": 2
+          },
+          {
+            "before": 0,
+            "after": 1
+          }
+        ],
+        "schedulesExamined": 1,
+        "verifiedSchedules": 1,
+        "complete": false
+      },
+      "signature": "published-title-survives-restart|1|read-back|Published|Draft"
+    },
+    {
+      "fixture": "document",
+      "orderBudget": 64,
+      "seconds": 22.103,
+      "status": "MINIMIZED",
+      "retained": [
+        "publish",
+        "replace",
+        "read"
+      ],
+      "original": [
+        "note",
+        "publish",
+        "replace",
+        "read"
+      ],
+      "order": {
+        "actions": [
+          "publish",
+          "replace",
+          "read"
+        ],
+        "constraints": [
+          {
+            "before": 0,
+            "after": 1
+          },
+          {
+            "before": 1,
+            "after": 2
+          }
+        ],
+        "schedulesExamined": 5,
+        "verifiedSchedules": 1,
+        "complete": true
+      },
+      "signature": "published-title-survives-restart|1|read-back|Published|Draft"
+    },
+    {
+      "fixture": "catalog",
+      "orderBudget": 0,
+      "seconds": 6.467,
+      "status": "ACTIONS_MINIMIZED",
+      "retained": [
+        "decomposed",
+        "read"
+      ],
+      "original": [
+        "decomposed",
+        "read"
+      ],
+      "order": null,
+      "signature": "read-title-in-nfc|title-entry|read-back|U+00E9|U+0065 U+0301"
+    },
+    {
+      "fixture": "catalog",
+      "orderBudget": 1,
+      "seconds": 6.955,
+      "status": "PARTIAL_MINIMIZATION",
+      "retained": [
+        "decomposed",
+        "read"
+      ],
+      "original": [
+        "decomposed",
+        "read"
+      ],
+      "order": {
+        "actions": [
+          "decomposed",
+          "read"
+        ],
+        "constraints": [
+          {
+            "before": 0,
+            "after": 1
+          }
+        ],
+        "schedulesExamined": 1,
+        "verifiedSchedules": 1,
+        "complete": false
+      },
+      "signature": "read-title-in-nfc|title-entry|read-back|U+00E9|U+0065 U+0301"
+    },
+    {
+      "fixture": "catalog",
+      "orderBudget": 64,
+      "seconds": 8.162,
+      "status": "MINIMIZED",
+      "retained": [
+        "decomposed",
+        "read"
+      ],
+      "original": [
+        "decomposed",
+        "read"
+      ],
+      "order": {
+        "actions": [
+          "decomposed",
+          "read"
+        ],
+        "constraints": [
+          {
+            "before": 0,
+            "after": 1
+          }
+        ],
+        "schedulesExamined": 2,
+        "verifiedSchedules": 1,
+        "complete": true
+      },
+      "signature": "read-title-in-nfc|title-entry|read-back|U+00E9|U+0065 U+0301"
+    }
+  ]
+}

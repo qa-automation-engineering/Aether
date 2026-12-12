@@ -1,0 +1,9 @@
+{
+  "initialActions" : [ "ascii", "decomposed", "composed" ],
+  "isolated" : true,
+  "reset" : true,
+  "repeatClose" : true,
+  "expiredDeadlineRejected" : true,
+  "adapterSha256" : "7a03e784ed2c82222cdcb633a997a4ecf05783bef601827e76f5aab04ce8aba0",
+  "adapter" : "catalog"
+}

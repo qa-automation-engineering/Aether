@@ -1,0 +1,30 @@
+{
+  "runId" : "c53d55cb-e1ab-4408-81ba-70690407276c",
+  "rule" : "read-title-in-nfc",
+  "execution" : "COMPLETED",
+  "verdict" : "SATISFIED",
+  "events" : [ {
+    "ordinal" : 1,
+    "action" : "decomposed",
+    "observed" : {
+      "phase" : "created",
+      "object" : "f4b50ef0-5b7e-4550-8131-c97381653955",
+      "logicalObject" : "title-entry",
+      "expected" : "U+0065 U+0301",
+      "actual" : "U+0065 U+0301",
+      "outcome" : "PENDING"
+    }
+  }, {
+    "ordinal" : 2,
+    "action" : "read",
+    "observed" : {
+      "phase" : "read-back",
+      "object" : "f4b50ef0-5b7e-4550-8131-c97381653955",
+      "logicalObject" : "title-entry",
+      "expected" : "U+00E9",
+      "actual" : "U+00E9",
+      "outcome" : "SATISFIED"
+    }
+  } ],
+  "detail" : ""
+}

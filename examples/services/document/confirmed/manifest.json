@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 2,
-  "caseId" : "357db510-a607-4c10-bbbb-063d6ab8dd5b",
+  "caseId" : "ba7b6ba3-e397-4cc6-9e08-9580e98ffa5f",
   "seed" : 0,
   "engineVersion" : "0.3.0",
   "javaVersion" : "21.0.13.1",
@@ -10,9 +10,9 @@
   "rule" : "published-title-survives-restart",
   "applicationSha256" : "bc65df402ff7cc8f0457138b2741cecab85ae0a963d1927598d4e3c3817e8d5f",
   "files" : {
-    "events.jsonl" : "29fe2a04adda57f053af30d0a4a4344d4a2cb68c32abffd33f7a54bd869b8bfa",
-    "evidence.json" : "c57c01f499a893687dd3373b0f35f8da09586e52787d17011c07ebe41165ac78",
+    "events.jsonl" : "beb2980d44b8e497358dd14f886fac20764155065822c73045f45d074599e0c9",
+    "evidence.json" : "117d1d1f8a1536501979b9ce7340c637d63ae9a6007cfdbac5055c807957077b",
     "recipe.json" : "3276c1b9a8af715ee587ae5a076b5afd4789a65d685f80168206ccf10585e1e0",
-    "result.json" : "b30382d4145007787863ba9ee1832387d404b87a3acccf06b6e760d40e1ccaab"
+    "result.json" : "0cc390240ad079ecd424d5ffcda939e854f23d6a32d4bd78b535efc2beb302d9"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "exit": 130,
+  "completeEvents": [
+    {
+      "ordinal": 1,
+      "action": "note",
+      "observed": {
+        "phase": "note",
+        "object": "1",
+        "logicalObject": "1",
+        "expected": "",
+        "actual": "",
+        "outcome": "PENDING"
+      }
+    }
+  ],
+  "incompleteTailBytes": 5,
+  "invalidCompleteCode": 20,
+  "released": [
+    {
+      "schema": "ae_3c2c7cf30f614bb0a32c1424a001b41f",
+      "status": "RELEASED"
+    }
+  ],
+  "remaining": []
+}

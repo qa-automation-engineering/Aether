@@ -1,0 +1,26 @@
+[
+  {
+    "mutation": "state-key-used-to-discard-branches",
+    "detectedBy": [
+      "boundedSearchAgreesWithIndependentEnumeration"
+    ]
+  },
+  {
+    "mutation": "reducer-retains-all-actions",
+    "detectedBy": [
+      "everyCompletedReductionIsOneMinimalInAnIndependentPredicate"
+    ]
+  },
+  {
+    "mutation": "accept-order-without-same-failure",
+    "detectedBy": [
+      "allPermittedSchedulesPreserveFailureEvenWhenBudgetRunsOut"
+    ]
+  },
+  {
+    "mutation": "keep-unverified-order-at-budget",
+    "detectedBy": [
+      "allPermittedSchedulesPreserveFailureEvenWhenBudgetRunsOut"
+    ]
+  }
+]

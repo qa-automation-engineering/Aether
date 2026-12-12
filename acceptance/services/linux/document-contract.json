@@ -1,0 +1,9 @@
+{
+  "initialActions" : [ "note", "publish" ],
+  "isolated" : true,
+  "reset" : true,
+  "repeatClose" : true,
+  "expiredDeadlineRejected" : true,
+  "adapterSha256" : "d71f17cabee09c599bbab0e71dc2fa1b29d730d6d89ee5298f658fd078918777",
+  "adapter" : "document"
+}

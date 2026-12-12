@@ -1,0 +1,162 @@
+[
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT/distribution/aether-0.3.0.jar",
+      "doctor",
+      "--config",
+      "$PROJECT/distribution/services/document/service.json"
+    ],
+    "exit": 0,
+    "seconds": 1.124
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT/distribution/aether-0.3.0.jar",
+      "explore",
+      "--config",
+      "$PROJECT/distribution/services/document/service.json",
+      "--seed",
+      "17",
+      "--max",
+      "10",
+      "--out",
+      "$PROJECT/target/acceptance05/generated/document/search"
+    ],
+    "exit": 10,
+    "seconds": 8.919
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT/distribution/aether-0.3.0.jar",
+      "minimize",
+      "--config",
+      "$PROJECT/distribution/services/document/service.json",
+      "--case",
+      "$PROJECT/target/acceptance05/generated/document/search/finding",
+      "--out",
+      "$PROJECT/target/acceptance05/generated/document/reduced"
+    ],
+    "exit": 0,
+    "seconds": 24.761
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT/distribution/aether-0.3.0.jar",
+      "replay",
+      "--config",
+      "$PROJECT/distribution/services/document/service.json",
+      "--case",
+      "$PROJECT/target/acceptance05/generated/document/reduced",
+      "--mode",
+      "durable",
+      "--out",
+      "$PROJECT/target/acceptance05/generated/document/durable"
+    ],
+    "exit": 0,
+    "seconds": 6.022
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT/distribution/aether-0.3.0.jar",
+      "export-junit",
+      "--config",
+      "$PROJECT/distribution/services/document/service.json",
+      "--case",
+      "$PROJECT/target/acceptance05/generated/document/reduced",
+      "--out",
+      "$PROJECT/target/acceptance05/generated/document/export"
+    ],
+    "exit": 0,
+    "seconds": 1.021
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT/distribution/aether-0.3.0.jar",
+      "doctor",
+      "--config",
+      "$PROJECT/distribution/services/catalog/service.json"
+    ],
+    "exit": 0,
+    "seconds": 1.272
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT/distribution/aether-0.3.0.jar",
+      "explore",
+      "--config",
+      "$PROJECT/distribution/services/catalog/service.json",
+      "--seed",
+      "17",
+      "--max",
+      "10",
+      "--out",
+      "$PROJECT/target/acceptance05/generated/catalog/search"
+    ],
+    "exit": 10,
+    "seconds": 10.662
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT/distribution/aether-0.3.0.jar",
+      "minimize",
+      "--config",
+      "$PROJECT/distribution/services/catalog/service.json",
+      "--case",
+      "$PROJECT/target/acceptance05/generated/catalog/search/finding",
+      "--out",
+      "$PROJECT/target/acceptance05/generated/catalog/reduced"
+    ],
+    "exit": 0,
+    "seconds": 9.004
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT/distribution/aether-0.3.0.jar",
+      "replay",
+      "--config",
+      "$PROJECT/distribution/services/catalog/service.json",
+      "--case",
+      "$PROJECT/target/acceptance05/generated/catalog/reduced",
+      "--mode",
+      "durable",
+      "--out",
+      "$PROJECT/target/acceptance05/generated/catalog/durable"
+    ],
+    "exit": 0,
+    "seconds": 2.833
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT/distribution/aether-0.3.0.jar",
+      "export-junit",
+      "--config",
+      "$PROJECT/distribution/services/catalog/service.json",
+      "--case",
+      "$PROJECT/target/acceptance05/generated/catalog/reduced",
+      "--out",
+      "$PROJECT/target/acceptance05/generated/catalog/export"
+    ],
+    "exit": 0,
+    "seconds": 0.722
+  }
+]

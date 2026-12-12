@@ -1,0 +1,447 @@
+{
+  "runtime": "c39af3cbec9c14f3f59813f0891377e4f36dbe5e7846f1eda157e71671584d37",
+  "exportFiles": {
+    "src/test/resources/recipe.json": "fc14a24e9838638c2f09a4f4d3cdd74358c4c6ba53cd2eea8b462350fea79262",
+    "src/test/java/ModelRegressionTest.java": "4a0d5908fce2a26c18e93e9b67ac8af6a97efc0755b0439a223409e2eef7e2f2",
+    "lib/model-runtime.jar": "d8ab7a707d960fc81aa41c95dd76b21305b35d5fbfda05b5a2cb4bfbf4621934",
+    "pom.xml": "18dd8ee4bba85d9268cdcaf91508f52b11a536ceca6ca3c37825199c3d1b1eb2"
+  },
+  "benchmark": [
+    {
+      "strategy": "random",
+      "seed": 0,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 17,
+      "checked": 18,
+      "length": 8,
+      "seconds": 0.433
+    },
+    {
+      "strategy": "random",
+      "seed": 1,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 27,
+      "checked": 28,
+      "length": 12,
+      "seconds": 0.498
+    },
+    {
+      "strategy": "random",
+      "seed": 2,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 50,
+      "checked": 51,
+      "length": 10,
+      "seconds": 0.428
+    },
+    {
+      "strategy": "random",
+      "seed": 3,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 111,
+      "checked": 112,
+      "length": 11,
+      "seconds": 0.466
+    },
+    {
+      "strategy": "random",
+      "seed": 4,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 23,
+      "checked": 24,
+      "length": 10,
+      "seconds": 0.422
+    },
+    {
+      "strategy": "random",
+      "seed": 5,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 28,
+      "checked": 29,
+      "length": 10,
+      "seconds": 0.45
+    },
+    {
+      "strategy": "random",
+      "seed": 6,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 68,
+      "checked": 69,
+      "length": 12,
+      "seconds": 0.503
+    },
+    {
+      "strategy": "random",
+      "seed": 7,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 10,
+      "checked": 11,
+      "length": 9,
+      "seconds": 0.531
+    },
+    {
+      "strategy": "random",
+      "seed": 8,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 116,
+      "checked": 117,
+      "length": 7,
+      "seconds": 0.405
+    },
+    {
+      "strategy": "random",
+      "seed": 9,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 21,
+      "checked": 22,
+      "length": 8,
+      "seconds": 0.449
+    },
+    {
+      "strategy": "coverage",
+      "seed": 0,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 29,
+      "checked": 30,
+      "length": 8,
+      "seconds": 0.431
+    },
+    {
+      "strategy": "coverage",
+      "seed": 1,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 54,
+      "checked": 55,
+      "length": 4,
+      "seconds": 0.667
+    },
+    {
+      "strategy": "coverage",
+      "seed": 2,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 27,
+      "checked": 28,
+      "length": 8,
+      "seconds": 0.419
+    },
+    {
+      "strategy": "coverage",
+      "seed": 3,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 15,
+      "checked": 16,
+      "length": 7,
+      "seconds": 0.42
+    },
+    {
+      "strategy": "coverage",
+      "seed": 4,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 28,
+      "checked": 29,
+      "length": 9,
+      "seconds": 0.462
+    },
+    {
+      "strategy": "coverage",
+      "seed": 5,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 26,
+      "checked": 27,
+      "length": 8,
+      "seconds": 0.533
+    },
+    {
+      "strategy": "coverage",
+      "seed": 6,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 15,
+      "checked": 16,
+      "length": 6,
+      "seconds": 0.514
+    },
+    {
+      "strategy": "coverage",
+      "seed": 7,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 22,
+      "checked": 23,
+      "length": 7,
+      "seconds": 0.456
+    },
+    {
+      "strategy": "coverage",
+      "seed": 8,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 28,
+      "checked": 29,
+      "length": 7,
+      "seconds": 0.428
+    },
+    {
+      "strategy": "coverage",
+      "seed": 9,
+      "exit": 10,
+      "stop": "FOUND",
+      "executions": 18,
+      "checked": 19,
+      "length": 8,
+      "seconds": 0.421
+    }
+  ],
+  "found": {
+    "stop": "FOUND",
+    "executions": 32,
+    "checked": 33,
+    "unknown": 0,
+    "distinctStates": 19,
+    "pending": 96,
+    "truncated": false,
+    "recipe": {
+      "model": "example.text-editor",
+      "version": 1,
+      "rule": "editor.visible-text",
+      "object": "model",
+      "effect": "value",
+      "actions": [
+        "type-b",
+        "type-b",
+        "undo",
+        "undo",
+        "type-a",
+        "type-b",
+        "type-b",
+        "redo"
+      ]
+    },
+    "observation": {
+      "rule": "editor.visible-text",
+      "object": "model",
+      "effect": "value",
+      "verdict": "FAIL",
+      "expected": "abb",
+      "actual": "b"
+    }
+  },
+  "reduction": {
+    "recipe": {
+      "model": "example.text-editor",
+      "version": 1,
+      "rule": "editor.visible-text",
+      "object": "model",
+      "effect": "value",
+      "actions": [
+        "type-b",
+        "undo",
+        "type-b",
+        "type-b",
+        "redo"
+      ]
+    },
+    "trials": 17,
+    "complete": true,
+    "attempts": [
+      {
+        "sizeBefore": 8,
+        "fromInclusive": 0,
+        "toExclusive": 4,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 8,
+        "fromInclusive": 4,
+        "toExclusive": 8,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 8,
+        "fromInclusive": 0,
+        "toExclusive": 2,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 8,
+        "fromInclusive": 2,
+        "toExclusive": 4,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 8,
+        "fromInclusive": 4,
+        "toExclusive": 6,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 8,
+        "fromInclusive": 6,
+        "toExclusive": 8,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 8,
+        "fromInclusive": 0,
+        "toExclusive": 1,
+        "verdict": "FAIL"
+      },
+      {
+        "sizeBefore": 7,
+        "fromInclusive": 0,
+        "toExclusive": 1,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 7,
+        "fromInclusive": 1,
+        "toExclusive": 2,
+        "verdict": "FAIL"
+      },
+      {
+        "sizeBefore": 6,
+        "fromInclusive": 0,
+        "toExclusive": 1,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 6,
+        "fromInclusive": 1,
+        "toExclusive": 2,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 6,
+        "fromInclusive": 2,
+        "toExclusive": 3,
+        "verdict": "FAIL"
+      },
+      {
+        "sizeBefore": 5,
+        "fromInclusive": 0,
+        "toExclusive": 1,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 5,
+        "fromInclusive": 1,
+        "toExclusive": 2,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 5,
+        "fromInclusive": 2,
+        "toExclusive": 3,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 5,
+        "fromInclusive": 3,
+        "toExclusive": 4,
+        "verdict": "PASS"
+      },
+      {
+        "sizeBefore": 5,
+        "fromInclusive": 4,
+        "toExclusive": 5,
+        "verdict": "PASS"
+      }
+    ]
+  },
+  "order": {
+    "actions": [
+      "type-b",
+      "undo",
+      "type-b",
+      "type-b",
+      "redo"
+    ],
+    "constraints": [
+      {
+        "before": 0,
+        "after": 1
+      },
+      {
+        "before": 1,
+        "after": 2
+      },
+      {
+        "before": 2,
+        "after": 3
+      },
+      {
+        "before": 3,
+        "after": 4
+      }
+    ],
+    "schedulesExamined": 15,
+    "verifiedSchedules": 1,
+    "complete": true
+  },
+  "fixed": {
+    "stop": "BUDGET",
+    "executions": 1000,
+    "checked": 1001,
+    "unknown": 0,
+    "distinctStates": 49,
+    "pending": 2256,
+    "truncated": true,
+    "recipe": null,
+    "observation": null
+  },
+  "calendar": {
+    "stop": "BUDGET",
+    "executions": 1000,
+    "checked": 1001,
+    "unknown": 0,
+    "distinctStates": 74,
+    "pending": 2616,
+    "truncated": true,
+    "recipe": null,
+    "observation": null
+  },
+  "exported": [
+    {
+      "variant": "before",
+      "mavenExit": 1,
+      "seconds": 2.696,
+      "evidence": {
+        "rule": "editor.visible-text",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "bb",
+        "actual": "b"
+      }
+    },
+    {
+      "variant": "after",
+      "mavenExit": 0,
+      "seconds": 2.975,
+      "evidence": {
+        "rule": "editor.visible-text",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "bb",
+        "actual": "bb"
+      }
+    }
+  ]
+}

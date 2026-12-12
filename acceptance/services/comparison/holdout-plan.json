@@ -1,0 +1,25 @@
+{
+  "started": 1797107857.3371596,
+  "runtime": "f053489df253673e91c2487f49f2954c33fba432fbb2c3fb1a57f7a1397d25ac",
+  "seed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "input": [
+    "U+1100 U+1161",
+    "U+03C9 U+0301"
+  ],
+  "expected": [
+    "U+AC00",
+    "U+03CE"
+  ],
+  "scope": "Held-out Unicode data and separate adapter on the same catalog service"
+}

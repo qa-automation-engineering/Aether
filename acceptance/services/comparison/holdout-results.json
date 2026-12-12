@@ -1,0 +1,692 @@
+[
+  {
+    "seed": 0,
+    "before": {
+      "runId": "1e90f4cd-223c-4645-b7c0-24838e183806",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "VIOLATED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "e49ca4ed-ed11-4b7b-9e39-6b9d099a958b",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "e49ca4ed-ed11-4b7b-9e39-6b9d099a958b",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+1100 U+1161",
+            "outcome": "VIOLATED"
+          }
+        }
+      ],
+      "detail": ""
+    },
+    "after": {
+      "runId": "7f295efd-bd9f-4305-8407-b289e5dfea49",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "SATISFIED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "21e40632-4cfe-4b03-a7a6-3f323b6a4673",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "21e40632-4cfe-4b03-a7a6-3f323b6a4673",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+AC00",
+            "outcome": "SATISFIED"
+          }
+        }
+      ],
+      "detail": ""
+    }
+  },
+  {
+    "seed": 1,
+    "before": {
+      "runId": "31c34143-106f-4988-937a-d2100ae37e61",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "VIOLATED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "61b02918-4dce-4261-92ae-bdba6c3d7bc4",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "61b02918-4dce-4261-92ae-bdba6c3d7bc4",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+1100 U+1161",
+            "outcome": "VIOLATED"
+          }
+        }
+      ],
+      "detail": ""
+    },
+    "after": {
+      "runId": "c4536f3c-92c0-417b-a295-f8b52a74fc09",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "SATISFIED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "4d3d64c4-c5c8-4c81-b3d9-10817a135bfa",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "4d3d64c4-c5c8-4c81-b3d9-10817a135bfa",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+AC00",
+            "outcome": "SATISFIED"
+          }
+        }
+      ],
+      "detail": ""
+    }
+  },
+  {
+    "seed": 2,
+    "before": {
+      "runId": "a2ceefb7-ac51-45c6-9a13-e10632e722ef",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "VIOLATED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "62c0ab28-7030-4091-8630-6319c14dd6ad",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "62c0ab28-7030-4091-8630-6319c14dd6ad",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+1100 U+1161",
+            "outcome": "VIOLATED"
+          }
+        }
+      ],
+      "detail": ""
+    },
+    "after": {
+      "runId": "6467f8be-d4df-4a74-8fa4-2f00e2981035",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "SATISFIED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "7772513b-5b3f-47cf-9d3b-36a99e248a87",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "7772513b-5b3f-47cf-9d3b-36a99e248a87",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+AC00",
+            "outcome": "SATISFIED"
+          }
+        }
+      ],
+      "detail": ""
+    }
+  },
+  {
+    "seed": 3,
+    "before": {
+      "runId": "00c66590-b2f0-4e76-ab40-d28d4e5bdf59",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "VIOLATED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "b6aa5b37-fb90-4729-b19f-ca9f89343dd9",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "b6aa5b37-fb90-4729-b19f-ca9f89343dd9",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+1100 U+1161",
+            "outcome": "VIOLATED"
+          }
+        }
+      ],
+      "detail": ""
+    },
+    "after": {
+      "runId": "4011fcc0-6994-4f77-af59-9d9bb64cb285",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "SATISFIED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "1d6f3d82-e0a9-440a-86fb-c0888c52f68e",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "1d6f3d82-e0a9-440a-86fb-c0888c52f68e",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+AC00",
+            "outcome": "SATISFIED"
+          }
+        }
+      ],
+      "detail": ""
+    }
+  },
+  {
+    "seed": 4,
+    "before": {
+      "runId": "04e03bc3-4698-4536-a129-c70e375e8d6e",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "VIOLATED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "3bb983a5-bb38-4e65-9498-823fec449303",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "3bb983a5-bb38-4e65-9498-823fec449303",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+1100 U+1161",
+            "outcome": "VIOLATED"
+          }
+        }
+      ],
+      "detail": ""
+    },
+    "after": {
+      "runId": "8e1c1af1-aa93-4708-94c7-ac326aef4fc4",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "SATISFIED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "bd751535-1fbe-4e80-8323-7866219f120c",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "bd751535-1fbe-4e80-8323-7866219f120c",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+AC00",
+            "outcome": "SATISFIED"
+          }
+        }
+      ],
+      "detail": ""
+    }
+  },
+  {
+    "seed": 5,
+    "before": {
+      "runId": "64573e62-126e-4beb-8b3e-38aed90f2712",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "VIOLATED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "971bab00-e5a6-49fa-989c-1d8b47a1112f",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "971bab00-e5a6-49fa-989c-1d8b47a1112f",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+1100 U+1161",
+            "outcome": "VIOLATED"
+          }
+        }
+      ],
+      "detail": ""
+    },
+    "after": {
+      "runId": "51c20fab-5b8e-45c4-91f1-1da8bf41e35f",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "SATISFIED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "b5e2c79f-18e5-41f2-8f27-b4b697df8083",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "b5e2c79f-18e5-41f2-8f27-b4b697df8083",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+AC00",
+            "outcome": "SATISFIED"
+          }
+        }
+      ],
+      "detail": ""
+    }
+  },
+  {
+    "seed": 6,
+    "before": {
+      "runId": "c06acc09-f6ea-4471-bad1-7ca7065159cb",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "VIOLATED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "1fb78109-ad83-42c4-a4df-e9ea48124471",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "1fb78109-ad83-42c4-a4df-e9ea48124471",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+1100 U+1161",
+            "outcome": "VIOLATED"
+          }
+        }
+      ],
+      "detail": ""
+    },
+    "after": {
+      "runId": "d81e2aee-a6c4-4cb2-b2f1-49a8b39588a6",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "SATISFIED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "17eb5661-8958-4d35-89a3-5c7f0145786b",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "17eb5661-8958-4d35-89a3-5c7f0145786b",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+AC00",
+            "outcome": "SATISFIED"
+          }
+        }
+      ],
+      "detail": ""
+    }
+  },
+  {
+    "seed": 7,
+    "before": {
+      "runId": "8573a287-c5be-4088-8f08-9ef6b0c9894f",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "VIOLATED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "5bdcb733-bac0-4cd0-8b50-d744514a8e51",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "5bdcb733-bac0-4cd0-8b50-d744514a8e51",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+1100 U+1161",
+            "outcome": "VIOLATED"
+          }
+        }
+      ],
+      "detail": ""
+    },
+    "after": {
+      "runId": "b0fd0827-ae61-411d-a048-ce2b8cc44d83",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "SATISFIED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "47c65138-e680-401c-90f2-42b1b637ef4c",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "47c65138-e680-401c-90f2-42b1b637ef4c",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+AC00",
+            "outcome": "SATISFIED"
+          }
+        }
+      ],
+      "detail": ""
+    }
+  },
+  {
+    "seed": 8,
+    "before": {
+      "runId": "0e176ee5-519f-4229-b223-5227abbf623d",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "VIOLATED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "d58e4023-3ea7-4552-a434-0d0909d1e28c",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "d58e4023-3ea7-4552-a434-0d0909d1e28c",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+1100 U+1161",
+            "outcome": "VIOLATED"
+          }
+        }
+      ],
+      "detail": ""
+    },
+    "after": {
+      "runId": "c911f49b-a2e5-4f0e-bbf9-767fd59360ac",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "SATISFIED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "f7adb1c1-cdc6-4c25-bf73-294082248d1d",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "f7adb1c1-cdc6-4c25-bf73-294082248d1d",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+AC00",
+            "outcome": "SATISFIED"
+          }
+        }
+      ],
+      "detail": ""
+    }
+  },
+  {
+    "seed": 9,
+    "before": {
+      "runId": "56795d15-a746-4fbd-af67-1899fe7ea8c5",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "VIOLATED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "4c898632-bb90-4062-b28e-f243ef11fa1a",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "4c898632-bb90-4062-b28e-f243ef11fa1a",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+1100 U+1161",
+            "outcome": "VIOLATED"
+          }
+        }
+      ],
+      "detail": ""
+    },
+    "after": {
+      "runId": "8abd4ad8-1df3-43cd-9545-bf83f6096cd0",
+      "rule": "holdout-canonical-title",
+      "execution": "COMPLETED",
+      "verdict": "SATISFIED",
+      "events": [
+        {
+          "ordinal": 1,
+          "action": "hangul",
+          "observed": {
+            "phase": "created",
+            "object": "652bc153-49f1-467d-8ffe-b6126d344b63",
+            "logicalObject": "entry",
+            "expected": "U+1100 U+1161",
+            "actual": "U+1100 U+1161",
+            "outcome": "PENDING"
+          }
+        },
+        {
+          "ordinal": 2,
+          "action": "read",
+          "observed": {
+            "phase": "read-back",
+            "object": "652bc153-49f1-467d-8ffe-b6126d344b63",
+            "logicalObject": "entry",
+            "expected": "U+AC00",
+            "actual": "U+AC00",
+            "outcome": "SATISFIED"
+          }
+        }
+      ],
+      "detail": ""
+    }
+  }
+]

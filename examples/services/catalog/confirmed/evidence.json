@@ -3,7 +3,7 @@
   "action" : "decomposed",
   "observed" : {
     "phase" : "created",
-    "object" : "a26c9df1-0fb0-4008-8bbe-97c33428f5c9",
+    "object" : "53489243-2477-48b7-b97b-bce4cb053066",
     "logicalObject" : "title-entry",
     "expected" : "U+0065 U+0301",
     "actual" : "U+0065 U+0301",
@@ -14,7 +14,7 @@
   "action" : "read",
   "observed" : {
     "phase" : "read-back",
-    "object" : "a26c9df1-0fb0-4008-8bbe-97c33428f5c9",
+    "object" : "53489243-2477-48b7-b97b-bce4cb053066",
     "logicalObject" : "title-entry",
     "expected" : "U+00E9",
     "actual" : "U+0065 U+0301",

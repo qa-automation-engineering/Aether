@@ -1,0 +1,30 @@
+{
+  "runId" : "48ee592f-ce46-413f-b8a7-cddd1a06c25e",
+  "rule" : "read-title-in-nfc",
+  "execution" : "COMPLETED",
+  "verdict" : "VIOLATED",
+  "events" : [ {
+    "ordinal" : 1,
+    "action" : "decomposed",
+    "observed" : {
+      "phase" : "created",
+      "object" : "5987ed4f-fac2-4d29-9c47-408a6b0b4667",
+      "logicalObject" : "title-entry",
+      "expected" : "U+0065 U+0301",
+      "actual" : "U+0065 U+0301",
+      "outcome" : "PENDING"
+    }
+  }, {
+    "ordinal" : 2,
+    "action" : "read",
+    "observed" : {
+      "phase" : "read-back",
+      "object" : "5987ed4f-fac2-4d29-9c47-408a6b0b4667",
+      "logicalObject" : "title-entry",
+      "expected" : "U+00E9",
+      "actual" : "U+0065 U+0301",
+      "outcome" : "VIOLATED"
+    }
+  } ],
+  "detail" : ""
+}

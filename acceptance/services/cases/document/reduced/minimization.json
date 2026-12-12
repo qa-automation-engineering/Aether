@@ -1,0 +1,78 @@
+{
+  "attempts" : [ {
+    "execution" : "INVALID_REPLAY",
+    "verdict" : "UNKNOWN",
+    "candidate" : [ "replace", "read" ],
+    "accepted" : false
+  }, {
+    "execution" : "INVALID_REPLAY",
+    "verdict" : "UNKNOWN",
+    "candidate" : [ "note", "read" ],
+    "accepted" : false
+  }, {
+    "execution" : "INCOMPLETE",
+    "verdict" : "UNKNOWN",
+    "candidate" : [ "note", "publish" ],
+    "accepted" : false
+  }, {
+    "execution" : "COMPLETED",
+    "verdict" : "VIOLATED",
+    "candidate" : [ "publish", "replace", "read" ],
+    "accepted" : true
+  }, {
+    "execution" : "INVALID_REPLAY",
+    "verdict" : "UNKNOWN",
+    "candidate" : [ "replace", "read" ],
+    "accepted" : false
+  }, {
+    "execution" : "INVALID_REPLAY",
+    "verdict" : "UNKNOWN",
+    "candidate" : [ "publish", "read" ],
+    "accepted" : false
+  }, {
+    "execution" : "INCOMPLETE",
+    "verdict" : "UNKNOWN",
+    "candidate" : [ "publish", "replace" ],
+    "accepted" : false
+  } ],
+  "order" : {
+    "actions" : [ "publish", "replace", "read" ],
+    "constraints" : [ {
+      "before" : 0,
+      "after" : 1
+    }, {
+      "before" : 1,
+      "after" : 2
+    } ],
+    "schedulesExamined" : 5,
+    "verifiedSchedules" : 1,
+    "complete" : true
+  },
+  "schedules" : [ {
+    "runId" : "114f07ff-4033-47a5-a0d1-e672fa2ae106",
+    "rule" : "published-title-survives-restart",
+    "execution" : "INVALID_REPLAY",
+    "verdict" : "UNKNOWN",
+    "events" : [ ],
+    "detail" : "Required action absent"
+  }, {
+    "runId" : "40591722-a13d-40fa-9925-4d6e0fd06c8e",
+    "rule" : "published-title-survives-restart",
+    "execution" : "INVALID_REPLAY",
+    "verdict" : "UNKNOWN",
+    "events" : [ {
+      "ordinal" : 1,
+      "action" : "publish",
+      "observed" : {
+        "phase" : "acknowledged",
+        "object" : "1",
+        "logicalObject" : "1",
+        "expected" : "Published",
+        "actual" : "Published",
+        "outcome" : "PENDING"
+      }
+    } ],
+    "detail" : "Required action absent"
+  } ],
+  "status" : "MINIMIZED"
+}

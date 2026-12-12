@@ -1,39 +1,39 @@
 {
   "attempts" : [ {
+    "execution" : "INVALID_REPLAY",
     "verdict" : "UNKNOWN",
     "candidate" : [ "replace", "read" ],
-    "accepted" : false,
-    "execution" : "INVALID_REPLAY"
+    "accepted" : false
   }, {
+    "execution" : "INVALID_REPLAY",
     "verdict" : "UNKNOWN",
     "candidate" : [ "note", "read" ],
-    "accepted" : false,
-    "execution" : "INVALID_REPLAY"
+    "accepted" : false
   }, {
+    "execution" : "INCOMPLETE",
     "verdict" : "UNKNOWN",
     "candidate" : [ "note", "publish" ],
-    "accepted" : false,
-    "execution" : "INCOMPLETE"
+    "accepted" : false
   }, {
+    "execution" : "COMPLETED",
     "verdict" : "VIOLATED",
     "candidate" : [ "publish", "replace", "read" ],
-    "accepted" : true,
-    "execution" : "COMPLETED"
+    "accepted" : true
   }, {
+    "execution" : "INVALID_REPLAY",
     "verdict" : "UNKNOWN",
     "candidate" : [ "replace", "read" ],
-    "accepted" : false,
-    "execution" : "INVALID_REPLAY"
+    "accepted" : false
   }, {
+    "execution" : "INVALID_REPLAY",
     "verdict" : "UNKNOWN",
     "candidate" : [ "publish", "read" ],
-    "accepted" : false,
-    "execution" : "INVALID_REPLAY"
+    "accepted" : false
   }, {
+    "execution" : "INCOMPLETE",
     "verdict" : "UNKNOWN",
     "candidate" : [ "publish", "replace" ],
-    "accepted" : false,
-    "execution" : "INCOMPLETE"
+    "accepted" : false
   } ],
   "order" : {
     "actions" : [ "publish", "replace", "read" ],
@@ -49,14 +49,14 @@
     "complete" : true
   },
   "schedules" : [ {
-    "runId" : "d491c3f8-5575-491f-a8cd-d11231e1e58e",
+    "runId" : "114f07ff-4033-47a5-a0d1-e672fa2ae106",
     "rule" : "published-title-survives-restart",
     "execution" : "INVALID_REPLAY",
     "verdict" : "UNKNOWN",
     "events" : [ ],
     "detail" : "Required action absent"
   }, {
-    "runId" : "063f8dbd-3300-4d79-9dc4-f4f23ff70fa0",
+    "runId" : "40591722-a13d-40fa-9925-4d6e0fd06c8e",
     "rule" : "published-title-survives-restart",
     "execution" : "INVALID_REPLAY",
     "verdict" : "UNKNOWN",

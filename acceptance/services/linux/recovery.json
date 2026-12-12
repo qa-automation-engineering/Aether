@@ -1,0 +1,25 @@
+{
+  "restoredSource": "durably saved checkpoint on an independent fresh path",
+  "format": 2,
+  "filesVerified": 967,
+  "archiveSha256": "d76790da05ba12273fb39eec6af686cc4912e7d37ecc38896265cd01c295368e",
+  "checkpoint": "Aether_20261212T203140848812Z.zip",
+  "previousCommit": "4ec1b743eb3b353eb88675f94701f86fae47af65",
+  "rejectedTruncatedCopy": true,
+  "sourceEdits": [
+    "M benchmarks/service-comparison/run.py",
+    "M engine/src/main/java/io/aether/Fixture.java",
+    "M engine/src/main/java/io/aether/FixtureOwnership.java",
+    "M engine/src/main/java/io/aether/ServiceCase.java",
+    "M engine/src/main/java/io/aether/ServiceCommands.java",
+    "M engine/src/main/java/io/aether/ServiceRun.java",
+    "M engine/src/main/java/io/aether/model/ModelProcess.java",
+    "M tools/with_postgres.py"
+  ],
+  "newFiles": [
+    ".jqwik-database",
+    "tools/verify_service_controls.py"
+  ],
+  "cleanBuild": true,
+  "restoredAdapterContract": true
+}

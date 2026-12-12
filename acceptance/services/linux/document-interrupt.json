@@ -1,0 +1,20 @@
+{
+  "exit": 130,
+  "search": {
+    "inconclusive": 0,
+    "max": 24,
+    "strategy": "guided",
+    "seed": 17,
+    "executed": 1,
+    "exit": 130,
+    "budgetSeconds": 600,
+    "checked": 0
+  },
+  "result": {
+    "runId": "0678d186-862d-48f6-9c75-41221d266c17",
+    "execution": "INTERRUPTED",
+    "verdict": "UNKNOWN",
+    "evidence": [],
+    "detail": "FileLockInterruptionException: null"
+  }
+}
