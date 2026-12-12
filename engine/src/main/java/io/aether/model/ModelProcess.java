@@ -1,6 +1,7 @@
 package io.aether.model;
 
 import java.io.IOException;
+import java.nio.file.AccessDeniedException;
 import java.nio.file.FileAlreadyExistsException;
 import java.nio.file.Files;
 import java.nio.file.LinkOption;
@@ -89,18 +90,42 @@ public final class ModelProcess {
                     var children=process.descendants().toList();
                     children.reversed().forEach(ProcessHandle::destroyForcibly);
                     process.destroyForcibly();
-                    if (!process.waitFor(5,TimeUnit.SECONDS)) throw new IOException("Model worker did not exit");
+                    if (!process.waitFor(5,TimeUnit.SECONDS)) throw new IllegalStateException("Model worker did not exit");
+                    var remaining=children.stream().filter(ProcessHandle::isAlive)
+                            .map(ProcessHandle::onExit).toArray(java.util.concurrent.CompletableFuture[]::new);
+                    try {
+                        java.util.concurrent.CompletableFuture.allOf(remaining).get(3,TimeUnit.SECONDS);
+                    } catch(java.util.concurrent.TimeoutException timeout) {
+                        System.err.println("A descendant is still terminating. Check fixture ownership before cleanup.");
+                    }
                 }
             }
         } finally {
             if(stage!=null && destination!=null && service && Files.isDirectory(stage.resolve("result"))){
                 Path partial=destination.resolveSibling(destination.getFileName()+".incomplete-"+java.util.UUID.randomUUID());
-                Files.move(stage.resolve("result"),partial);
-                System.err.println("Incomplete observations: "+partial.getFileName());
+                Path retained=preservePartial(stage.resolve("result"),partial);
+                System.err.println("Incomplete observations: "+retained);
+                if (retained.startsWith(stage)) stage=null; // Keep the original journal when the OS holds a handle.
             }
             if(stage!=null) try(var paths=Files.walk(stage)){
                 for(var path:paths.sorted(Comparator.reverseOrder()).toList()) Files.deleteIfExists(path);
             }
         }
+    }
+
+    private static Path preservePartial(Path source,Path destination) throws IOException {
+        // NTFS may hold a directory handle briefly after terminating a process.
+        for (int attempt=0;attempt<8;attempt++) {
+            try {
+                return Files.move(source,destination);
+            } catch (AccessDeniedException busy) {
+                if (attempt==7) break;
+                java.util.concurrent.locks.LockSupport.parkNanos(TimeUnit.MILLISECONDS.toNanos(100));
+            } catch (IOException unavailable) {
+                if (!Files.isDirectory(source)) throw unavailable;
+                break;
+            }
+        }
+        return source;
     }
 }

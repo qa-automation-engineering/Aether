@@ -27,7 +27,7 @@ public final class StalledAdapter implements ServiceAdapter {
     }
 }
 """
-def verify(runtime,fixture,sdk,out):
+def verify(runtime,fixture,sdk,out,deadline):
     out.mkdir(parents=True,exist_ok=False)
     source=out/"StalledAdapter.java";source.write_text(SOURCE)
     services=out/"resources/META-INF/services";services.mkdir(parents=True)
@@ -40,10 +40,10 @@ def verify(runtime,fixture,sdk,out):
     base=["java","-jar",str(runtime)]
     now=time.monotonic()
     with (out/"cli.log").open("w") as log:
-        proc=subprocess.run(base+["explore","--config",str(cfg),"--timeout-seconds","15","--out",str(out/"experiment")],
-                            env=env,stdout=log,stderr=log,timeout=46)
+        proc=subprocess.run(base+["explore","--config",str(cfg),"--timeout-seconds",str(deadline),"--out",str(out/"experiment")],
+                            env=env,stdout=log,stderr=log,timeout=deadline+31)
     elapsed=time.monotonic()-now
-    if proc.returncode!=30 or not marker.is_file() or (out/"experiment").exists() or elapsed>=45:
+    if proc.returncode!=30 or not marker.is_file() or (out/"experiment").exists() or elapsed>=deadline+30:
         raise RuntimeError("Expected a confirmed provider stall, a bounded exit and no completed experiment")
     def cli(*args):
         p=subprocess.run(base+list(args),env=env,capture_output=True,text=True,check=True,timeout=20)
@@ -54,8 +54,9 @@ def verify(runtime,fixture,sdk,out):
         cli("cleanup-fixture","--id",item["schema"])
     assert not json.loads(cli("fixtures"))
     (out/"receipt.json").write_text(json.dumps(dict(runtime=hashlib.sha256(runtime.read_bytes()).hexdigest(),exit=proc.returncode,
-            enteredRun=marker.read_text(),deadlineSeconds=15,elapsedSeconds=round(elapsed,3),recovered=len(owned),remaining=[]),indent=2))
+            enteredRun=marker.read_text(),deadlineSeconds=deadline,elapsedSeconds=round(elapsed,3),recovered=len(owned),remaining=[]),indent=2))
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for n in ["runtime","fixture","sdk","output"]:p.add_argument(n,type=Path)
-    a=p.parse_args();verify(a.runtime.resolve(),a.fixture.resolve(),a.sdk.resolve(),a.output.resolve())
+    p.add_argument("--deadline",type=int,default=15,choices=range(5,121),metavar="5..120")
+    a=p.parse_args();verify(a.runtime.resolve(),a.fixture.resolve(),a.sdk.resolve(),a.output.resolve(),a.deadline)
