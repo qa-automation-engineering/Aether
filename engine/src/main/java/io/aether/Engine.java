@@ -11,31 +11,39 @@ public final class Engine {
         return evaluate(recipe.steps(),factory,Engine::publicationOutcome);
     }
     public static Run evaluate(List<Step> steps,Factory factory, ObservedRule rule) {
-        return evaluate(steps, factory, rule, observation -> {});
+        return evaluate(steps, factory, rule, observation -> {}, () -> false);
     }
     @FunctionalInterface
     interface Recorder { void append(Observation observation) throws IOException; }
 
     static Run replay(Recipe recipe, Factory factory, Recorder recorder) {
-        return evaluate(recipe.steps(), factory, Engine::publicationOutcome, recorder);
+        return replay(recipe,factory,recorder,() -> false);
     }
 
-    private static Run evaluate(List<Step> steps, Factory factory, ObservedRule rule, Recorder recorder) {
+    static Run replay(Recipe recipe, Factory factory, Recorder recorder,java.util.function.BooleanSupplier stopping) {
+        return evaluate(recipe.steps(), factory, Engine::publicationOutcome, recorder,stopping);
+    }
+
+    private static Run evaluate(List<Step> steps, Factory factory, ObservedRule rule, Recorder recorder,java.util.function.BooleanSupplier stopping) {
         String id=UUID.randomUUID().toString();
         List<Observation> evidence=new ArrayList<>();
         try (var fixture=factory.open()){
             for(var step:List.copyOf(steps)){
+                if(stopping.getAsBoolean()) throw new InterruptedException("Search cancelled");
                 var observation=fixture.apply(step);
                 if(observation.step()!=step)throw new IllegalStateException("Observation belongs to a different step");
                 recorder.append(observation);
                 evidence.add(observation);
             }
+            if(stopping.getAsBoolean()) throw new InterruptedException("Search cancelled");
             var verdict=rule.evaluate(List.copyOf(evidence));
             return new Run(id,verdict==ObservedRule.Outcome.UNKNOWN?"INVALID_REPLAY":"COMPLETED",
                 verdict.name(),evidence,verdict==ObservedRule.Outcome.UNKNOWN?"Required observations absent":"");
         } catch(Exception e){
-            if(e instanceof InterruptedException)Thread.currentThread().interrupt();
-            return new Run(id,e instanceof InterruptedException?"INTERRUPTED":"ENV_ERROR","UNKNOWN",evidence,e.getClass().getSimpleName()+": "+e.getMessage());
+            boolean interrupted=e instanceof InterruptedException || e instanceof java.nio.channels.ClosedByInterruptException
+                    || Thread.currentThread().isInterrupted();
+            if(interrupted)Thread.currentThread().interrupt();
+            return new Run(id,interrupted?"INTERRUPTED":"ENV_ERROR","UNKNOWN",evidence,e.getClass().getSimpleName()+": "+e.getMessage());
         }
     }
     private static ObservedRule.Outcome publicationOutcome(List<Observation> evidence){

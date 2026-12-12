@@ -1,0 +1,11 @@
+seed,trials,transitions,checked,unknown,length,stop
+0,8,41,49,0,6,FOUND
+1,11,57,68,0,6,FOUND
+2,2,15,17,0,10,FOUND
+3,16,92,108,0,10,FOUND
+4,2,20,22,0,12,FOUND
+5,18,116,134,0,5,FOUND
+6,1,10,11,0,10,FOUND
+7,7,50,57,0,9,FOUND
+8,1,5,6,0,5,FOUND
+9,1,7,8,0,7,FOUND

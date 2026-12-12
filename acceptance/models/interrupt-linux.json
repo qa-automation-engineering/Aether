@@ -1,0 +1,20 @@
+{
+  "exit": 130,
+  "search": {
+    "inconclusive": 0,
+    "checked": 0,
+    "budgetSeconds": 600,
+    "exit": 130,
+    "executed": 1,
+    "seed": 17,
+    "strategy": "guided",
+    "max": 24
+  },
+  "result": {
+    "runId": "d921b373-f5b6-42b6-b8b3-d18053e5d2d7",
+    "execution": "INTERRUPTED",
+    "verdict": "UNKNOWN",
+    "evidence": [],
+    "detail": "InterruptedException: sleep interrupted"
+  }
+}

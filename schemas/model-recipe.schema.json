@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aether local value-model regression recipe",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["model", "version", "rule", "object", "effect", "actions"],
+  "properties": {
+    "model": {"type": "string", "minLength": 1},
+    "version": {"type": "integer", "minimum": 1},
+    "rule": {"type": "string", "minLength": 1},
+    "object": {"type": "string", "minLength": 1},
+    "effect": {"type": "string", "minLength": 1},
+    "actions": {"type": "array", "maxItems": 512, "items": {"type": "string", "minLength": 1}}
+  }
+}

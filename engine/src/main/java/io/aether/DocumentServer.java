@@ -19,11 +19,16 @@ public class DocumentServer {
     private static String jdbc,namespace;
     private static boolean durable;
     public static void main(String[] args) throws Exception {
-        jdbc=args[0];namespace=args[1];durable=Boolean.parseBoolean(args[2]);
+        var controller=ProcessHandle.of(Long.parseLong(System.getenv("AETHER_OWNER_PID"))).orElseThrow();
+        if (!controller.info().startInstant().orElseThrow().toString().equals(System.getenv("AETHER_OWNER_START")))
+            throw new IllegalStateException("Fixture controller identity changed");
+        controller.onExit().thenRun(() -> System.exit(0));
+        jdbc=java.util.Objects.requireNonNull(System.getenv("AETHER_CHILD_JDBC"));
+        namespace=args[0];durable=Boolean.parseBoolean(args[1]);
         SpringApplication app=new SpringApplication(DocumentServer.class);
         app.setDefaultProperties(Map.of("server.address","127.0.0.1","server.port","0","spring.main.banner-mode","off","logging.level.root","ERROR","spring.jmx.enabled","false"));
         var ctx=(ServletWebServerApplicationContext)app.run();
-        Path marker=Path.of(args[3]);
+        Path marker=Path.of(args[2]);
         Path temp=marker.resolveSibling("ready.tmp");
         Files.writeString(temp,Integer.toString(ctx.getWebServer().getPort()));
         Files.move(temp,marker,StandardCopyOption.ATOMIC_MOVE);

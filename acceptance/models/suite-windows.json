@@ -1,0 +1,112 @@
+{
+  "command": "mvnw.cmd -B -ntp verify",
+  "java": "21.0.13.1",
+  "database": "PostgreSQL 16",
+  "exit": 0,
+  "suites": [
+    {
+      "name": "io.aether.EngineTest",
+      "tests": "7",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "0.54"
+    },
+    {
+      "name": "io.aether.EventualTest",
+      "tests": "1",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "0.01"
+    },
+    {
+      "name": "io.aether.FixtureOwnershipTest",
+      "tests": "4",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "1.528"
+    },
+    {
+      "name": "io.aether.HistoryTest",
+      "tests": "2",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "0.006"
+    },
+    {
+      "name": "io.aether.HttpBoundaryTest",
+      "tests": "1",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "6.725"
+    },
+    {
+      "name": "io.aether.IntegrityTest",
+      "tests": "2",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "9.548"
+    },
+    {
+      "name": "io.aether.InterruptionTest",
+      "tests": "1",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "0.005"
+    },
+    {
+      "name": "io.aether.LedgerCheckTest",
+      "tests": "5",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "0.012"
+    },
+    {
+      "name": "io.aether.LedgerSnapshotIntegrationTest",
+      "tests": "2",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "0.374"
+    },
+    {
+      "name": "io.aether.ModelSearchTest",
+      "tests": "6",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "0.033"
+    },
+    {
+      "name": "io.aether.ObserverContractTest",
+      "tests": "1",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "0.003"
+    },
+    {
+      "name": "io.aether.OrderAnalysisTest",
+      "tests": "2",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "0.009"
+    },
+    {
+      "name": "io.aether.ProgressLogTest",
+      "tests": "2",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "0.028"
+    }
+  ]
+}

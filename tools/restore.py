@@ -15,20 +15,24 @@ def restore(source, destination):
         try:
             with zipfile.ZipFile(path) as z:
                 manifest=json.loads(z.read("CHECKPOINT.json"))
+                if manifest.get("format", 1) not in (1, 2):
+                    raise ValueError("Unsupported checkpoint format")
                 names=set(z.namelist())
                 if len(names)!=len(z.namelist()) or names!=set(manifest["files"])|{"CHECKPOINT.json"}:
                     raise ValueError("Incomplete checkpoint")
                 for name,digest in manifest["files"].items():
+                    if "\\" in name or pathlib.PureWindowsPath(name).drive or ".." in pathlib.PurePosixPath(name).parts:
+                        raise ValueError("Invalid archive path")
                     target=(stage/name).resolve()
                     if stage.resolve() not in target.parents: raise ValueError("Invalid archive path")
                     data=z.read(name)
                     if hashlib.sha256(data).hexdigest()!=digest: raise ValueError("Checksum mismatch")
                     target.parent.mkdir(parents=True,exist_ok=True)
                     target.write_bytes(data)
-                    if name.endswith("mvnw"):target.chmod(0o755)
+                    if name in manifest.get("executable", ("mvnw","aether")):target.chmod(0o755)
             stage.rename(destination)
             return path,manifest["next"]
-        except (ValueError,KeyError,zipfile.BadZipFile) as ex:
+        except (ValueError,KeyError,zipfile.BadZipFile,EOFError) as ex:
             print(f"Rejected {path.name}: {ex}")
         finally:
             if stage.exists():shutil.rmtree(stage)

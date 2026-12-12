@@ -1,2 +1,6 @@
+# 0.2.0
+
+Local JAR providers define application actions and independent assertions. The engine explores repeated actions, records coverage, reduces failing histories, verifies precedence constraints and exports a standalone JUnit regression with a small replay runtime. Search distinguishes a checked run from a wholly inconclusive run. PostgreSQL fixtures use recoverable ownership receipts. The original 1.0 acceptance criteria and remaining requirements are tracked in acceptance/models/STATUS.md.
+
 # 0.1.0
 First implementation of document durability exploration and independent replay on Linux and Windows. Includes owned local HTTP service, database observers, bounded schedule enumeration, verified finding bundles, shrinking and JUnit export. Independent integration tests cover accepted transfer retries, one-item reservations and real socket disconnects. See acceptance/STATUS.md for the open requirements of the 1.0 specification.

@@ -19,18 +19,24 @@ final class Fixture implements Scenario {
     private boolean restartedSincePublish;
     Fixture(boolean durable) throws Exception {
         this.durable=durable;
-        runDir=Files.createTempDirectory("aether-child-");db=new Db();
+        runDir=Files.createTempDirectory("aether-child-");
+        try { db=new Db(); } catch(Exception failure) { Files.deleteIfExists(runDir); throw failure; }
         try{start();}catch(Exception e){close();throw e;}
     }
     private void start() throws Exception {
         Path marker=runDir.resolve("port"); Files.deleteIfExists(marker);
         String cp=System.getProperty("surefire.test.class.path",System.getProperty("java.class.path"));
-        child=new ProcessBuilder(Path.of(System.getProperty("java.home"),"bin","java").toString(),
-            "-Xmx192m","-XX:ActiveProcessorCount=2","-cp",cp,DocumentServer.class.getName(),db.url,db.schema,Boolean.toString(durable),marker.toString())
-            .redirectErrorStream(true).redirectOutput(runDir.resolve("server.log").toFile()).start();
+        var builder=new ProcessBuilder(Path.of(System.getProperty("java.home"),"bin","java").toString(),
+            "-Xmx192m","-XX:ActiveProcessorCount=2","-cp",cp,DocumentServer.class.getName(),db.schema,Boolean.toString(durable),marker.toString())
+            .redirectErrorStream(true).redirectOutput(runDir.resolve("server.log").toFile());
+        builder.environment().put("AETHER_CHILD_JDBC",db.url);
+        var controller=ProcessHandle.current();
+        builder.environment().put("AETHER_OWNER_PID",Long.toString(controller.pid()));
+        builder.environment().put("AETHER_OWNER_START",controller.info().startInstant().orElseThrow().toString());
+        child=builder.start();
         long end=System.nanoTime()+TimeUnit.SECONDS.toNanos(40);
         while(!Files.exists(marker)){
-            if(!child.isAlive())throw new IllegalStateException("Fixture startup failed: "+Files.readString(runDir.resolve("server.log")));
+            if(!child.isAlive())throw new IllegalStateException("Fixture startup failed; child exit "+child.exitValue());
             if(System.nanoTime()>end)throw new IllegalStateException("Fixture readiness timed out");
             Thread.sleep(25);
         }
