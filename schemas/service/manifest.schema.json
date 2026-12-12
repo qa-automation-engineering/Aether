@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "manifest",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "caseId",
+    "seed",
+    "engineVersion",
+    "javaVersion",
+    "database",
+    "adapter",
+    "adapterVersion",
+    "rule",
+    "applicationSha256",
+    "files"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "caseId": {
+      "type": "string"
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "engineVersion": {
+      "type": "string"
+    },
+    "javaVersion": {
+      "type": "string"
+    },
+    "database": {
+      "enum": [
+        "SQLite",
+        "PostgreSQL"
+      ]
+    },
+    "adapter": {
+      "type": "string"
+    },
+    "adapterVersion": {
+      "type": "integer"
+    },
+    "rule": {
+      "type": "string"
+    },
+    "applicationSha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "files": {
+      "type": "object",
+      "required": [
+        "recipe.json",
+        "result.json",
+        "evidence.json",
+        "events.jsonl"
+      ],
+      "properties": {
+        "recipe.json": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "result.json": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "evidence.json": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "events.jsonl": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

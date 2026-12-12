@@ -16,10 +16,14 @@ public final class OrderAnalysis {
                          int verifiedSchedules, boolean complete) {}
 
     public static <S> Result analyze(ValueModel<S> model, ModelRecipe recipe, int budget) {
+        return analyze(recipe.actions(),budget,actions->ModelSearch.replay(model,recipe.withActions(actions)).verdict()==FAIL);
+    }
+
+    /** Each accepted weakening is certified by replaying all newly allowed schedules. */
+    public static Result analyze(List<String> actions,int budget,java.util.function.Predicate<List<String>> reproduces) {
         if (budget < 1 || budget > 100_000) throw new IllegalArgumentException("Order budget must be 1..100000");
-        if (ModelSearch.replay(model, recipe).verdict() != FAIL)
-            throw new IllegalArgumentException("The input must reproduce the same violation");
-        int n = recipe.actions().size();
+        if (!reproduces.test(actions)) throw new IllegalArgumentException("The input must reproduce the same violation");
+        int n=actions.size();
         if (n > 10) throw new IllegalArgumentException("Order analysis supports at most ten retained actions");
         // All pairs represent the original total order. Removing a transitive edge alone
         // can leave the poset unchanged; every retained weakening is checked cumulatively.
@@ -27,7 +31,7 @@ public final class OrderAnalysis {
         for (int i = 0; i < n; i++)
             for (int j = i + 1; j < n; j++)
                 edges.add(new Edge(i, j));
-        var search = new Verifier<>(model,recipe,budget);
+        var search = new Verifier(actions,reproduces,budget);
         int verified = 1;
         for (var edge : List.copyOf(edges)) {
             edges.remove(edge);
@@ -39,20 +43,20 @@ public final class OrderAnalysis {
                 if (search.outOfBudget) break;
             }
         }
-        return new Result(recipe.actions(), List.copyOf(edges),search.schedulesExamined, verified,!search.outOfBudget);
+        return new Result(List.copyOf(actions), List.copyOf(edges),search.schedulesExamined, verified,!search.outOfBudget);
     }
 
-    private static final class Verifier<S> {
-        final ValueModel<S> model;
-        final ModelRecipe original;
+    private static final class Verifier {
+        final List<String> original;
+        final java.util.function.Predicate<List<String>> reproduces;
         final int budget;
         final Set<List<String>> confirmed = new HashSet<>();
         int schedulesExamined;
         int schedules;
         boolean outOfBudget;
 
-        Verifier(ValueModel<S> model, ModelRecipe original, int budget) {
-            this.model = model;
+        Verifier(List<String> original,java.util.function.Predicate<List<String>> reproduces,int budget) {
+            this.reproduces = reproduces;
             this.original = original;
             this.budget = budget;
         }
@@ -64,15 +68,15 @@ public final class OrderAnalysis {
                 schedulesExamined++;
                 schedules++;
                 if (confirmed.contains(path)) return true;
-                var candidate = original.withActions(path);
-                if (ModelSearch.replay(model,candidate).verdict() != FAIL) return false;
-                confirmed.add(candidate.actions());
+                var candidate = List.copyOf(path);
+                if (!reproduces.test(candidate)) return false;
+                confirmed.add(candidate);
                 return true;
             }
             for (int i=0; i<used.length; i++) {
                 if (used[i] || blocked(i,edges,used)) continue;
                 used[i]=true;
-                path.add(original.actions().get(i));
+                path.add(original.get(i));
                 boolean ok=enumerate(edges,used,path);
                 path.removeLast();
                 used[i]=false;

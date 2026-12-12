@@ -13,8 +13,8 @@ MUTATIONS=[
     ("reducer-retains-all-actions","ModelSearch.java",
      "while (!current.actions().isEmpty()) {","while (current.actions().size() > 512) {"),
     ("accept-order-without-same-failure","OrderAnalysis.java",
-     "if (ModelSearch.replay(model,candidate).verdict() != FAIL) return false;",
-     "ModelSearch.replay(model,candidate);"),
+     "if (!reproduces.test(candidate)) return false;",
+     "reproduces.test(candidate);"),
     ("keep-unverified-order-at-budget","OrderAnalysis.java",
      "edges.add(edge);\n                if (search.outOfBudget) break;",
      "if (search.outOfBudget) break;\n                edges.add(edge);")

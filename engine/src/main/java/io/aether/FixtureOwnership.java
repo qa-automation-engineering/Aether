@@ -108,8 +108,9 @@ final class FixtureOwnership implements AutoCloseable {
 
     static void recover(Path root,String schema,String database) throws Exception {
         requireSchema(schema);
-        if (database == null) throw new IllegalArgumentException("Set AETHER_PG_URL to the original fixture database");
+
         Path dir=root.resolve(schema);
+        if(!Files.exists(dir,LinkOption.NOFOLLOW_LINKS))return;
         Path marker=dir.resolve("owner.lock"), file=dir.resolve("receipt.json");
         if (!Files.isDirectory(dir,LinkOption.NOFOLLOW_LINKS) || !ordinary(marker) || !ordinary(file))
             throw new IllegalArgumentException("Incomplete ownership receipt");
@@ -118,9 +119,11 @@ final class FixtureOwnership implements AutoCloseable {
              var lock=channel.tryLock()) {
             if(lock==null) throw new IllegalArgumentException("Fixture is active");
             var receipt=Bundle.JSON.readValue(file.toFile(),Receipt.class);
-            if(!schema.equals(receipt.schema()) || !databaseDigest(database).equals(receipt.databaseDigest()))
+            Path sqlite=dir.toAbsolutePath().resolve("fixture.sqlite");
+            boolean local=databaseDigest("jdbc:sqlite:"+sqlite).equals(receipt.databaseDigest());
+            if(!schema.equals(receipt.schema()) || (!local && (database==null || !databaseDigest(database).equals(receipt.databaseDigest()))))
                 throw new IllegalArgumentException("Fixture database or schema differs from receipt");
-            try (Connection c=Db.connect(database)) {
+            if(local){removeSqlite(sqlite,receipt);} else try (Connection c=Db.connect(database)) {
                 c.setAutoCommit(false);
                 boolean exists;
                 try (var query=c.prepareStatement("select exists(select 1 from pg_namespace where nspname=?)")) {
@@ -136,6 +139,23 @@ final class FixtureOwnership implements AutoCloseable {
         }
         Files.deleteIfExists(marker);
         Files.deleteIfExists(dir);
+    }
+
+    static void removeSqlite(Path path,Receipt receipt) throws Exception {
+        if(!Files.exists(path,LinkOption.NOFOLLOW_LINKS))return;
+        if(!ordinary(path))throw new IllegalArgumentException("SQLite ownership file differs");
+        try(var c=java.sql.DriverManager.getConnection("jdbc:sqlite:"+path);var stmt=c.createStatement();
+            var rows=stmt.executeQuery("select id,token from fixture_owner")){
+            if(!rows.next() || !receipt.schema().equals(rows.getString(1)) || !receipt.token().equals(rows.getString(2)) || rows.next())
+                throw new IllegalStateException("Fixture ownership mismatch");
+        }
+        for(String suffix:List.of("-wal","-shm","-journal","")){
+            Path part=path.resolveSibling(path.getFileName()+suffix);
+            if(Files.exists(part,LinkOption.NOFOLLOW_LINKS) && !ordinary(part))
+                throw new IllegalArgumentException("Unexpected SQLite resource");
+        }
+        for(String suffix:List.of("-wal","-shm","-journal",""))
+            Files.deleteIfExists(path.resolveSibling(path.getFileName()+suffix));
     }
 
     static void dropOwned(Connection c,Receipt receipt) throws Exception {

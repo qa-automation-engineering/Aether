@@ -17,7 +17,17 @@ final class Fixture implements Scenario {
     private URI uri;
     private String expected="Draft";
     private boolean restartedSincePublish;
+    private final String application;
+    private final Path serviceJar;
+    private final long deadline;
+    private boolean closed;
     Fixture(boolean durable) throws Exception {
+        this(durable,DocumentServer.class.getName(),null,Long.MAX_VALUE);
+    }
+    Fixture(boolean durable,String application,Path serviceJar,long deadline) throws Exception {
+        this.application=application;
+        this.serviceJar=serviceJar;
+        this.deadline=deadline;
         this.durable=durable;
         runDir=Files.createTempDirectory("aether-child-");
         try { db=new Db(); } catch(Exception failure) { Files.deleteIfExists(runDir); throw failure; }
@@ -26,8 +36,9 @@ final class Fixture implements Scenario {
     private void start() throws Exception {
         Path marker=runDir.resolve("port"); Files.deleteIfExists(marker);
         String cp=System.getProperty("surefire.test.class.path",System.getProperty("java.class.path"));
+        if(serviceJar!=null) cp=serviceJar.toAbsolutePath()+java.io.File.pathSeparator+cp;
         var builder=new ProcessBuilder(Path.of(System.getProperty("java.home"),"bin","java").toString(),
-            "-Xmx192m","-XX:ActiveProcessorCount=2","-cp",cp,DocumentServer.class.getName(),db.schema,Boolean.toString(durable),marker.toString())
+            "-Xmx192m","-XX:ActiveProcessorCount=2","-cp",cp,application,db.schema,Boolean.toString(durable),marker.toString())
             .redirectErrorStream(true).redirectOutput(ProcessBuilder.Redirect.DISCARD);
         builder.environment().put("AETHER_CHILD_JDBC",db.url);
         var controller=ProcessHandle.current();
@@ -37,7 +48,7 @@ final class Fixture implements Scenario {
         long end=System.nanoTime()+TimeUnit.SECONDS.toNanos(40);
         while(!Files.exists(marker)){
             if(!child.isAlive())throw new IllegalStateException("Fixture startup failed; child exit "+child.exitValue());
-            if(System.nanoTime()>end)throw new IllegalStateException("Fixture readiness timed out");
+            if(System.nanoTime()>Math.min(end,deadline))throw new IllegalStateException("Fixture readiness timed out");
             Thread.sleep(25);
         }
         uri=URI.create("http://127.0.0.1:"+Files.readString(marker)+"/document/title");
@@ -55,6 +66,20 @@ final class Fixture implements Scenario {
         if(r.statusCode()!=200)throw new IllegalStateException("Fixture HTTP "+r.statusCode());
         return r.body();
     }
+    java.net.http.HttpResponse<String> serviceRequest(String method,String path,String body) throws Exception {
+        URI local=URI.create(path);
+        if (!path.startsWith("/") || local.isAbsolute() || local.getRawAuthority()!=null || path.startsWith("//"))
+            throw new IllegalArgumentException("Expected an application-relative path");
+        long remaining=java.util.concurrent.TimeUnit.NANOSECONDS.toMillis(deadline-System.nanoTime());
+        if(remaining<=0)throw new java.util.concurrent.TimeoutException("Service deadline");
+        var builder=HttpRequest.newBuilder(uri.resolve(local)).timeout(Duration.ofMillis(Math.min(5000,remaining)))
+                .header("Content-Type","application/json; charset=utf-8")
+                .method(method,body.isEmpty()?HttpRequest.BodyPublishers.noBody():HttpRequest.BodyPublishers.ofString(body));
+        String authorization=System.getenv("AETHER_FIXTURE_AUTHORIZATION");
+        if(authorization!=null)builder.header("Authorization",authorization);
+        return http.send(builder.build(),HttpResponse.BodyHandlers.ofString(java.nio.charset.StandardCharsets.UTF_8));
+    }
+    long processId(){return child.pid();}
     URI ownedEndpoint(String path){return uri.resolve(path);}
     java.sql.Connection observationConnection() throws java.sql.SQLException{return Db.open(db.url,db.schema);}
     void restartOwnedProcess() throws Exception {stop();start();}
@@ -71,6 +96,8 @@ final class Fixture implements Scenario {
         };
     }
     public void close() throws Exception {
+        if(closed)return;
+        closed=true;
         try{stop();}finally{try{db.close();}finally{
             http.close();
             try(var files=Files.list(runDir)){for(Path p:files.toList())Files.deleteIfExists(p);}

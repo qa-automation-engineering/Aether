@@ -47,6 +47,26 @@ class FixtureOwnershipTest {
         }
     }
 
+    @Test void sqliteRecoveryProtectsOtherOwnersAndCanBeRetried() throws Exception {
+        var builder=new ProcessBuilder(Path.of(System.getProperty("java.home"),"bin","java").toString(),
+                "-cp",System.getProperty("surefire.test.class.path"),CrashWorker.class.getName(),root.resolve("crashed").toString());
+        builder.environment().remove("AETHER_PG_URL");
+        builder.environment().put("AETHER_STATE_DIR",root.toString());
+        var child=builder.start();assertTrue(child.waitFor(20,TimeUnit.SECONDS));assertEquals(0,child.exitValue());
+        String id=Files.readString(root.resolve("crashed"));
+        Path file=root.resolve(id).resolve("receipt.json");
+        String original=Files.readString(file);
+        var receipt=Bundle.JSON.readValue(original,FixtureOwnership.Receipt.class);
+        Bundle.JSON.writeValue(file.toFile(),new FixtureOwnership.Receipt(id,"wrong",receipt.databaseDigest()));
+        assertThrows(IllegalStateException.class,()->FixtureOwnership.recover(root,id,null));
+        assertTrue(Files.isRegularFile(root.resolve(id).resolve("fixture.sqlite")));
+        Files.writeString(file,original);
+        var neighbor=Files.writeString(root.resolve("unrelated.sqlite"),"owned elsewhere");
+        FixtureOwnership.recover(root,id,null);FixtureOwnership.recover(root,id,null);
+        assertEquals("owned elsewhere",Files.readString(neighbor));
+        assertFalse(Files.exists(root.resolve(id)));
+    }
+
     @Test void isolatedPostgresSchemaRecoveredAfterControllerTermination() throws Exception {
         String url=System.getenv("AETHER_PG_URL");
         assumeTrue(url!=null,"Requires a PostgreSQL fixture");

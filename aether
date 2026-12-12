@@ -1,6 +1,6 @@
 #!/bin/sh
 set -eu
 root=$(CDPATH= cd -- "$(dirname "$0")" && pwd)
-jar="$root/target/aether-0.2.1.jar"
-if [ ! -f "$jar" ]; then jar="$root/distribution/aether-0.2.1.jar"; fi
+jar="$root/target/aether-0.3.0.jar"
+if [ ! -f "$jar" ]; then jar="$root/distribution/aether-0.3.0.jar"; fi
 exec java -jar "$jar" "$@"

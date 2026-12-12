@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "event",
+  "type": "object",
+  "required": [
+    "runId",
+    "event"
+  ],
+  "properties": {
+    "runId": {
+      "type": "string"
+    },
+    "event": {
+      "type": "object",
+      "required": [
+        "ordinal",
+        "action",
+        "observed"
+      ],
+      "properties": {
+        "ordinal": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "action": {
+          "type": "string"
+        },
+        "observed": {
+          "type": "object",
+          "required": [
+            "phase",
+            "object",
+            "logicalObject",
+            "expected",
+            "actual",
+            "outcome"
+          ],
+          "properties": {
+            "phase": {
+              "type": "string"
+            },
+            "object": {
+              "type": "string"
+            },
+            "logicalObject": {
+              "type": "string"
+            },
+            "expected": {
+              "type": "string"
+            },
+            "actual": {
+              "type": "string"
+            },
+            "outcome": {
+              "enum": [
+                "PENDING",
+                "UNKNOWN",
+                "VIOLATED",
+                "SATISFIED"
+              ]
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

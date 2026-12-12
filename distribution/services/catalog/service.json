@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "fixture": "service",
+  "id": "catalog",
+  "version": 1,
+  "rule": "read-title-in-nfc",
+  "adapter": "adapter.jar",
+  "baseline": "baseline.jar",
+  "durable": "durable.jar"
+}

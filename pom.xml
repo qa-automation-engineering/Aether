@@ -1,5 +1,5 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion>
-<groupId>io.aetherqa</groupId><artifactId>aether</artifactId><version>0.2.1</version>
+<groupId>io.aetherqa</groupId><artifactId>aether</artifactId><version>0.3.0</version>
 <name>Aether</name><description>Local Java regression evidence and replay</description>
 <properties><maven.compiler.release>21</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding></properties>
 <dependencies>

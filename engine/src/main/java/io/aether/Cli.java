@@ -35,10 +35,18 @@ public class Cli {
             return result;
         }
         Map<String,String> opts=new HashMap<>();for(int i=1;i<args.length;i+=2){
-            if(i+1>=args.length||!Set.of("--out","--case","--seed","--mode","--max","--strategy","--budget","--config","--journal","--snapshot","--id").contains(args[i])||opts.put(args[i],args[i+1])!=null)throw new IllegalArgumentException("Invalid arguments");
+            if(i+1>=args.length||!Set.of("--out","--case","--seed","--mode","--max","--strategy","--budget","--config","--journal","--snapshot","--id","--timeout-seconds","--order-budget").contains(args[i])||opts.put(args[i],args[i+1])!=null)throw new IllegalArgumentException("Invalid arguments");
         }
         if(opts.containsKey("--config")){
             var config=Bundle.JSON.readTree(Path.of(opts.get("--config")).toFile());
+            if(config.path("schemaVersion").asInt()==2 && "service".equals(config.path("fixture").asText())) {
+                if(!Boolean.getBoolean("aether.service.worker"))
+                    return io.aether.model.ModelProcess.runService(args,
+                            Math.toIntExact(ServiceCommands.budget(opts.getOrDefault("--budget","10m"))+30));
+                int result=ServiceCommands.execute(args[0],Path.of(opts.get("--config")),opts);
+                Files.writeString(Path.of(System.getProperty("aether.service.receipt")),Integer.toString(result),StandardOpenOption.CREATE_NEW);
+                return result;
+            }
             if(!config.isObject() || config.path("schemaVersion").asInt()!=1 ||
                     !"document".equals(config.path("fixture").asText()))throw new IllegalArgumentException("Invalid fixture configuration");
             if(config.has("mode"))opts.putIfAbsent("--mode",config.get("mode").asText());

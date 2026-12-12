@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "result",
+  "type": "object",
+  "required": [
+    "runId",
+    "rule",
+    "execution",
+    "verdict",
+    "events",
+    "detail"
+  ],
+  "properties": {
+    "runId": {
+      "type": "string"
+    },
+    "rule": {
+      "type": "string"
+    },
+    "execution": {
+      "enum": [
+        "COMPLETED",
+        "ENV_ERROR",
+        "INTERRUPTED",
+        "INCOMPLETE",
+        "INVALID_REPLAY"
+      ]
+    },
+    "verdict": {
+      "enum": [
+        "SATISFIED",
+        "VIOLATED",
+        "UNKNOWN"
+      ]
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ordinal",
+          "action",
+          "observed"
+        ],
+        "properties": {
+          "ordinal": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "action": {
+            "type": "string"
+          },
+          "observed": {
+            "type": "object",
+            "required": [
+              "phase",
+              "object",
+              "logicalObject",
+              "expected",
+              "actual",
+              "outcome"
+            ],
+            "properties": {
+              "phase": {
+                "type": "string"
+              },
+              "object": {
+                "type": "string"
+              },
+              "logicalObject": {
+                "type": "string"
+              },
+              "expected": {
+                "type": "string"
+              },
+              "actual": {
+                "type": "string"
+              },
+              "outcome": {
+                "enum": [
+                  "PENDING",
+                  "UNKNOWN",
+                  "VIOLATED",
+                  "SATISFIED"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "detail": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

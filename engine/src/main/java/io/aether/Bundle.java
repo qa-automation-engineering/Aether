@@ -25,7 +25,7 @@ final class Bundle {
         JSON.writeValue(stage.resolve("recipe.json").toFile(),recipe);
         JSON.writeValue(stage.resolve("result.json").toFile(),run);
         JSON.writeValue(stage.resolve("evidence.json").toFile(),run.evidence());
-        JSON.writeValue(stage.resolve("fixture.json").toFile(),Map.of("ruleVersion",1,"initialTitle","Draft","java",System.getProperty("java.version"),"engine","0.2.1","database",System.getenv("AETHER_PG_URL")==null?"sqlite":"postgresql"));
+        JSON.writeValue(stage.resolve("fixture.json").toFile(),Map.of("ruleVersion",1,"initialTitle","Draft","java",System.getProperty("java.version"),"engine","0.3.0","database",System.getenv("AETHER_PG_URL")==null?"sqlite":"postgresql"));
         var compact=JSON.writer().without(SerializationFeature.INDENT_OUTPUT);
         List<History.Event> history=new ArrayList<>();
         try(var out=Files.newBufferedWriter(stage.resolve("events.jsonl"))){

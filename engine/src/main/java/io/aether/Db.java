@@ -12,18 +12,19 @@ final class Db implements AutoCloseable {
     private final FixtureOwnership owner;
     Db() throws Exception {
         String configured=System.getenv("AETHER_PG_URL");
-        file=configured==null?Files.createTempFile("aether-fixture-", ".sqlite"):null;
+        schema="ae_"+UUID.randomUUID().toString().replace("-","");
+        var root=FixtureOwnership.root().toAbsolutePath();
+        file=configured==null?root.resolve(schema).resolve("fixture.sqlite"):null;
         url=file!=null?"jdbc:sqlite:"+file:configured;
         if(file==null) validateUrl(url);
-        schema="ae_"+UUID.randomUUID().toString().replace("-","");
-        owner=file==null?FixtureOwnership.create(FixtureOwnership.root(),schema,url):null;
+        owner=FixtureOwnership.create(root,schema,url);
         boolean committing=false;
         try(Connection c=raw(); Statement s=c.createStatement()) {
             c.setAutoCommit(false);
             if(file==null){s.execute("create schema "+schema);s.execute("set search_path to "+schema);}
             s.execute("create table fixture_owner(id varchar(64) primary key, token varchar(64) not null)");
             try(var insert=c.prepareStatement("insert into fixture_owner values (?,?)")){
-                insert.setString(1,schema);insert.setString(2,owner==null?schema:owner.receipt.token());
+                insert.setString(1,schema);insert.setString(2,owner.receipt.token());
                 insert.executeUpdate();
             }
             s.execute("create table document(id integer primary key, title varchar(80) not null)");
@@ -38,7 +39,7 @@ final class Db implements AutoCloseable {
             c.commit();
         } catch(Exception failure) {
             // A failure during commit has an uncertain outcome. Retain the receipt for recovery.
-            if (owner == null) Files.deleteIfExists(file);
+            if (file!=null) {Files.deleteIfExists(file);owner.forget();}
             else if (committing) owner.close();
             else owner.forget();
             throw failure;
@@ -74,7 +75,11 @@ final class Db implements AutoCloseable {
         }
     }
     public void close() throws Exception {
-        if(file!=null){ Files.deleteIfExists(file);return; }
+        if(file!=null){
+            try { FixtureOwnership.removeSqlite(file,owner.receipt); }
+            catch(Exception failure){owner.close();throw failure;}
+            owner.forget();return;
+        }
         try(Connection c=raw()){
             c.setAutoCommit(false);
             FixtureOwnership.dropOwned(c,owner.receipt);

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "config",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "fixture",
+    "adapter",
+    "baseline",
+    "durable",
+    "id",
+    "rule",
+    "version"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "fixture": {
+      "const": "service"
+    },
+    "adapter": {
+      "type": "string"
+    },
+    "baseline": {
+      "type": "string"
+    },
+    "durable": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "rule": {
+      "type": "string"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "additionalProperties": false
+}

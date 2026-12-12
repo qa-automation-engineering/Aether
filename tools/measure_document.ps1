@@ -6,7 +6,7 @@ $ErrorActionPreference = 'Stop'
 if (Test-Path $Work) {throw 'Measurement requires a new work directory'}
 New-Item -ItemType Directory $Work | Out-Null
 $workDir = (Resolve-Path $Work).Path
-$jar = (Resolve-Path (Join-Path $PSScriptRoot '..\target\aether-0.2.1.jar')).Path
+$jar = (Resolve-Path (Join-Path $PSScriptRoot '..\target\aether-0.3.0.jar')).Path
 $java = Join-Path $env:JAVA_HOME 'bin\java.exe'
 $listener = [System.Net.Sockets.TcpListener]::new([System.Net.IPAddress]::Loopback,0)
 $listener.Start()

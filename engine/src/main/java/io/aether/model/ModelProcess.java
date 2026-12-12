@@ -15,15 +15,25 @@ public final class ModelProcess {
     private ModelProcess() {}
 
     public static int run(String[] args) throws Exception {
+        return run(args,false,120);
+    }
+
+    public static int runService(String[] args,int seconds) throws Exception {
+        return run(args,true,seconds);
+    }
+
+    private static int run(String[] args,boolean service,int defaultTimeout) throws Exception {
         if (args.length < 2) throw new IllegalArgumentException("Missing model command");
         var command = new ArrayList<String>();
         command.add(Path.of(System.getProperty("java.home"),"bin","java").toString());
-        command.addAll(List.of("-Xmx384m","-Daether.model.worker=true","-cp",System.getProperty("java.class.path"),
-                "io.aether.Cli","model",args[1]));
+        String family=service?"service":"model";
+        String cp=System.getProperty("surefire.test.class.path",System.getProperty("java.class.path"));
+        command.addAll(List.of("-Xmx384m","-Daether."+family+".worker=true","-cp",cp,"io.aether.Cli",args[0]));
+        if(!service)command.add(args[1]);
         Path destination = null;
         int outputIndex = -1;
         Integer seconds = null;
-        for (int i=2; i<args.length; i+=2) {
+        for (int i=service?1:2; i<args.length; i+=2) {
             if (i+1>=args.length) throw new IllegalArgumentException("Missing option value");
             if (args[i].equals("--timeout-seconds")) {
                 if (seconds != null) throw new IllegalArgumentException("Duplicate timeout");
@@ -50,18 +60,18 @@ public final class ModelProcess {
                 stage=Files.createTempDirectory("aether-model-");
             }
             Path receipt=stage.resolve("completed");
-            command.add(1,"-Daether.model.receipt="+receipt);
+            command.add(1,"-Daether."+family+".receipt="+receipt);
             var process=new ProcessBuilder(command).inheritIO().start();
             try {
-                if (!process.waitFor(seconds==null ? 120 : seconds,TimeUnit.SECONDS)) {
-                    System.err.println("Model execution exceeded its wall-clock deadline");
+                if (!process.waitFor(seconds==null ? defaultTimeout : seconds,TimeUnit.SECONDS)) {
+                    System.err.println(family+" exceeded its wall-clock deadline");
                     return 30;
                 }
                 int code=process.exitValue();
                 boolean verdict = code==0 || code==10 || code==40;
                 if (verdict && (!Files.isRegularFile(receipt,LinkOption.NOFOLLOW_LINKS)
                         || !Integer.toString(code).equals(Files.readString(receipt)))) {
-                    System.err.println("Model worker exited before recording its result");
+                    System.err.println(family+" worker exited before recording its result");
                     return 30;
                 }
                 if (destination != null && verdict) {
@@ -76,6 +86,8 @@ public final class ModelProcess {
                 return 130;
             } finally {
                 if (process.isAlive()) {
+                    var children=process.descendants().toList();
+                    children.reversed().forEach(ProcessHandle::destroyForcibly);
                     process.destroyForcibly();
                     if (!process.waitFor(5,TimeUnit.SECONDS)) throw new IOException("Model worker did not exit");
                 }
