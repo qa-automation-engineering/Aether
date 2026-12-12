@@ -27,10 +27,11 @@ final class ServiceSession implements AutoCloseable {
         catch(Exception e){close();throw e;}
     }
     ServiceAdapter.Environment environment() {
+        final Fixture owned=Objects.requireNonNull(fixture,"Closed session");
         return new ServiceAdapter.Environment(){
                 public String runId(){return runId;}
                 public long remainingMillis(){return Math.max(0,TimeUnit.NANOSECONDS.toMillis(deadline-System.nanoTime()));}
-                public java.net.http.HttpResponse<String> request(String m,String p,String b)throws Exception{return fixture.serviceRequest(m,p,b);}
+                public java.net.http.HttpResponse<String> request(String m,String p,String b)throws Exception{return owned.serviceRequest(m,p,b);}
                 public Map<String,String> jsonObject(String body)throws Exception{
                     var node=Bundle.JSON.readTree(body);
                     if(!node.isObject())throw new IllegalArgumentException("HTTP response must be an object");
@@ -38,9 +39,9 @@ final class ServiceSession implements AutoCloseable {
                     for(var field:node.properties())if(field.getValue().isTextual())fields.put(field.getKey(),field.getValue().textValue());
                     return Map.copyOf(fields);
                 }
-                public java.sql.Connection observeDatabase()throws Exception{return fixture.observationConnection();}
-                public long processId(){return fixture.processId();}
-                public void replaceProcess()throws Exception{fixture.restartOwnedProcess();}
+                public java.sql.Connection observeDatabase()throws Exception{return owned.observationConnection();}
+                public long processId(){return owned.processId();}
+                public void replaceProcess()throws Exception{owned.restartOwnedProcess();}
             };
 
     }

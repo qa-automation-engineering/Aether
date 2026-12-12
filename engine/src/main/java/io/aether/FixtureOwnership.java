@@ -133,11 +133,25 @@ final class FixtureOwnership implements AutoCloseable {
                 if (exists) dropOwned(c,receipt);
                 c.commit();
             }
+            removeChildDirectory(dir.resolve("child"));
             Files.delete(file);
         } catch (OverlappingFileLockException e) {
             throw new IllegalArgumentException("Fixture is active");
         }
         Files.deleteIfExists(marker);
+        Files.deleteIfExists(dir);
+    }
+
+    static void removeChildDirectory(Path dir)throws IOException {
+        if(!Files.exists(dir,LinkOption.NOFOLLOW_LINKS))return;
+        if(!Files.isDirectory(dir,LinkOption.NOFOLLOW_LINKS))throw new IOException("Invalid child directory");
+        try(var paths=Files.list(dir)){
+            for(var entry:paths.toList()){
+                if(!java.util.Set.of("port","ready.tmp","catalog-port.tmp").contains(entry.getFileName().toString())
+                        || !ordinary(entry))throw new IOException("Unexpected child artifact");
+            }
+        }
+        for(String name:List.of("port","ready.tmp","catalog-port.tmp"))Files.deleteIfExists(dir.resolve(name));
         Files.deleteIfExists(dir);
     }
 

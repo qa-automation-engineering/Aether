@@ -55,12 +55,21 @@ final class ServiceCommands {
         boolean expired=false;
         while(trials<max && System.nanoTime()<deadline){
             lastStart=System.nanoTime();
-            var result=ServiceRun.run(p,mode,deadline,12,(enabled,history)->{
+            ServiceRun.Result result;
+            var compact=Bundle.JSON.writer().without(com.fasterxml.jackson.databind.SerializationFeature.INDENT_OUTPUT);
+            try(var log=java.nio.channels.FileChannel.open(dest.resolve("trial-"+(trials+1)+".progress.jsonl"),
+                    StandardOpenOption.CREATE_NEW,StandardOpenOption.WRITE)){
+                result=ServiceRun.run(p,mode,deadline,12,(enabled,history)->{
                 if(enabled.isEmpty())return null;
                 var choices=new ArrayList<>(enabled);Collections.shuffle(choices,random);
                 if(strategy.equals("guided"))choices.sort(Comparator.comparingInt(a->seen.getOrDefault(a,0)));
                 String chosen=choices.getFirst();seen.merge(chosen,1,Integer::sum);return chosen;
-            });
+                },event->{
+                    var bytes=java.nio.ByteBuffer.wrap((compact.writeValueAsString(event)+"\n").getBytes(java.nio.charset.StandardCharsets.UTF_8));
+                    while(bytes.hasRemaining())log.write(bytes);
+                    log.force(true);
+                });
+            }
             workEnd=System.nanoTime();
             trials++;
             Bundle.JSON.writeValue(dest.resolve("trial-"+trials+".json").toFile(),result);

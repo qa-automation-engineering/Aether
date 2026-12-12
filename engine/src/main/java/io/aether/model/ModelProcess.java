@@ -93,6 +93,11 @@ public final class ModelProcess {
                 }
             }
         } finally {
+            if(stage!=null && destination!=null && service && Files.isDirectory(stage.resolve("result"))){
+                Path partial=destination.resolveSibling(destination.getFileName()+".incomplete-"+java.util.UUID.randomUUID());
+                Files.move(stage.resolve("result"),partial);
+                System.err.println("Incomplete observations: "+partial.getFileName());
+            }
             if(stage!=null) try(var paths=Files.walk(stage)){
                 for(var path:paths.sorted(Comparator.reverseOrder()).toList()) Files.deleteIfExists(path);
             }

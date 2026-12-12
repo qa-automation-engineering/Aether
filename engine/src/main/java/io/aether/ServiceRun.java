@@ -28,6 +28,10 @@ final class ServiceRun {
     @FunctionalInterface interface Next {String choose(List<String> enabled,List<Event> history);}
 
     static Result run(ServiceProject project,String mode,long deadline,int depth,Next next) {
+        return run(project,mode,deadline,depth,next,event->{});
+    }
+    @FunctionalInterface interface Recorder {void append(Event event)throws Exception;}
+    static Result run(ServiceProject project,String mode,long deadline,int depth,Next next,Recorder recorder) {
         String runId=UUID.randomUUID().toString(),rule=project.settings.rule();
         List<Event> history=new ArrayList<>();
         try(var lifecycle=new ServiceSession(project,mode,deadline,runId)){
@@ -40,7 +44,8 @@ final class ServiceRun {
                     String action=next.choose(enabled,List.copyOf(history));
                     if(action==null || !enabled.contains(action))break;
                     var value=Objects.requireNonNull(session.apply(action));
-                    history.add(new Event(history.size()+1,action,value));
+                    var event=new Event(history.size()+1,action,value);
+                    recorder.append(event);history.add(event);
                     if(value.outcome()!=Outcome.PENDING)
                         return new Result(runId,rule,"COMPLETED",value.outcome(),List.copyOf(history),"");
                 }

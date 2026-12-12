@@ -30,7 +30,7 @@ def run(runtime,fixtures,jqwik,output):
                     work.mkdir(exist_ok=False)
                     with (work/"run.log").open("w") as log:
                         subprocess.run([str(jdk/"java"),"-XX:ActiveProcessorCount=2","-cp",str(classes)+os.pathsep+cp,"io.aether.ServiceComparison",
-                            str(fixtures/name/"service.json"),str(work),str(seed),strategy],stdout=log,stderr=subprocess.STDOUT,check=True,timeout=640)
+                            str(fixtures/name/"service.json"),str(work),str(seed),strategy],stdout=log,stderr=subprocess.STDOUT,check=True,timeout=640,cwd=work)
                 rows.append(json.loads((work/"metrics.json").read_text()))
                 (output/"results.json").write_text(json.dumps(rows,indent=2))
 if __name__=="__main__":

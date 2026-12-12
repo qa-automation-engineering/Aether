@@ -1,0 +1,11 @@
+{
+  "schemaVersion" : 2,
+  "adapter" : "document",
+  "adapterVersion" : 1,
+  "rule" : "published-title-survives-restart",
+  "actions" : [ "publish", "replace", "read" ],
+  "signature" : "published-title-survives-restart|1|read-back|Published|Draft",
+  "adapterSha256" : "d71f17cabee09c599bbab0e71dc2fa1b29d730d6d89ee5298f658fd078918777",
+  "baselineSha256" : "bc65df402ff7cc8f0457138b2741cecab85ae0a963d1927598d4e3c3817e8d5f",
+  "durableSha256" : "a889e2eab164c2715de68fd78b6e0a9f76f902ad9bf43e27c5a2f2e67c5c1d95"
+}

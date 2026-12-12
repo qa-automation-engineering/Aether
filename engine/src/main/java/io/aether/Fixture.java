@@ -29,8 +29,9 @@ final class Fixture implements Scenario {
         this.serviceJar=serviceJar;
         this.deadline=deadline;
         this.durable=durable;
-        runDir=Files.createTempDirectory("aether-child-");
-        try { db=new Db(); } catch(Exception failure) { Files.deleteIfExists(runDir); throw failure; }
+        db=new Db();
+        try {runDir=Files.createDirectory(FixtureOwnership.root().resolve(db.schema).resolve("child"));}
+        catch(Exception failure){db.close();throw failure;}
         try{start();}catch(Exception e){close();throw e;}
     }
     private void start() throws Exception {
@@ -98,10 +99,10 @@ final class Fixture implements Scenario {
     public void close() throws Exception {
         if(closed)return;
         closed=true;
-        try{stop();}finally{try{db.close();}finally{
-            http.close();
-            try(var files=Files.list(runDir)){for(Path p:files.toList())Files.deleteIfExists(p);}
-            Files.deleteIfExists(runDir);
-        }}
+        try {stop();}
+        finally {
+            try {http.close();FixtureOwnership.removeChildDirectory(runDir);}
+            finally {db.close();}
+        }
     }
 }

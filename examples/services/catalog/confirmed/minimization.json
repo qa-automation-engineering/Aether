@@ -1,0 +1,32 @@
+{
+  "attempts" : [ {
+    "candidate" : [ "read" ],
+    "verdict" : "UNKNOWN",
+    "execution" : "INVALID_REPLAY",
+    "accepted" : false
+  }, {
+    "candidate" : [ "decomposed" ],
+    "verdict" : "UNKNOWN",
+    "execution" : "INCOMPLETE",
+    "accepted" : false
+  } ],
+  "order" : {
+    "actions" : [ "decomposed", "read" ],
+    "constraints" : [ {
+      "before" : 0,
+      "after" : 1
+    } ],
+    "schedulesExamined" : 2,
+    "verifiedSchedules" : 1,
+    "complete" : true
+  },
+  "schedules" : [ {
+    "runId" : "62114ea0-5486-4bf7-a624-5daf9d676ede",
+    "rule" : "read-title-in-nfc",
+    "execution" : "INVALID_REPLAY",
+    "verdict" : "UNKNOWN",
+    "events" : [ ],
+    "detail" : "Required action absent"
+  } ],
+  "status" : "MINIMIZED"
+}

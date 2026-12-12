@@ -110,7 +110,7 @@ public class Cli {
                 yield switch(result.outcome()){case SATISFIED -> 0; case VIOLATED -> 10; case UNKNOWN -> 40;};
             }
             case "recover" -> {
-                var history = ProgressLog.read(Path.of(required(opts,"--journal")));
+                var history = ProgressLog.readAny(Path.of(required(opts,"--journal")));
                 System.out.println(Bundle.JSON.writeValueAsString(history));
                 yield 0;
             }

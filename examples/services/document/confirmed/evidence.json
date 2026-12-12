@@ -1,0 +1,34 @@
+[ {
+  "ordinal" : 1,
+  "action" : "publish",
+  "observed" : {
+    "phase" : "acknowledged",
+    "object" : "1",
+    "logicalObject" : "1",
+    "expected" : "Published",
+    "actual" : "Published",
+    "outcome" : "PENDING"
+  }
+}, {
+  "ordinal" : 2,
+  "action" : "replace",
+  "observed" : {
+    "phase" : "process-replaced",
+    "object" : "1",
+    "logicalObject" : "1",
+    "expected" : "543",
+    "actual" : "581",
+    "outcome" : "PENDING"
+  }
+}, {
+  "ordinal" : 3,
+  "action" : "read",
+  "observed" : {
+    "phase" : "read-back",
+    "object" : "1",
+    "logicalObject" : "1",
+    "expected" : "Published",
+    "actual" : "Draft",
+    "outcome" : "VIOLATED"
+  }
+} ]

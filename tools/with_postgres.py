@@ -20,7 +20,8 @@ def run(bin_dir, command, root=None):
         env=os.environ.copy()
         env.update(AETHER_PG_URL=f"jdbc:postgresql://127.0.0.1:{port}/postgres",AETHER_PG_USER="aether",AETHER_PG_PASSWORD="",
                    AETHER_STATE_DIR=str(folder/"owners"))
-        flags=f"-h 127.0.0.1 -p {port} -c shared_buffers=32MB -c unix_socket_directories=''"
+        flags=f"-h 127.0.0.1 -p {port} -c shared_buffers=32MB"
+        if os.name!="nt": flags+=" -c unix_socket_directories=''"
         launch=subprocess.run([pg_ctl,"-D",str(folder/"data"),"-o",flags,"-l",str(folder/"postgres.log"),"-w","start"])
         if launch.returncode:
             raise RuntimeError((folder/"postgres.log").read_text(errors="replace"))

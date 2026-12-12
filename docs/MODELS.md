@@ -19,8 +19,8 @@
 
 ```sh
 ./mvnw verify
-python3 examples/build_model.py editor target/aether-0.2.1.jar editor.jar
-python3 examples/build_model.py editor target/aether-0.2.1.jar corrected.jar --fixed
+python3 examples/build_model.py editor target/aether-0.3.0.jar editor.jar
+python3 examples/build_model.py editor target/aether-0.3.0.jar corrected.jar --fixed
 ./aether model find --plugin editor.jar --out found --seed 17
 ./aether model shrink --plugin editor.jar --recipe found/recipe.json --out small
 ./aether model order --plugin editor.jar --recipe small/recipe.json --out order
@@ -47,7 +47,7 @@ python3 examples/build_model.py editor target/aether-0.2.1.jar corrected.jar --f
 Второй подключаемый модуль проверяет календарные операции стандартной Java через независимое сложение числа дней. Команда ниже отдельно собирает его, обе версии редактора, выполняет по десять поисков на каждую стратегию, проверяет отклонение чужого рецепта и запускает экспортированный тест дважды. В каталоге результата находятся исходные JSON каждого поиска, журналы Maven и summary.json.
 
 ```sh
-python3 tools/verify_models.py target/aether-0.2.1.jar target/model-acceptance
+python3 tools/verify_models.py target/aether-0.3.0.jar target/model-acceptance
 ```
 
 ## Подтверждение результата и отказоустойчивость 0.2.1

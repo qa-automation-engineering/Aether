@@ -50,6 +50,9 @@ final class ServiceCase {
                 || r.signature()==null || !Bundle.digest(project.adapterJar).equals(r.adapterSha256())
                 || !Bundle.digest(project.baseline).equals(r.baselineSha256()) || !Bundle.digest(project.durable).equals(r.durableSha256()))
             throw new IllegalArgumentException("Service identity, version or binary digest differs");
+        var observed=Bundle.JSON.readTree(dir.resolve("result.json").toFile());
+        if(!m.caseId().equals(observed.path("runId").asText()) || !m.rule().equals(observed.path("rule").asText()))
+            throw new IllegalArgumentException("Result identity differs from manifest");
         return r;
     }
     static Path stage(Path dest)throws Exception {

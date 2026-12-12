@@ -2,8 +2,18 @@
 from pathlib import Path
 import argparse
 import zipfile
+import tempfile
+import os
 
 def normalize(source, destination):
+    destination=Path(destination).resolve()
+    destination.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=destination.parent) as temp:
+        staged=Path(temp)/"runtime.jar"
+        write(source,staged)
+        os.replace(staged,destination)
+
+def write(source,destination):
     with zipfile.ZipFile(source) as original, zipfile.ZipFile(destination,"w") as clean:
         for name in sorted(original.namelist(),key=lambda n:(n!="META-INF/MANIFEST.MF",n)):
             if name.endswith("/"):

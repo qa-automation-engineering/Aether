@@ -1,0 +1,3 @@
+{"runId":"357db510-a607-4c10-bbbb-063d6ab8dd5b","event":{"ordinal":1,"action":"publish","observed":{"phase":"acknowledged","object":"1","logicalObject":"1","expected":"Published","actual":"Published","outcome":"PENDING"}}}
+{"runId":"357db510-a607-4c10-bbbb-063d6ab8dd5b","event":{"ordinal":2,"action":"replace","observed":{"phase":"process-replaced","object":"1","logicalObject":"1","expected":"543","actual":"581","outcome":"PENDING"}}}
+{"runId":"357db510-a607-4c10-bbbb-063d6ab8dd5b","event":{"ordinal":3,"action":"read","observed":{"phase":"read-back","object":"1","logicalObject":"1","expected":"Published","actual":"Draft","outcome":"VIOLATED"}}}

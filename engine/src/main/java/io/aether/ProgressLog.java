@@ -19,6 +19,7 @@ final class ProgressLog implements AutoCloseable {
     private static final int MAX_LINE_BYTES = 1 << 20;
     record Entry(int index, Observation observation) {}
     record Recovery(List<Entry> completed, int incompleteTailBytes) {}
+    record JournalRecovery(List<com.fasterxml.jackson.databind.JsonNode> completed,int incompleteTailBytes) {}
 
     private final FileChannel channel;
     private int count;
@@ -40,7 +41,15 @@ final class ProgressLog implements AutoCloseable {
     public void close() throws IOException { channel.close(); }
 
     static Recovery read(Path path) throws IOException {
-        var records = new ArrayList<Entry>();
+        var parsed=readAny(path);
+        var records=new ArrayList<Entry>();
+        for(var row:parsed.completed())records.add(JSON.treeToValue(row,Entry.class));
+        return new Recovery(List.copyOf(records),parsed.incompleteTailBytes());
+    }
+
+    static JournalRecovery readAny(Path path) throws IOException {
+        var records = new ArrayList<com.fasterxml.jackson.databind.JsonNode>();
+        Boolean serviceFormat=null;
         var line = new ByteArrayOutputStream();
         try (var input = new BufferedInputStream(Files.newInputStream(path))) {
             for (int value; (value = input.read()) >= 0;) {
@@ -49,13 +58,25 @@ final class ProgressLog implements AutoCloseable {
                     line.write(value);
                     continue;
                 }
-                Entry entry = JSON.readValue(line.toByteArray(), Entry.class);
-                if (entry.index() != records.size() + 1 || entry.observation() == null)
-                    throw new IOException("Invalid journal entry at position " + (records.size() + 1));
-                records.add(entry);
+                var node=JSON.readTree(line.toByteArray());
+                if(node==null || !node.isObject())throw new IOException("Invalid journal object");
+                boolean service=node.has("ordinal");
+                if(serviceFormat!=null && serviceFormat!=service)throw new IOException("Mixed journal formats");
+                serviceFormat=service;
+                boolean valid;
+                if(service){
+                    var event=JSON.treeToValue(node,ServiceRun.Event.class);
+                    valid=event.ordinal()==records.size()+1 && event.action()!=null && event.observed()!=null
+                            && event.observed().phase()!=null && event.observed().outcome()!=null;
+                }else{
+                    Entry entry=JSON.treeToValue(node,Entry.class);
+                    valid=entry.index()==records.size()+1 && entry.observation()!=null;
+                }
+                if(!valid)throw new IOException("Invalid journal entry at position "+(records.size()+1));
+                records.add(node);
                 line.reset();
             }
         }
-        return new Recovery(List.copyOf(records), line.size());
+        return new JournalRecovery(List.copyOf(records),line.size());
     }
 }

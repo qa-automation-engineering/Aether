@@ -1,20 +1,18 @@
-name: Verify Java regressions
-
+name: Verify Aether
 on:
   push:
   pull_request:
   workflow_dispatch:
-
 permissions:
   contents: read
 
 jobs:
-  verify:
+  linux:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 40
     services:
       postgres:
-        image: postgres:16
+        image: postgres:16.6
         env:
           POSTGRES_USER: aether
           POSTGRES_PASSWORD: fixture-only
@@ -23,9 +21,7 @@ jobs:
           - 127.0.0.1:5432:5432
         options: >-
           --health-cmd "pg_isready -U aether -d aether_test"
-          --health-interval 5s
-          --health-timeout 3s
-          --health-retries 12
+          --health-interval 5s --health-timeout 3s --health-retries 12
     env:
       AETHER_PG_URL: jdbc:postgresql://127.0.0.1:5432/aether_test
       AETHER_PG_USER: aether
@@ -37,19 +33,92 @@ jobs:
           distribution: temurin
           java-version: '21'
           cache: maven
-      - name: Build and test on PostgreSQL
-        run: ./mvnw --batch-mode --no-transfer-progress verify
-      - name: Check model search, reduction and exported JUnit
-        run: python3 tools/verify_models.py target/aether-0.3.0.jar target/model-acceptance
-      - name: Check interrupt handling
-        run: python3 tools/check-interrupt.py target/aether-0.3.0.jar target/interrupt-acceptance
-      - name: Verify evidence, unstable providers and process deadlines
-        run: python3 tools/verify_hardening.py target/aether-0.3.0.jar target/hardening
-      - name: Fetch pinned upstream controls
+      - name: Compile, test and build external adapters
         run: |
+          ./mvnw -B -ntp verify
+          python3 tools/build_services.py target/aether-0.3.0.jar distribution/services
+          python3 tools/normalize_runtime.py target/aether-0.3.0.jar distribution/aether-0.3.0.jar
+          ./mvnw -B -ntp -f sdk/pom.xml install
+          ./mvnw -B -ntp -f examples/services/catalog/pom.xml verify
+          ./mvnw -B -ntp -f examples/services/document/pom.xml verify
+      - name: Validate process and database isolation
+        run: |
+          for app in catalog document; do
+            java -jar distribution/aether-0.3.0.jar contract --config distribution/services/$app/service.json --out target/contract-$app
+          done
+          python3 tools/check_service_interrupt.py distribution/aether-0.3.0.jar distribution/services/document/service.json target/service-interrupt
+          python3 tools/check-interrupt.py distribution/aether-0.3.0.jar target/legacy-interrupt
+      - name: Generate portable tests and run input controls
+        run: |
+          python3 tools/verify_services.py generate distribution/aether-0.3.0.jar distribution/services target/application-tests
+          python3 tools/verify_service_controls.py distribution/aether-0.3.0.jar distribution/services target/application-tests target/service-controls
+      - name: Verify models, third-party control and algorithm mutations
+        run: |
+          python3 tools/verify_hardening.py target/aether-0.3.0.jar target/hardening --maven "$PWD/mvnw"
+          python3 tools/verify_models.py target/aether-0.3.0.jar target/model-acceptance --maven "$PWD/mvnw"
           ./mvnw -B -ntp dependency:get -Dartifact=org.apache.commons:commons-lang3:3.12.0
           ./mvnw -B -ntp dependency:get -Dartifact=org.apache.commons:commons-lang3:3.14.0
-      - name: Validate unmodified Apache releases
-        run: python3 benchmarks/commons-lang/run.py target/aether-0.3.0.jar target/commons-lang
-      - name: Validate independent algorithm assertions
-        run: python3 tools/check_algorithm_mutations.py target/mutation-controls
+          python3 benchmarks/commons-lang/run.py target/aether-0.3.0.jar target/commons-lang --maven "$PWD/mvnw"
+          python3 tools/check_algorithm_mutations.py target/mutations --maven "$PWD/mvnw"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: portable-service-tests
+          path: target/application-tests/
+          include-hidden-files: true
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: linux-evidence
+          retention-days: 7
+          path: |
+            target/surefire-reports/
+            target/contract-*/contract.json
+            target/*interrupt/evidence.json
+            target/service-controls/controls.json
+            target/hardening/checks.json
+            target/mutations/summary.json
+            target/commons-lang/summary.json
+
+  windows:
+    needs: linux
+    runs-on: windows-2025
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: portable-service-tests
+          path: transferred
+      - name: Clean PostgreSQL build on Windows
+        shell: pwsh
+        run: |
+          python tools/fetch_test_postgres.py pg16
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python tools/with_postgres.py pg16/bin "$PWD/mvnw.cmd" -B -ntp verify
+          exit $LASTEXITCODE
+      - name: Replay 80 independent service fixtures
+        shell: pwsh
+        run: |
+          foreach ($app in 'catalog','document') {
+            python tools/with_postgres.py pg16/bin python tools/verify_services.py repeat "transferred/$app/export" "target/$app-series" --count 20 --maven "$PWD/mvnw.cmd"
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-evidence
+          retention-days: 7
+          path: |
+            target/surefire-reports/
+            target/*-series/observations.json
+            target/*-series/*/target/surefire-reports/
+            target/*-series/*/verify.log

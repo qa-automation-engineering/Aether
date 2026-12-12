@@ -11,3 +11,6 @@ __pycache__/
 /exported/
 /docs/specification/
 /acceptance/CONTINUE.md
+
+.jqwik-database
+/examples/services/*/portable-regression.zip
