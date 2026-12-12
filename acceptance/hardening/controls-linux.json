@@ -1,0 +1,102 @@
+{
+  "runtimeSha256": "dc8a7ed9fd30d1b47325dfb7b1e84283d2ce6dca215a2b733818d35d7aa6c88e",
+  "checks": [
+    {
+      "case": "provider constructor changes evidence",
+      "exit": 40,
+      "seconds": 0.429
+    },
+    {
+      "case": "abnormal worker exit",
+      "exit": 30,
+      "seconds": 0.292
+    },
+    {
+      "case": "one-time violation",
+      "exit": 40,
+      "seconds": 0.536
+    },
+    {
+      "case": "premature success exit",
+      "exit": 30,
+      "seconds": 0.41
+    },
+    {
+      "case": "inconsistent replay",
+      "exit": 40,
+      "seconds": 0.423
+    },
+    {
+      "case": "inconsistent export",
+      "exit": 40,
+      "seconds": 0.457
+    },
+    {
+      "case": "stalled model",
+      "exit": 30,
+      "seconds": 2.104
+    },
+    {
+      "case": "retry after timeout",
+      "exit": 10,
+      "seconds": 0.429
+    },
+    {
+      "case": "changed bundled recipe",
+      "exit": 20,
+      "seconds": 0.305
+    },
+    {
+      "case": "missing receipt",
+      "exit": 20,
+      "seconds": 0.376
+    },
+    {
+      "case": "duplicate receipt",
+      "exit": 20,
+      "seconds": 0.309
+    },
+    {
+      "case": "loose recipe compatibility",
+      "exit": 10,
+      "seconds": 0.381
+    },
+    {
+      "case": "duplicate key",
+      "exit": 20,
+      "seconds": 0.365
+    },
+    {
+      "case": "trailing object",
+      "exit": 20,
+      "seconds": 0.337
+    },
+    {
+      "case": "numeric action",
+      "exit": 20,
+      "seconds": 0.299
+    },
+    {
+      "case": "two publishers",
+      "exits": [
+        10,
+        20
+      ]
+    },
+    {
+      "case": "winner is reproducible",
+      "exit": 10,
+      "seconds": 0.415
+    },
+    {
+      "case": "export",
+      "exit": 0,
+      "seconds": 0.429
+    },
+    {
+      "case": "modified exported recipe with fixed application",
+      "mavenExit": 1,
+      "assertion": "Exported recipe changed"
+    }
+  ]
+}

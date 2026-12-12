@@ -1,0 +1,34 @@
+{
+  "method": "Physical Java source lines including blanks and comments; generated output excluded",
+  "aether": {
+    "engine/src/main/java": 1566,
+    "engine/src/test/java": 621,
+    "engine/src/test/providers": 25,
+    "examples": 103,
+    "benchmarks": 85,
+    "src/main/resources/export": 57
+  },
+  "comparison": "Four pinned ReleaseGate components only",
+  "components": {
+    "causalqa": {
+      "commit": "12d10bab20a72ed58a31c5393ca6290a3f688308",
+      "main": 4007,
+      "tests": 1131
+    },
+    "modelforge": {
+      "commit": "5de51aa9a98f6bed513e8226bc5f43063eed2009",
+      "main": 2031,
+      "tests": 370
+    },
+    "incidentlab": {
+      "commit": "9f957bae1b75316ca94514818f26a79b76d0eff7",
+      "main": 365,
+      "tests": 328
+    },
+    "orderflow": {
+      "commit": "0a6aadf72c0a0473d7bbb0a157579594dc70b7d3",
+      "main": 1978,
+      "tests": 2218
+    }
+  }
+}

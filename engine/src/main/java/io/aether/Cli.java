@@ -27,7 +27,13 @@ public class Cli {
     static int execute(String[] args)throws Exception { return execute(args,() -> false); }
     private static int execute(String[] args,java.util.function.BooleanSupplier stopping)throws Exception {
         if(args.length==0)throw new IllegalArgumentException("doctor | explore | replay | minimize | export-junit | check-ledger | recover | fixtures | cleanup-fixture | model");
-        if(args[0].equals("model")) return io.aether.model.ModelTool.execute(args);
+        if(args[0].equals("model")) {
+            if (!Boolean.getBoolean("aether.model.worker")) return io.aether.model.ModelProcess.run(args);
+            int result=io.aether.model.ModelTool.execute(args);
+            Files.writeString(Path.of(System.getProperty("aether.model.receipt")),Integer.toString(result),
+                    StandardOpenOption.CREATE_NEW);
+            return result;
+        }
         Map<String,String> opts=new HashMap<>();for(int i=1;i<args.length;i+=2){
             if(i+1>=args.length||!Set.of("--out","--case","--seed","--mode","--max","--strategy","--budget","--config","--journal","--snapshot","--id").contains(args[i])||opts.put(args[i],args[i+1])!=null)throw new IllegalArgumentException("Invalid arguments");
         }

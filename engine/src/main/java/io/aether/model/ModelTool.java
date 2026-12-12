@@ -32,18 +32,33 @@ public final class ModelTool {
         try(var loader=new URLClassLoader(new java.net.URL[]{plugin.toUri().toURL()},ValueModel.class.getClassLoader())){
             List<ServiceLoader.Provider<ValueModel>> providers=ServiceLoader.load(ValueModel.class,loader).stream().toList();
             if(providers.size()!=1)throw new IllegalArgumentException("Expected one ValueModel provider");
-            return dispatch(providers.getFirst().get(),args[1],options,plugin);
+            var provider = providers.getFirst();
+            return dispatch(provider.get(),provider::get,args[1],options,plugin);
         } catch (java.util.ServiceConfigurationError error) {
             throw new IllegalArgumentException("Cannot load the configured local provider", error);
         }
     }
 
-    private static <S> int dispatch(ValueModel<S> model,String command,Map<String,String> o,Path plugin)throws Exception{
+    private static ValueModel.Check freshObservation(java.util.function.Supplier<ValueModel<?>> provider,
+                                                     ModelRecipe recipe,ValueModel.Check original) {
+        return ModelReplay.reconcile(recipe,original,ModelReplay.verified(provider.get(),recipe));
+    }
+
+    private static <S> int dispatch(ValueModel<S> model,java.util.function.Supplier<ValueModel<?>> provider,String command,Map<String,String> o,Path plugin)throws Exception{
         if(command.equals("find")){
             var limits=new ModelSearch.Limits(number(o,"--steps",1000),number(o,"--depth",12),number(o,"--frontier",4096));
             var strategy=ModelSearch.Strategy.valueOf(o.getOrDefault("--strategy","coverage").toUpperCase(Locale.ROOT));
             long seed=Long.parseLong(o.getOrDefault("--seed","17"));
-            var report=ModelSearch.find(model,limits,strategy,seed);
+            var initial=ModelSearch.find(model,limits,strategy,seed);
+            final ModelSearch.Report report;
+            if (initial.stop() == ModelSearch.Stop.FOUND) {
+                var check = freshObservation(provider,initial.recipe(),initial.observation());
+                report = check.verdict() == FAIL ? initial : new ModelSearch.Report(ModelSearch.Stop.UNSTABLE,
+                        initial.executions(),initial.checked(),initial.unknown(),initial.distinctStates(),initial.pending(),
+                        initial.truncated(),initial.recipe(),check);
+            } else {
+                report = initial;
+            }
             Path out=path(o,"--out");
             publishDirectory(out,dir->{
                 write(dir.resolve("report.json"),report);
@@ -51,15 +66,22 @@ public final class ModelTool {
                         "seed",seed,"limits",limits,"strategy",strategy.name(),"pluginSha256",digest(plugin),
                         "java",System.getProperty("java.version")));
                 if (report.observation() != null) write(dir.resolve("evidence.json"),report.observation());
-                if(report.recipe()!=null)write(dir.resolve("recipe.json"),report.recipe());
+                if (report.recipe() != null) {
+                    String name = report.stop() == ModelSearch.Stop.FOUND ? "recipe.json" : "unconfirmed-recipe.json";
+                    write(dir.resolve(name),report.recipe());
+                }
             });
             System.out.println(JSON.writeValueAsString(report));return report.exitCode();
         }
-        var recipe=JSON.readValue(path(o,"--recipe").toFile(),ModelRecipe.class);
-        var observation=ModelSearch.replay(model,recipe);
+        var recipe=RecipeInput.read(path(o,"--recipe"));
+        var observation=freshObservation(provider,recipe,ModelSearch.replay(model,recipe));
         if(command.equals("replay")){
             System.out.println(JSON.writeValueAsString(observation));
             return switch(observation.verdict()){case FAIL -> 10;case UNKNOWN -> 40;case PASS -> 0;};
+        }
+        if (observation.verdict() == UNKNOWN) {
+            System.out.println(JSON.writeValueAsString(observation));
+            return 40;
         }
         if(observation.verdict()!=FAIL)throw new IllegalArgumentException("Recipe must reproduce the named violation");
         if (command.equals("order")) {
@@ -72,6 +94,7 @@ public final class ModelTool {
         }
         if(command.equals("shrink")){
             var result=ModelSearch.shrink(model,recipe,number(o,"--steps",300));
+            if (freshObservation(provider,result.recipe(),ModelSearch.replay(model,result.recipe())).verdict() != FAIL) return 40;
             publishDirectory(path(o,"--out"),dir->{
                 write(dir.resolve("reduction.json"),result);
                 write(dir.resolve("recipe.json"),result.recipe());
@@ -89,7 +112,8 @@ public final class ModelTool {
         write(resources.resolve("recipe.json"),recipe);
         write(dir.resolve("original-observation.json"),evidence);
         Files.writeString(dir.resolve("pom.xml"),resource("model-pom.xml"));
-        Files.writeString(src.resolve("ModelRegressionTest.java"),resource("ModelRegressionTest.java"));
+        Files.writeString(src.resolve("ModelRegressionTest.java"),resource("ModelRegressionTest.java")
+                .replace("@RECIPE_SHA256@",digest(resources.resolve("recipe.json"))));
         Files.writeString(dir.resolve("mvnw"),resource("mvnw"));
         dir.resolve("mvnw").toFile().setExecutable(true,false);
         Files.writeString(dir.resolve("mvnw.cmd"),resource("mvnw.cmd"));

@@ -33,6 +33,20 @@ public final class ModelReplay {
         return result;
     }
 
+    /** Confirm a deterministic observation in a newly initialized history. */
+    public static <S> ValueModel.Check confirm(ValueModel<S> model, ModelRecipe recipe, ValueModel.Check first) {
+        return reconcile(recipe, first, replay(model, recipe));
+    }
+
+    public static ValueModel.Check reconcile(ModelRecipe recipe, ValueModel.Check first, ValueModel.Check repeated) {
+        if (first.equals(repeated)) return first;
+        return unknown(recipe, "repeat of " + first, "observed " + repeated);
+    }
+
+    public static <S> ValueModel.Check verified(ValueModel<S> model, ModelRecipe recipe) {
+        return confirm(model, recipe, replay(model, recipe));
+    }
+
     private static ValueModel.Check unknown(ModelRecipe recipe, String expected, String actual) {
         return new ValueModel.Check(recipe.rule(), recipe.object(), recipe.effect(), UNKNOWN, expected, actual);
     }

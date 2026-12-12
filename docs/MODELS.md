@@ -19,8 +19,8 @@
 
 ```sh
 ./mvnw verify
-python3 examples/build_model.py editor target/aether-0.2.0.jar editor.jar
-python3 examples/build_model.py editor target/aether-0.2.0.jar corrected.jar --fixed
+python3 examples/build_model.py editor target/aether-0.2.1.jar editor.jar
+python3 examples/build_model.py editor target/aether-0.2.1.jar corrected.jar --fixed
 ./aether model find --plugin editor.jar --out found --seed 17
 ./aether model shrink --plugin editor.jar --recipe found/recipe.json --out small
 ./aether model order --plugin editor.jar --recipe small/recipe.json --out order
@@ -47,5 +47,13 @@ python3 examples/build_model.py editor target/aether-0.2.0.jar corrected.jar --f
 Второй подключаемый модуль проверяет календарные операции стандартной Java через независимое сложение числа дней. Команда ниже отдельно собирает его, обе версии редактора, выполняет по десять поисков на каждую стратегию, проверяет отклонение чужого рецепта и запускает экспортированный тест дважды. В каталоге результата находятся исходные JSON каждого поиска, журналы Maven и summary.json.
 
 ```sh
-python3 tools/verify_models.py target/aether-0.2.0.jar target/model-acceptance
+python3 tools/verify_models.py target/aether-0.2.1.jar target/model-acceptance
 ```
+
+## Подтверждение результата и отказоустойчивость 0.2.1
+
+При первой ошибке Aether повторяет историю из начального состояния и сравнивает правило, объект, эффект, вердикт и оба наблюдаемых значения. Через CLI находка дополнительно проверяется на новом экземпляре поставщика. Если результаты разошлись, команда find возвращает UNSTABLE и код 40, сохраняя unconfirmed-recipe.json для расследования. Код 10 означает, что контрольные повторы совпали. Этот механизм проверяет конечное число повторов.
+
+Для модельных команд CLI по умолчанию запускает отдельный JVM-процесс с пределом 120 секунд и Java heap до 384 МиБ. Опция --timeout-seconds принимает целое от 1 до 3600. При превышении срока или преждевременном завершении процесса CLI возвращает 30. Каталог результата публикуется контроллером после подтверждения окончания работы. Ограничение относится к доверенной модели внутри рабочего JVM-процесса. Его Java heap и общее потребление памяти ОС измеряются по-разному.
+
+При чтении рецепта из папки модельного прогона проверяется его SHA-256 по SHA256SUMS. Отдельно переданный JSON без соседних файлов прогона остаётся поддерживаемым ручным входом. Экспортированный исходник JUnit содержит контрольную сумму байтов рецепта. При случайном изменении файла тест завершается ошибкой ещё до обращения к поставщику модели. Для проверки исправления заменяют только lib/model.jar. Контрольные суммы обнаруживают изменение содержимого; подлинность издателя требует отдельной системы подписей.

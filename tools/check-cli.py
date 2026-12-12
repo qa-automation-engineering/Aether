@@ -2,10 +2,10 @@
 from pathlib import Path
 import hashlib,json,os,shutil,subprocess,sys,tempfile
 root=Path(__file__).resolve().parents[1]
-out=root/'acceptance'/'models'/'cli.json'
+out=root/'acceptance'/'hardening'/'document-cli.json'
 with tempfile.TemporaryDirectory() as work:
     base=Path(work);rows=[]
-    jar=root/'distribution/aether-0.2.0.jar'
+    jar=root/'distribution/aether-0.2.1.jar'
     template=root/'examples/document/reduced'
     def call(label,expected,*args,overrides=None):
         env=os.environ.copy()

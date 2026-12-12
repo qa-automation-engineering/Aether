@@ -15,7 +15,7 @@ public final class ModelSearch {
     private ModelSearch() {}
 
     public enum Strategy { COVERAGE, RANDOM }
-    public enum Stop { FOUND, EXHAUSTED, BUDGET }
+    public enum Stop { FOUND, EXHAUSTED, BUDGET, UNSTABLE }
 
     public record Limits(int steps, int depth, int frontier) {
         public Limits {
@@ -28,7 +28,7 @@ public final class ModelSearch {
                          int pending, boolean truncated, ModelRecipe recipe, ValueModel.Check observation) {
         public int exitCode() {
             if (stop == Stop.FOUND) return 10;
-            return checked == 0 ? 40 : 0;
+            return stop == Stop.UNSTABLE || checked == 0 ? 40 : 0;
         }
     }
 
@@ -49,7 +49,7 @@ public final class ModelSearch {
         int checked = check.verdict() == UNKNOWN ? 0 : 1;
         int unknown = 1 - checked;
         if (check.verdict() == FAIL)
-            return new Report(Stop.FOUND, 0, checked, unknown, 1, 0, false, recipe(model, check, List.of()), check);
+            return finding(model, check, List.of(), 0, checked, unknown, 1, 0, false);
         for (var action : enabled(model, initial)) {
             if (queue.size() >= limits.frontier()) {
                 truncated = true;
@@ -70,8 +70,7 @@ public final class ModelSearch {
             if (check.verdict() == UNKNOWN) unknown++;
             else checked++;
             if (check.verdict() == FAIL)
-                return new Report(Stop.FOUND, count, checked, unknown, visits.size(), queue.size(),
-                        truncated, recipe(model, check, path), check);
+                return finding(model, check, path, count, checked, unknown, visits.size(), queue.size(), truncated);
 
             var actions = enabled(model, state);
             if (path.size() == limits.depth()) {
@@ -92,12 +91,20 @@ public final class ModelSearch {
         return new Report(stop, count, checked, unknown, visits.size(), queue.size(), truncated, null, null);
     }
 
+    private static <S> Report finding(ValueModel<S> model, ValueModel.Check first, List<String> actions,
+                                      int count, int checked, int unknown, int distinct, int pending, boolean truncated) {
+        var recipe = recipe(model, first, actions);
+        var verified = ModelReplay.confirm(model, recipe, first);
+        var status = verified.verdict() == FAIL ? Stop.FOUND : Stop.UNSTABLE;
+        return new Report(status, count, checked, unknown, distinct, pending, truncated, recipe, verified);
+    }
+
     private static ModelRecipe recipe(ValueModel<?> model, ValueModel.Check check, List<String> actions) {
         return new ModelRecipe(model.id(), model.version(), check.rule(), check.object(), check.effect(), actions);
     }
 
     public static <S> ValueModel.Check replay(ValueModel<S> model, ModelRecipe recipe) {
-        return ModelReplay.replay(model, recipe);
+        return ModelReplay.verified(model, recipe);
     }
 
     public record Attempt(int sizeBefore, int fromInclusive, int toExclusive, ValueModel.Verdict verdict) {}

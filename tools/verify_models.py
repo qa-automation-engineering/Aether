@@ -97,6 +97,7 @@ def verify(runtime, dest, maven):
         if hashes != {name:fingerprint(exported / name) for name in required}:
             raise RuntimeError("The exported regression changed")
         witnesses.append(dict(variant=variant,mavenExit=expected,seconds=elapsed,evidence=evidence))
+    shutil.copyfile(dest / "editor.jar",exported/"lib/model.jar")
     summary = dict(runtime=fingerprint(runtime),exportFiles=hashes,benchmark=rows,
                    found=read(dest/"working/report.json"),reduction=read(dest/"reduced/reduction.json"),
                    order=read(dest/"precedence/order.json"),fixed=read(dest/"fixed/report.json"),

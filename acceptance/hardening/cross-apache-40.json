@@ -1,0 +1,619 @@
+{
+  "os": "Windows-10-10.0.19045-SP0",
+  "files": {
+    ".mvn/wrapper/maven-wrapper.properties": "9e702bcd7e68ba1cace0a3382a7082e6e1e1b321688a7a3fbf4d5ae7eb0af533",
+    "README.md": "6697518014db3f808a5f058a600ea421b057a731e717ddf1c844e613bac591da",
+    "lib/model-runtime.jar": "d8ab7a707d960fc81aa41c95dd76b21305b35d5fbfda05b5a2cb4bfbf4621934",
+    "lib/model.jar": "4641a5d24c5c4c25759796f7f586abe217bc63baabab26354a3df2ca31f3d2aa",
+    "mvnw": "cae96cef89ebea3531221f4ae17c23cf8edf67d00eae8306d4186ae1bbed4d02",
+    "mvnw.cmd": "46eedb8419bd14fe70d5bb2916d7b6f51806e51b39d5b76a42610384ca929c1c",
+    "original-observation.json": "376bc7aa0dcd072968fdb94bd9addab9c3e8b55ea57a7c8b0139117c96b4b6e6",
+    "pom.xml": "18dd8ee4bba85d9268cdcaf91508f52b11a536ceca6ca3c37825199c3d1b1eb2",
+    "src/test/java/ModelRegressionTest.java": "684329f9727085fad33ce7be03b8eec18fb80301c86bcace527ec4e186a1d907",
+    "src/test/resources/recipe.json": "3a91227119b6594a4403d50dd3e4060582643c6d106fc203172d8d4af787115c"
+  },
+  "baselineJar": "4641a5d24c5c4c25759796f7f586abe217bc63baabab26354a3df2ca31f3d2aa",
+  "fixedJar": "691653f36d898d81b07fbb2381c4263376d81964db8daf003a50f0c6afd1b837",
+  "trials": [
+    {
+      "runId": "a0d7d342-6840-476d-9307-2bf891a25fbf",
+      "index": 1,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 7.329,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "113b26a8-4a87-4822-a168-082cfa650518",
+      "index": 2,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 6.765,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "6242f034-bdb9-4dfa-9e29-02f4eae96cd0",
+      "index": 3,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 6.328,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "6531df80-172f-4e7e-8dd2-eabede7d3eb6",
+      "index": 4,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 7.219,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "3503e490-87e5-41ba-9ad2-2d5a64c1704d",
+      "index": 5,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 7.25,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "f28b0c0a-3c23-45e9-8afe-980a99d44991",
+      "index": 6,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 5.906,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "88799b29-a521-426e-9fdd-a26e5a6ba19c",
+      "index": 7,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 7.016,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "d542e06f-474f-4add-bc59-8bd8275faa54",
+      "index": 8,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 6.937,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "c736300f-b132-4b98-b72d-dfc427f59418",
+      "index": 9,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 7.282,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "cec79ef1-2066-4dbe-b512-984435a02c9c",
+      "index": 10,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 7.984,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "31958257-de27-4ece-9748-f0c74fa9662d",
+      "index": 11,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 8.281,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "7a7ebd51-c630-42d5-9e48-45d784bfac20",
+      "index": 12,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 9.515,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "cfb9ec92-0f2f-48c8-b042-6c257554c02c",
+      "index": 13,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 8.39,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "703c3713-ab88-42bb-9086-9ae7c6ea2146",
+      "index": 14,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 6.953,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "a40281cf-9b19-47ce-b9d0-523b107c089b",
+      "index": 15,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 6.125,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "ee5f1064-794d-47f0-aafb-1ff4701df48f",
+      "index": 16,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 6.86,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "f8cc4032-e0d1-4215-a1a3-1c0c93f452aa",
+      "index": 17,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 6.797,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "41d174b0-5f67-4b13-86c6-301cad7c2594",
+      "index": 18,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 6.719,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "8c26ade8-c802-41ab-91b9-ffe80398be96",
+      "index": 19,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 6.953,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "65a0f44d-25bb-49b3-9c78-39cc81472c6c",
+      "index": 20,
+      "phase": "before",
+      "exit": 1,
+      "elapsedSeconds": 6.578,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "FAIL",
+        "expected": "15",
+        "actual": "NumberFormatException"
+      }
+    },
+    {
+      "runId": "cf04443d-beee-4849-8eb2-1b058db5d1f1",
+      "index": 1,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 6.734,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "2789027c-21d8-42eb-a24d-4d9a94987a56",
+      "index": 2,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 7.563,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "b59760e7-7c59-4aaa-8c05-ca5634b206eb",
+      "index": 3,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 7.797,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "155ffc5b-6cbd-499c-8f67-a642df2f5e05",
+      "index": 4,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 7.094,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "23a4557d-478d-4f75-abbf-c0d89c33dfe8",
+      "index": 5,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 7.594,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "5dcd4eb7-33cc-43c6-a1cf-89ea749108b3",
+      "index": 6,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 7.75,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "20f82a99-341d-4200-af50-48943a5eb9e6",
+      "index": 7,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 7.547,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "772b307e-ed47-458f-a902-422ef9146da2",
+      "index": 8,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 7.328,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "b4438e27-332a-4d53-8a96-62ec74982bc1",
+      "index": 9,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 7.312,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "e9faa4c9-e35c-4107-aae5-74246f23b4c0",
+      "index": 10,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 7.406,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "eb8df614-f87e-4d35-af83-92ab57df2d1e",
+      "index": 11,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 7.5,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "b5931070-78ff-474e-8109-4fca4e275997",
+      "index": 12,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 6.172,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "181d5b00-b865-479b-b983-87e076c2df96",
+      "index": 13,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 5.859,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "a389da5b-33b0-4708-a554-bf2b3dfbd1ed",
+      "index": 14,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 6.546,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "76858567-2ff8-4007-9e35-93f9b6475496",
+      "index": 15,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 6.39,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "50c001f1-5b49-4c83-ae7d-19520761cc7e",
+      "index": 16,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 5.891,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "97acfffd-2d0c-40ea-9c9c-710f7a20a61c",
+      "index": 17,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 6.438,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "3f97dcbc-a965-4e0c-9acd-9dc91538353f",
+      "index": 18,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 6.406,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "8c83bf25-ce85-4934-a64d-d945d02feb6e",
+      "index": 19,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 5.672,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    },
+    {
+      "runId": "c4107e02-21ef-4f6c-ac7b-f46e576a864d",
+      "index": 20,
+      "phase": "after",
+      "exit": 0,
+      "elapsedSeconds": 6.204,
+      "observation": {
+        "rule": "hexadecimal-numeric-value",
+        "object": "model",
+        "effect": "value",
+        "verdict": "PASS",
+        "expected": "15",
+        "actual": "15"
+      }
+    }
+  ]
+}

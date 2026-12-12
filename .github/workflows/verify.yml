@@ -40,6 +40,16 @@ jobs:
       - name: Build and test on PostgreSQL
         run: ./mvnw --batch-mode --no-transfer-progress verify
       - name: Check model search, reduction and exported JUnit
-        run: python3 tools/verify_models.py target/aether-0.2.0.jar target/model-acceptance
+        run: python3 tools/verify_models.py target/aether-0.2.1.jar target/model-acceptance
       - name: Check interrupt handling
-        run: python3 tools/check-interrupt.py target/aether-0.2.0.jar target/interrupt-acceptance
+        run: python3 tools/check-interrupt.py target/aether-0.2.1.jar target/interrupt-acceptance
+      - name: Verify evidence, unstable providers and process deadlines
+        run: python3 tools/verify_hardening.py target/aether-0.2.1.jar target/hardening
+      - name: Fetch pinned upstream controls
+        run: |
+          ./mvnw -B -ntp dependency:get -Dartifact=org.apache.commons:commons-lang3:3.12.0
+          ./mvnw -B -ntp dependency:get -Dartifact=org.apache.commons:commons-lang3:3.14.0
+      - name: Validate unmodified Apache releases
+        run: python3 benchmarks/commons-lang/run.py target/aether-0.2.1.jar target/commons-lang
+      - name: Validate independent algorithm assertions
+        run: python3 tools/check_algorithm_mutations.py target/mutation-controls
