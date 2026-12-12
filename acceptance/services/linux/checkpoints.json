@@ -1,0 +1,50 @@
+{
+  "checkpoints": [
+    {
+      "name": "Aether_20261212T200639014996Z.zip",
+      "confirmedUtc": "2026-12-12T20:07:18.566238+00:00",
+      "bytes": 33998090,
+      "sha256": "c2d48745faf818a7c8acc41d887db8c4720e3f8da867c71fb13a454c5c82a741"
+    },
+    {
+      "name": "Aether_20261212T202526168194Z.zip",
+      "confirmedUtc": "2026-12-12T20:25:53.835512+00:00",
+      "bytes": 66168424,
+      "sha256": "ef41d1d4894541026e274b37012de6175fa52c17ad9058f4bd317b9df4f3a214"
+    },
+    {
+      "name": "Aether_20261212T203140848812Z.zip",
+      "confirmedUtc": "2026-12-12T20:32:03.393712+00:00",
+      "bytes": 34037300,
+      "sha256": "d76790da05ba12273fb39eec6af686cc4912e7d37ecc38896265cd01c295368e"
+    },
+    {
+      "name": "Aether_20261212T203958481802Z.zip",
+      "confirmedUtc": "2026-12-12T20:40:26.807030+00:00",
+      "bytes": 34058447,
+      "sha256": "aa6a643093948eac8d43f3f821f752b2c6703c0d3c051d84fe17c499b22e3467"
+    },
+    {
+      "name": "Aether_20261212T205642540497Z.zip",
+      "confirmedUtc": "2026-12-12T20:57:24.490249+00:00",
+      "bytes": 34187995,
+      "sha256": "8a14aa85cbf527c9e9e3c523f35e3753140d78a5402e50c06e69bfae59ab295d"
+    },
+    {
+      "name": "Aether_20261212T210339492533Z.zip",
+      "confirmedUtc": "2026-12-12T21:04:11.715833+00:00",
+      "bytes": 34226226,
+      "sha256": "8a1dbe06e3533f4ddc620d4dc5f1f758f3b4f3a6dd59cb8fa06846b4c8607274"
+    },
+    {
+      "name": "Aether_20261212T211223628279Z.zip",
+      "confirmedUtc": "2026-12-12T21:13:09.931469+00:00",
+      "bytes": 34252882,
+      "sha256": "b9ea42768dcd9aa3a9d2cedb728fca2a235df8acc8a3b74322bae7547722513a"
+    }
+  ],
+  "observedSeconds": 3951.365,
+  "maxGapSeconds": 1115.269,
+  "cadenceMinutes": 25,
+  "maximumMinutes": 30
+}
