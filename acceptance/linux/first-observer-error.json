@@ -1,0 +1,22 @@
+{
+  "runId" : "dfc5c911-d17c-4175-8835-9aad6819bec3",
+  "execution" : "ENV_ERROR",
+  "verdict" : "UNKNOWN",
+  "evidence" : [ {
+    "step" : "RESTART",
+    "phase" : "process-replaced",
+    "expected" : "129",
+    "actual" : "163"
+  }, {
+    "step" : "NOTE",
+    "phase" : "independent-note",
+    "expected" : "",
+    "actual" : ""
+  }, {
+    "step" : "PUBLISH",
+    "phase" : "acknowledged",
+    "expected" : "Published",
+    "actual" : "Published"
+  } ],
+  "detail" : "IllegalStateException: HTTP and SQL observations diverged"
+}

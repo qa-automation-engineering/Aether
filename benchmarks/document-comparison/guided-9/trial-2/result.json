@@ -1,0 +1,27 @@
+{
+  "runId" : "20eb3b97-139e-46b2-869f-7babc991d94d",
+  "execution" : "INVALID_REPLAY",
+  "verdict" : "UNKNOWN",
+  "evidence" : [ {
+    "step" : "NOTE",
+    "phase" : "independent-note",
+    "expected" : "",
+    "actual" : ""
+  }, {
+    "step" : "RESTART",
+    "phase" : "process-replaced",
+    "expected" : "4611",
+    "actual" : "4645"
+  }, {
+    "step" : "PUBLISH",
+    "phase" : "acknowledged",
+    "expected" : "Published",
+    "actual" : "Published"
+  }, {
+    "step" : "READ",
+    "phase" : "read-back",
+    "expected" : "Published",
+    "actual" : "Published"
+  } ],
+  "detail" : "Required observations absent"
+}

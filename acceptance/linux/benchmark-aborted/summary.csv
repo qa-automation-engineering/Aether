@@ -1,0 +1,5 @@
+strategy,seed,elapsed_s,exit,trials,actions,found
+random,0,16.79,10,5,4,True
+guided,0,4.04,10,1,4,True
+random,1,21.379,0,6,0,False
+guided,1,2.096,1,0,0,False

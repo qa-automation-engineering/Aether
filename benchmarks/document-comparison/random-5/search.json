@@ -1,0 +1,8 @@
+{
+  "budgetSeconds" : 60,
+  "executed" : 2,
+  "max" : 6,
+  "seed" : 5,
+  "exit" : 10,
+  "strategy" : "random"
+}

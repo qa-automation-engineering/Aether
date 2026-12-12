@@ -1,0 +1,6 @@
+{
+  "outcome" : "VIOLATED",
+  "reason" : "Posted effects disagree with the transfer contract",
+  "debits" : 2,
+  "credits" : 2
+}

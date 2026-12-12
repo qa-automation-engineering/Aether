@@ -1,0 +1,22 @@
+{
+  "runId" : "c448283a-df1f-43fd-adf1-ce9fc17864a9",
+  "execution" : "COMPLETED",
+  "verdict" : "VIOLATED",
+  "evidence" : [ {
+    "step" : "PUBLISH",
+    "phase" : "acknowledged",
+    "expected" : "Published",
+    "actual" : "Published"
+  }, {
+    "step" : "RESTART",
+    "phase" : "process-replaced",
+    "expected" : "28244",
+    "actual" : "29592"
+  }, {
+    "step" : "READ",
+    "phase" : "read-back",
+    "expected" : "Published",
+    "actual" : "Draft"
+  } ],
+  "detail" : ""
+}

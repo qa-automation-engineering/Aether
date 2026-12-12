@@ -1,0 +1,44 @@
+{
+  "os": "Windows 10",
+  "db": "PostgreSQL 16.11",
+  "runtimeJar": "075d2ab664b84ab39beb4025101c5af135b865ea1c5c9ecfca500d6bc852ef32",
+  "testSource": "aaafbb7d696e0d75e77113f05f87c9401dc882077ea9b657f328bd4fc5690559",
+  "recipe": "1e536a261f26b7edf021f0d47cca8ce0b65b07708e8662a8d31d3c1ae7dfec15",
+  "classes": {
+    "io/aether/Bundle$Manifest.class": "23da5b2bf99a6dbeef0e5e11aafd03a0ffeca064b12a354f3bc47c173a6d0125",
+    "io/aether/Bundle.class": "b4fb8f9c1b3216acd38706882c277f48eb5f0f00eb78e109b62e1ea3a817add9",
+    "io/aether/Cli.class": "2e6ddc7c65cde6b540bcfae4480724d420a9168fab5e772a2fdb322add02b573",
+    "io/aether/Db.class": "235f4988323fef9e3203d29d4a2aa6722575948967ec3a1c2fead29b90b02181",
+    "io/aether/DocumentServer.class": "bc5d1fe2c50fd807e3b13919d12f2578a3a844cee69a4dcd5271483ac7ecfefe",
+    "io/aether/Engine$1.class": "d03bb143ec82dde8e6395654791d0f9b3c05aa27f4fa0ba0f029451802dee5fd",
+    "io/aether/Engine$Factory.class": "f2cf5a0876f565269b6a2625f6555072aa6299a0b2a9e3f41bbc1c6678260481",
+    "io/aether/Engine.class": "9dcd1b56d769c907dd6ec8a4605a728ae39b35ab0fa8036b899f01717f8e76a8",
+    "io/aether/Eventual$Pause.class": "20f63a0166851680c230c2a195ae5e1c206fc477882eaa65cfbf0a6612648110",
+    "io/aether/Eventual$Verdict.class": "4fcf7d60c0de9bfd9aafb309159dd88bd3dfeab78ea51e62a2bd083bbbaa6607",
+    "io/aether/Eventual.class": "1944a39513d85a70c1ce1b2f033697d6a919b49c9436ba319319919a6710ff42",
+    "io/aether/Export.class": "72f2f373b8a887144b58beb36ceccb7268088e7721842827fac73127b0550242",
+    "io/aether/Fixture$1.class": "e0e9aee94d700984d8078abec4129138f0d92a325536d0664dc298816f41b6e4",
+    "io/aether/Fixture.class": "40b09e94bc7ad1a56739d9eef82cd0518af314d1944be376ef4d4fd3c1971095",
+    "io/aether/History$Event.class": "dd03729126f0adf211f3301e4776a116c3107bf156c69e76a46f6f2dc26dd312",
+    "io/aether/History.class": "89c67329cd46080c66438bbddf2228b2d9139b5cca9fac76cafaf09c763280fb",
+    "io/aether/ObservedRule$Outcome.class": "912bd81dc38c114d2d6a6a4aa1de8e3d627fbac485e924b11d9afe34a2bcf0f1",
+    "io/aether/ObservedRule.class": "35c79758dd8ce7850379d2612e13d6ca99547c5661df19eec77ee5303bf28e3d",
+    "io/aether/Scenario$Observation.class": "c6d9fb9797d0a0ea6d8a1ed8bbce200280dcf48365d04bdfeb4010b3504b096e",
+    "io/aether/Scenario$Recipe.class": "2e6ec2049dcb9b49eb51f9f13781210ab0fafe2b396da0a78c36561ac8fb73ed",
+    "io/aether/Scenario$Run.class": "66c04995b54eb691143d470f79a8a77ff7c031b7cd49d26a2dcc9a991890810c",
+    "io/aether/Scenario$Step.class": "c9255077dd11acc8b71df8565448f11dec88d7a31f5f94946d21c1c8dd567065",
+    "io/aether/Scenario.class": "f35b8b67f94cefc3f8e6286eb151b6b93c3117f73d17d5e5737ca8bd1efd405b"
+  },
+  "baseline": {
+    "results": {
+      "VIOLATED": 20
+    },
+    "mavenExit": 1
+  },
+  "durable": {
+    "results": {
+      "SATISFIED": 20
+    },
+    "mavenExit": 0
+  }
+}

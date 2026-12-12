@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"Aether document fixture recipe v1","type":"object","additionalProperties":false,"required":["version","rule","steps"],"properties":{"version":{"const":1},"rule":{"const":"published-title-survives-restart"},"steps":{"type":"array","maxItems":32,"items":{"enum":["NOTE","PUBLISH","RESTART","READ"]}}}}

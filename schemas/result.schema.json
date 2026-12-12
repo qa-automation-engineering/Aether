@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "runId": {
+      "type": "string"
+    },
+    "execution": {
+      "enum": [
+        "COMPLETED",
+        "INVALID_REPLAY",
+        "ENV_ERROR",
+        "INTERRUPTED"
+      ]
+    },
+    "verdict": {
+      "enum": [
+        "UNKNOWN",
+        "SATISFIED",
+        "VIOLATED"
+      ]
+    },
+    "evidence": {
+      "$ref": "evidence.schema.json"
+    },
+    "detail": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "runId",
+    "execution",
+    "verdict",
+    "evidence",
+    "detail"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,301 @@
+[
+  {
+    "artifact": "log4j-api-2.26.1",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "jackson-databind-2.21.9",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "jackson-annotations-2.21",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "jackson-core-2.21.9",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "spring-boot-starter-web-3.5.16",
+    "notices": [
+      "META-INF_LICENSE.txt",
+      "META-INF_NOTICE.txt"
+    ]
+  },
+  {
+    "artifact": "spring-boot-starter-3.5.16",
+    "notices": [
+      "META-INF_LICENSE.txt",
+      "META-INF_NOTICE.txt"
+    ]
+  },
+  {
+    "artifact": "spring-boot-3.5.16",
+    "notices": [
+      "META-INF_LICENSE.txt",
+      "META-INF_NOTICE.txt"
+    ]
+  },
+  {
+    "artifact": "spring-boot-autoconfigure-3.5.16",
+    "notices": [
+      "META-INF_LICENSE.txt",
+      "META-INF_NOTICE.txt"
+    ]
+  },
+  {
+    "artifact": "spring-boot-starter-logging-3.5.16",
+    "notices": [
+      "META-INF_LICENSE.txt",
+      "META-INF_NOTICE.txt"
+    ]
+  },
+  {
+    "artifact": "logback-classic-1.5.34",
+    "notices": []
+  },
+  {
+    "artifact": "logback-core-1.5.34",
+    "notices": []
+  },
+  {
+    "artifact": "slf4j-api-2.0.17",
+    "notices": [
+      "META-INF_LICENSE.txt"
+    ]
+  },
+  {
+    "artifact": "log4j-to-slf4j-2.24.3",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "jul-to-slf4j-2.0.18",
+    "notices": [
+      "META-INF_LICENSE.txt"
+    ]
+  },
+  {
+    "artifact": "jakarta.annotation-api-2.1.1",
+    "notices": [
+      "META-INF_LICENSE.md",
+      "META-INF_NOTICE.md"
+    ]
+  },
+  {
+    "artifact": "spring-core-6.2.19",
+    "notices": [
+      "META-INF_license.txt",
+      "META-INF_notice.txt"
+    ]
+  },
+  {
+    "artifact": "spring-jcl-6.2.19",
+    "notices": [
+      "META-INF_license.txt",
+      "META-INF_notice.txt"
+    ]
+  },
+  {
+    "artifact": "snakeyaml-2.4",
+    "notices": []
+  },
+  {
+    "artifact": "spring-boot-starter-json-3.5.16",
+    "notices": [
+      "META-INF_LICENSE.txt",
+      "META-INF_NOTICE.txt"
+    ]
+  },
+  {
+    "artifact": "jackson-datatype-jdk8-2.21.4",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "jackson-datatype-jsr310-2.21.4",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "jackson-module-parameter-names-2.21.4",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "spring-boot-starter-tomcat-3.5.16",
+    "notices": [
+      "META-INF_LICENSE.txt",
+      "META-INF_NOTICE.txt"
+    ]
+  },
+  {
+    "artifact": "tomcat-embed-core-10.1.55",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "tomcat-embed-el-10.1.55",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "tomcat-embed-websocket-10.1.55",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "spring-web-6.2.19",
+    "notices": [
+      "META-INF_license.txt",
+      "META-INF_notice.txt"
+    ]
+  },
+  {
+    "artifact": "spring-beans-6.2.19",
+    "notices": [
+      "META-INF_license.txt",
+      "META-INF_notice.txt"
+    ]
+  },
+  {
+    "artifact": "micrometer-observation-1.15.12",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "micrometer-commons-1.15.12",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_NOTICE"
+    ]
+  },
+  {
+    "artifact": "spring-webmvc-6.2.19",
+    "notices": [
+      "META-INF_license.txt",
+      "META-INF_notice.txt"
+    ]
+  },
+  {
+    "artifact": "spring-aop-6.2.19",
+    "notices": [
+      "META-INF_license.txt",
+      "META-INF_notice.txt"
+    ]
+  },
+  {
+    "artifact": "spring-context-6.2.19",
+    "notices": [
+      "META-INF_license.txt",
+      "META-INF_notice.txt"
+    ]
+  },
+  {
+    "artifact": "spring-expression-6.2.19",
+    "notices": [
+      "META-INF_license.txt",
+      "META-INF_notice.txt"
+    ]
+  },
+  {
+    "artifact": "postgresql-42.7.11",
+    "notices": [
+      "META-INF_LICENSE",
+      "META-INF_licenses_com.ongres.scram_scram-client-3.2_META-INF_LICENSE",
+      "META-INF_licenses_com.ongres.scram_scram-common-3.2_META-INF_LICENSE",
+      "META-INF_licenses_com.ongres.stringprep_saslprep-2.2_META-INF_LICENSE",
+      "META-INF_licenses_com.ongres.stringprep_stringprep-2.2_META-INF_LICENSE"
+    ]
+  },
+  {
+    "artifact": "sqlite-jdbc-3.55.0.0",
+    "notices": [
+      "META-INF_maven_org.xerial_sqlite-jdbc_LICENSE.zentus",
+      "META-INF_maven_org.xerial_sqlite-jdbc_LICENSE"
+    ]
+  },
+  {
+    "artifact": "junit-jupiter-5.11.4",
+    "notices": [
+      "META-INF_LICENSE-notice.md",
+      "META-INF_LICENSE.md"
+    ]
+  },
+  {
+    "artifact": "junit-jupiter-api-5.11.4",
+    "notices": [
+      "META-INF_LICENSE-notice.md",
+      "META-INF_LICENSE.md"
+    ]
+  },
+  {
+    "artifact": "opentest4j-1.3.0",
+    "notices": [
+      "META-INF_LICENSE"
+    ]
+  },
+  {
+    "artifact": "junit-platform-commons-1.11.4",
+    "notices": [
+      "META-INF_LICENSE-notice.md",
+      "META-INF_LICENSE.md"
+    ]
+  },
+  {
+    "artifact": "apiguardian-api-1.1.2",
+    "notices": [
+      "META-INF_LICENSE"
+    ]
+  },
+  {
+    "artifact": "junit-jupiter-params-5.11.4",
+    "notices": [
+      "META-INF_LICENSE-notice.md",
+      "META-INF_LICENSE-univocity-parsers.md",
+      "META-INF_LICENSE.md"
+    ]
+  },
+  {
+    "artifact": "junit-jupiter-engine-5.11.4",
+    "notices": [
+      "META-INF_LICENSE-notice.md",
+      "META-INF_LICENSE.md"
+    ]
+  },
+  {
+    "artifact": "junit-platform-engine-1.11.4",
+    "notices": [
+      "META-INF_LICENSE-notice.md",
+      "META-INF_LICENSE.md"
+    ]
+  }
+]

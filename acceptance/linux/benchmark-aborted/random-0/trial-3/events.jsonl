@@ -1,0 +1,4 @@
+{"ordinal":1,"event":{"step":"NOTE","phase":"independent-note","expected":"","actual":""},"run":"55c32613-2882-4327-b50e-8772607b0939"}
+{"ordinal":2,"event":{"step":"READ","phase":"read-back","expected":"Draft","actual":"Draft"},"run":"55c32613-2882-4327-b50e-8772607b0939"}
+{"ordinal":3,"event":{"step":"PUBLISH","phase":"acknowledged","expected":"Published","actual":"Published"},"run":"55c32613-2882-4327-b50e-8772607b0939"}
+{"ordinal":4,"event":{"step":"RESTART","phase":"process-replaced","expected":"175","actual":"213"},"run":"55c32613-2882-4327-b50e-8772607b0939"}

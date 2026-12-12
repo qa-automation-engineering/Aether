@@ -1,0 +1,2 @@
+# 0.1.0
+First implementation of document durability exploration and independent replay on Linux and Windows. Includes owned local HTTP service, database observers, bounded schedule enumeration, verified finding bundles, shrinking and JUnit export. Independent integration tests cover accepted transfer retries, one-item reservations and real socket disconnects. See acceptance/STATUS.md for the open requirements of the 1.0 specification.

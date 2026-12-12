@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "ruleVersion": {
+      "const": 1
+    },
+    "initialTitle": {
+      "type": "string"
+    },
+    "java": {
+      "type": "string"
+    },
+    "engine": {
+      "type": "string"
+    },
+    "database": {
+      "enum": [
+        "sqlite",
+        "postgresql"
+      ]
+    }
+  },
+  "required": [
+    "ruleVersion",
+    "initialTitle",
+    "java",
+    "engine",
+    "database"
+  ],
+  "additionalProperties": false
+}

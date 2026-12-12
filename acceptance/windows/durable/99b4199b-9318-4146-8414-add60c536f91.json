@@ -1,0 +1,22 @@
+{
+  "runId" : "99b4199b-9318-4146-8414-add60c536f91",
+  "execution" : "COMPLETED",
+  "verdict" : "SATISFIED",
+  "evidence" : [ {
+    "step" : "PUBLISH",
+    "phase" : "acknowledged",
+    "expected" : "Published",
+    "actual" : "Published"
+  }, {
+    "step" : "RESTART",
+    "phase" : "process-replaced",
+    "expected" : "12848",
+    "actual" : "15652"
+  }, {
+    "step" : "READ",
+    "phase" : "read-back",
+    "expected" : "Published",
+    "actual" : "Published"
+  } ],
+  "detail" : ""
+}

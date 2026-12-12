@@ -1,0 +1,3 @@
+{"event":{"step":"PUBLISH","phase":"acknowledged","expected":"Published","actual":"Published"},"ordinal":1,"identity":{"id":"e1","operation":"publish-document","actor":"fixture","attempt":1,"after":[]},"run":"072b5602-b3db-437b-88cb-07324f988ca0"}
+{"event":{"step":"RESTART","phase":"process-replaced","expected":"388","actual":"425"},"ordinal":2,"identity":{"id":"e2","operation":"publish-document","actor":"fixture","attempt":1,"after":["e1"]},"run":"072b5602-b3db-437b-88cb-07324f988ca0"}
+{"event":{"step":"READ","phase":"read-back","expected":"Published","actual":"Draft"},"ordinal":3,"identity":{"id":"e3","operation":"publish-document","actor":"fixture","attempt":1,"after":["e2"]},"run":"072b5602-b3db-437b-88cb-07324f988ca0"}

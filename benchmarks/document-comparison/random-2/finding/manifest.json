@@ -1,0 +1,12 @@
+{
+  "schemaVersion" : 1,
+  "caseId" : "fafd4bb5-8536-412d-a1cd-9fd6d36b8d27",
+  "rule" : "published-title-survives-restart",
+  "files" : {
+    "events.jsonl" : "137e6a5bff4d078afd072737d011e208f0c9d8fa78f57a45059f0bd997d26131",
+    "evidence.json" : "443273056b00b7fabed26a5507c176b17aa7a768fe41760cf6eaa692f7f954d5",
+    "fixture.json" : "56aefb1ef7f17ea1ed1fab1b48eba112eee2bfc7fe5186c0c8ebce849dcdd11c",
+    "recipe.json" : "602dd0a38fcf3c249eaced2520863f710614361ad37210823238f290134af13a",
+    "result.json" : "1812b5c6844d02980cc8b0954fca36507f340e66b0cfc9cd8333bed1e05299c2"
+  }
+}

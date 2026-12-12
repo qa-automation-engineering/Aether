@@ -1,0 +1,9 @@
+Exception in thread "main" java.lang.NoClassDefFoundError: io/aether/Scenario$Run
+	at io.aether.Engine.replay(Engine.java:30)
+	at io.aether.Cli.execute(Cli.java:34)
+	at io.aether.Cli.main(Cli.java:8)
+Caused by: java.lang.ClassNotFoundException: io.aether.Scenario$Run
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 3 more

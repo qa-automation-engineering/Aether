@@ -1,0 +1,65 @@
+[
+  {
+    "name": "healthy",
+    "expected": 0,
+    "actual": 0,
+    "stdout": "Database OK: SQLite initial=Draft\n",
+    "stderr": ""
+  },
+  {
+    "name": "inaccessible-local-db",
+    "expected": 30,
+    "actual": 30,
+    "stdout": "",
+    "stderr": "org.postgresql.util.PSQLException: Connection to 127.0.0.1:1 refused. Check that the hostname and port are correct and that the postmaster is accepting TCP/IP connections.\n"
+  },
+  {
+    "name": "invalid-option",
+    "expected": 20,
+    "actual": 20,
+    "stdout": "",
+    "stderr": "Invalid arguments\n"
+  },
+  {
+    "name": "confirmed",
+    "expected": 10,
+    "actual": 10,
+    "stdout": "{\n  \"runId\" : \"34f68897-b592-4006-9dcf-72a3ad217e3b\",\n  \"execution\" : \"COMPLETED\",\n  \"verdict\" : \"VIOLATED\",\n  \"evidence\" : [ {\n    \"step\" : \"PUBLISH\",\n    \"phase\" : \"acknowledged\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  }, {\n    \"step\" : \"RESTART\",\n    \"phase\" : \"process-replaced\",\n    \"expected\" : \"99\",\n    \"actual\" : \"136\"\n  }, {\n    \"step\" : \"READ\",\n    \"phase\" : \"read-back\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Draft\"\n  } ],\n  \"detail\" : \"\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "name": "satisfied",
+    "expected": 0,
+    "actual": 0,
+    "stdout": "{\n  \"runId\" : \"3cc7a067-a43d-4af7-9e57-4647bb2e93e6\",\n  \"execution\" : \"COMPLETED\",\n  \"verdict\" : \"SATISFIED\",\n  \"evidence\" : [ {\n    \"step\" : \"PUBLISH\",\n    \"phase\" : \"acknowledged\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  }, {\n    \"step\" : \"RESTART\",\n    \"phase\" : \"process-replaced\",\n    \"expected\" : \"201\",\n    \"actual\" : \"240\"\n  }, {\n    \"step\" : \"READ\",\n    \"phase\" : \"read-back\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  } ],\n  \"detail\" : \"\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "name": "missing-restart",
+    "expected": 40,
+    "actual": 40,
+    "stdout": "{\n  \"runId\" : \"e450c94a-fa26-43e6-92cc-c3d5959df19b\",\n  \"execution\" : \"INVALID_REPLAY\",\n  \"verdict\" : \"UNKNOWN\",\n  \"evidence\" : [ {\n    \"step\" : \"PUBLISH\",\n    \"phase\" : \"acknowledged\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  }, {\n    \"step\" : \"READ\",\n    \"phase\" : \"read-back\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  } ],\n  \"detail\" : \"Required observations absent\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "name": "changed-digest",
+    "expected": 20,
+    "actual": 20,
+    "stdout": "",
+    "stderr": "Digest mismatch: recipe.json\n"
+  },
+  {
+    "name": "path-outside",
+    "expected": 20,
+    "actual": 20,
+    "stdout": "",
+    "stderr": "Invalid manifest file set or version\n"
+  },
+  {
+    "name": "unsupported-version",
+    "expected": 20,
+    "actual": 20,
+    "stdout": "",
+    "stderr": "Invalid manifest file set or version\n"
+  }
+]

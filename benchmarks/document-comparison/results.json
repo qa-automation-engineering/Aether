@@ -1,0 +1,14 @@
+{
+  "guided": {
+    "series": 10,
+    "found": 10,
+    "trials": 21,
+    "median_all_series_seconds": 5.944
+  },
+  "random": {
+    "series": 10,
+    "found": 6,
+    "trials": 38,
+    "median_all_series_seconds": 14.408000000000001
+  }
+}

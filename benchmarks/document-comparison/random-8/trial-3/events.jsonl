@@ -1,0 +1,4 @@
+{"ordinal":1,"identity":{"id":"e1","operation":"publish-document","actor":"fixture","attempt":1,"after":[]},"run":"d164c8a5-1b51-490d-88f0-cbe61cfe5eec","event":{"step":"READ","phase":"read-back","expected":"Draft","actual":"Draft"}}
+{"ordinal":2,"identity":{"id":"e2","operation":"publish-document","actor":"fixture","attempt":1,"after":["e1"]},"run":"d164c8a5-1b51-490d-88f0-cbe61cfe5eec","event":{"step":"NOTE","phase":"independent-note","expected":"","actual":""}}
+{"ordinal":3,"identity":{"id":"e3","operation":"publish-document","actor":"fixture","attempt":1,"after":["e2"]},"run":"d164c8a5-1b51-490d-88f0-cbe61cfe5eec","event":{"step":"RESTART","phase":"process-replaced","expected":"3454","actual":"3493"}}
+{"ordinal":4,"identity":{"id":"e4","operation":"publish-document","actor":"fixture","attempt":1,"after":["e3"]},"run":"d164c8a5-1b51-490d-88f0-cbe61cfe5eec","event":{"step":"PUBLISH","phase":"acknowledged","expected":"Published","actual":"Published"}}

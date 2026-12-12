@@ -1,0 +1,1 @@
+PostgreSQL 16, Windows, JDK 21: mvn verify. Tests run: 24, Failures: 0, Errors: 0, Skipped: 0. Exit code 0.

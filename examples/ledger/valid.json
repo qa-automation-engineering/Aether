@@ -1,0 +1,22 @@
+{
+  "requestKey": "K",
+  "source": "from",
+  "destination": "to",
+  "requestedCents": 10000,
+  "accepted": true,
+  "complete": true,
+  "entries": [
+    {
+      "id": "1",
+      "requestKey": "K",
+      "account": "from",
+      "cents": -10000
+    },
+    {
+      "id": "2",
+      "requestKey": "K",
+      "account": "to",
+      "cents": 10000
+    }
+  ]
+}

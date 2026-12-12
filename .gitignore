@@ -1,0 +1,13 @@
+/target/
+**/target/
+__pycache__/
+*.tmp
+*.key
+.env
+*.b64
+/distribution/*.jar
+/run/
+/reduced/
+/exported/
+/docs/specification/
+/acceptance/CONTINUE.md

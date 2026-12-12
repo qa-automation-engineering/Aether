@@ -1,0 +1,21 @@
+[ {
+  "step" : "RESTART",
+  "phase" : "process-replaced",
+  "expected" : "1045",
+  "actual" : "1079"
+}, {
+  "step" : "PUBLISH",
+  "phase" : "acknowledged",
+  "expected" : "Published",
+  "actual" : "Published"
+}, {
+  "step" : "NOTE",
+  "phase" : "independent-note",
+  "expected" : "",
+  "actual" : ""
+}, {
+  "step" : "READ",
+  "phase" : "read-back",
+  "expected" : "Published",
+  "actual" : "Published"
+} ]

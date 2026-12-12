@@ -1,0 +1,8 @@
+{
+  "max" : 24,
+  "seed" : 17,
+  "exit" : 10,
+  "strategy" : "guided",
+  "budgetSeconds" : 600,
+  "executed" : 2
+}

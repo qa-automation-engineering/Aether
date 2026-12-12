@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "step": {
+      "enum": [
+        "NOTE",
+        "PUBLISH",
+        "RESTART",
+        "READ"
+      ]
+    },
+    "phase": {
+      "type": "string"
+    },
+    "expected": {
+      "type": "string"
+    },
+    "actual": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "step",
+    "phase",
+    "expected",
+    "actual"
+  ],
+  "additionalProperties": false
+}

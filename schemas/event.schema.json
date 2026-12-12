@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "ordinal": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "run": {
+      "type": "string"
+    },
+    "identity": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "operation": {
+          "type": "string"
+        },
+        "actor": {
+          "type": "string"
+        },
+        "attempt": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "after": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "operation",
+        "actor",
+        "attempt",
+        "after"
+      ],
+      "additionalProperties": false
+    },
+    "event": {
+      "$ref": "observation.schema.json"
+    }
+  },
+  "required": [
+    "ordinal",
+    "run",
+    "identity",
+    "event"
+  ],
+  "additionalProperties": false
+}

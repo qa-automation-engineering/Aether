@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "caseId": {
+      "type": "string"
+    },
+    "rule": {
+      "const": "published-title-survives-restart"
+    },
+    "files": {
+      "type": "object",
+      "properties": {
+        "recipe.json": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "events.jsonl": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "result.json": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "evidence.json": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "fixture.json": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "recipe.json",
+        "events.jsonl",
+        "result.json",
+        "evidence.json",
+        "fixture.json"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "caseId",
+    "rule",
+    "files"
+  ],
+  "additionalProperties": false
+}

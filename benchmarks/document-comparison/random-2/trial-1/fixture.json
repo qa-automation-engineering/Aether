@@ -1,0 +1,7 @@
+{
+  "ruleVersion" : 1,
+  "engine" : "0.1.0",
+  "initialTitle" : "Draft",
+  "java" : "21.0.13.1",
+  "database" : "sqlite"
+}

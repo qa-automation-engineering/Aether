@@ -1,0 +1,22 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion>
+<groupId>io.aetherqa</groupId><artifactId>aether</artifactId><version>0.1.0</version>
+<name>Aether</name><description>Local Java regression evidence and replay</description>
+<properties><maven.compiler.release>21</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding></properties>
+<dependencies>
+ <dependency><groupId>org.apache.logging.log4j</groupId><artifactId>log4j-api</artifactId><version>2.26.1</version></dependency>
+ <dependency><groupId>com.fasterxml.jackson.core</groupId><artifactId>jackson-databind</artifactId><version>2.21.9</version></dependency>
+ <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-web</artifactId><version>3.5.16</version></dependency>
+ <dependency><groupId>org.postgresql</groupId><artifactId>postgresql</artifactId><version>42.7.11</version></dependency>
+ <dependency><groupId>org.xerial</groupId><artifactId>sqlite-jdbc</artifactId><version>3.55.0.0</version></dependency>
+ <dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><version>5.11.4</version><scope>test</scope></dependency>
+</dependencies><build>
+<sourceDirectory>engine/src/main/java</sourceDirectory><testSourceDirectory>engine/src/test/java</testSourceDirectory>
+<plugins>
+ <plugin><artifactId>maven-resources-plugin</artifactId><version>3.3.1</version></plugin>
+ <plugin><artifactId>maven-compiler-plugin</artifactId><version>3.13.0</version></plugin>
+ <plugin><artifactId>maven-surefire-plugin</artifactId><version>3.5.2</version></plugin>
+ <plugin><artifactId>maven-jar-plugin</artifactId><version>3.4.2</version></plugin>
+ <plugin><artifactId>maven-shade-plugin</artifactId><version>3.6.1</version><executions><execution><phase>package</phase><goals><goal>shade</goal></goals><configuration>
+ <createDependencyReducedPom>false</createDependencyReducedPom><filters><filter><artifact>*:*</artifact><excludes><exclude>META-INF/*.SF</exclude><exclude>META-INF/*.RSA</exclude><exclude>META-INF/*.DSA</exclude></excludes></filter></filters>
+ <transformers><transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/><transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer"><mainClass>io.aether.Cli</mainClass></transformer></transformers>
+ </configuration></execution></executions></plugin></plugins></build></project>
