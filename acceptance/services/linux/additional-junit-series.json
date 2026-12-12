@@ -1,0 +1,43 @@
+{
+  "os": "Linux",
+  "database": "PostgreSQL 16.6",
+  "scope": "Additional clean local repetitions of each exported test. These rows are not the independent Windows series.",
+  "results": [
+    {
+      "fixture": "catalog",
+      "revision": "baseline",
+      "tests": 20,
+      "assertionFailures": 20,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 56.315
+    },
+    {
+      "fixture": "catalog",
+      "revision": "durable",
+      "tests": 20,
+      "assertionFailures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 56.022
+    },
+    {
+      "fixture": "document",
+      "revision": "baseline",
+      "tests": 20,
+      "assertionFailures": 20,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 88.493
+    },
+    {
+      "fixture": "document",
+      "revision": "durable",
+      "tests": 20,
+      "assertionFailures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 87.389
+    }
+  ]
+}
