@@ -1,0 +1,126 @@
+{
+  "archive": "verified-candidate-06.zip",
+  "sha256": "d30848774d07f5dadb4134869cef1d3a0dea1aacebc52cddcd250927c20d34f4",
+  "filesVerified": 1034,
+  "scannedIncludingNested": 40737,
+  "syntheticSecretMatches": 0,
+  "pathWithSpaces": true,
+  "verifiedStandalone": [
+    "catalog",
+    "document"
+  ],
+  "readme": [
+    {
+      "command": [
+        "aether",
+        "doctor",
+        "--config",
+        "distribution/services/catalog/service.json"
+      ],
+      "exit": 0,
+      "seconds": 0.819
+    },
+    {
+      "command": [
+        "aether",
+        "explore",
+        "--config",
+        "distribution/services/catalog/service.json",
+        "--seed",
+        "17",
+        "--max",
+        "12",
+        "--out",
+        "run"
+      ],
+      "exit": 10,
+      "seconds": 8.163
+    },
+    {
+      "command": [
+        "aether",
+        "minimize",
+        "--config",
+        "distribution/services/catalog/service.json",
+        "--case",
+        "run/finding",
+        "--out",
+        "reduced"
+      ],
+      "exit": 0,
+      "seconds": 7.556
+    },
+    {
+      "command": [
+        "aether",
+        "export-junit",
+        "--config",
+        "distribution/services/catalog/service.json",
+        "--case",
+        "reduced",
+        "--out",
+        "exported"
+      ],
+      "exit": 0,
+      "seconds": 0.675
+    }
+  ],
+  "runs": [
+    {
+      "app": "catalog",
+      "mode": "baseline",
+      "exit": 10,
+      "verdict": "VIOLATED",
+      "last": {
+        "phase": "read-back",
+        "object": "4d40c299-f2f0-40e5-999c-02101b996001",
+        "logicalObject": "title-entry",
+        "expected": "U+00E9",
+        "actual": "U+0065 U+0301",
+        "outcome": "VIOLATED"
+      }
+    },
+    {
+      "app": "catalog",
+      "mode": "durable",
+      "exit": 0,
+      "verdict": "SATISFIED",
+      "last": {
+        "phase": "read-back",
+        "object": "46a896b5-3b1c-475f-ab55-b93bcc761a41",
+        "logicalObject": "title-entry",
+        "expected": "U+00E9",
+        "actual": "U+00E9",
+        "outcome": "SATISFIED"
+      }
+    },
+    {
+      "app": "document",
+      "mode": "baseline",
+      "exit": 10,
+      "verdict": "VIOLATED",
+      "last": {
+        "phase": "read-back",
+        "object": "1",
+        "logicalObject": "1",
+        "expected": "Published",
+        "actual": "Draft",
+        "outcome": "VIOLATED"
+      }
+    },
+    {
+      "app": "document",
+      "mode": "durable",
+      "exit": 0,
+      "verdict": "SATISFIED",
+      "last": {
+        "phase": "read-back",
+        "object": "1",
+        "logicalObject": "1",
+        "expected": "Published",
+        "actual": "Published",
+        "outcome": "SATISFIED"
+      }
+    }
+  ]
+}
