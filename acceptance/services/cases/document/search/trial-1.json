@@ -1,5 +1,5 @@
 {
-  "runId" : "17241366-19ac-4c79-8028-162c5a6f9c27",
+  "runId" : "6cc020b8-0605-48d6-bc16-f69ed010b60b",
   "rule" : "published-title-survives-restart",
   "execution" : "COMPLETED",
   "verdict" : "VIOLATED",
@@ -32,8 +32,8 @@
       "phase" : "process-replaced",
       "object" : "1",
       "logicalObject" : "1",
-      "expected" : "503",
-      "actual" : "764",
+      "expected" : "493",
+      "actual" : "729",
       "outcome" : "PENDING"
     }
   }, {

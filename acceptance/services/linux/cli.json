@@ -9,7 +9,7 @@
       "$PROJECT/distribution/services/document/service.json"
     ],
     "exit": 0,
-    "seconds": 1.124
+    "seconds": 1.119
   },
   {
     "command": [
@@ -24,10 +24,10 @@
       "--max",
       "10",
       "--out",
-      "$PROJECT/target/acceptance05/generated/document/search"
+      "$PROJECT/target/acceptance06/generated/document/search"
     ],
     "exit": 10,
-    "seconds": 8.919
+    "seconds": 9.417
   },
   {
     "command": [
@@ -38,12 +38,12 @@
       "--config",
       "$PROJECT/distribution/services/document/service.json",
       "--case",
-      "$PROJECT/target/acceptance05/generated/document/search/finding",
+      "$PROJECT/target/acceptance06/generated/document/search/finding",
       "--out",
-      "$PROJECT/target/acceptance05/generated/document/reduced"
+      "$PROJECT/target/acceptance06/generated/document/reduced"
     ],
     "exit": 0,
-    "seconds": 24.761
+    "seconds": 26.4
   },
   {
     "command": [
@@ -54,14 +54,14 @@
       "--config",
       "$PROJECT/distribution/services/document/service.json",
       "--case",
-      "$PROJECT/target/acceptance05/generated/document/reduced",
+      "$PROJECT/target/acceptance06/generated/document/reduced",
       "--mode",
       "durable",
       "--out",
-      "$PROJECT/target/acceptance05/generated/document/durable"
+      "$PROJECT/target/acceptance06/generated/document/durable"
     ],
     "exit": 0,
-    "seconds": 6.022
+    "seconds": 6.4
   },
   {
     "command": [
@@ -72,12 +72,12 @@
       "--config",
       "$PROJECT/distribution/services/document/service.json",
       "--case",
-      "$PROJECT/target/acceptance05/generated/document/reduced",
+      "$PROJECT/target/acceptance06/generated/document/reduced",
       "--out",
-      "$PROJECT/target/acceptance05/generated/document/export"
+      "$PROJECT/target/acceptance06/generated/document/export"
     ],
     "exit": 0,
-    "seconds": 1.021
+    "seconds": 1.435
   },
   {
     "command": [
@@ -89,7 +89,7 @@
       "$PROJECT/distribution/services/catalog/service.json"
     ],
     "exit": 0,
-    "seconds": 1.272
+    "seconds": 0.99
   },
   {
     "command": [
@@ -104,10 +104,10 @@
       "--max",
       "10",
       "--out",
-      "$PROJECT/target/acceptance05/generated/catalog/search"
+      "$PROJECT/target/acceptance06/generated/catalog/search"
     ],
     "exit": 10,
-    "seconds": 10.662
+    "seconds": 11.182
   },
   {
     "command": [
@@ -118,12 +118,12 @@
       "--config",
       "$PROJECT/distribution/services/catalog/service.json",
       "--case",
-      "$PROJECT/target/acceptance05/generated/catalog/search/finding",
+      "$PROJECT/target/acceptance06/generated/catalog/search/finding",
       "--out",
-      "$PROJECT/target/acceptance05/generated/catalog/reduced"
+      "$PROJECT/target/acceptance06/generated/catalog/reduced"
     ],
     "exit": 0,
-    "seconds": 9.004
+    "seconds": 9.613
   },
   {
     "command": [
@@ -134,14 +134,14 @@
       "--config",
       "$PROJECT/distribution/services/catalog/service.json",
       "--case",
-      "$PROJECT/target/acceptance05/generated/catalog/reduced",
+      "$PROJECT/target/acceptance06/generated/catalog/reduced",
       "--mode",
       "durable",
       "--out",
-      "$PROJECT/target/acceptance05/generated/catalog/durable"
+      "$PROJECT/target/acceptance06/generated/catalog/durable"
     ],
     "exit": 0,
-    "seconds": 2.833
+    "seconds": 3.145
   },
   {
     "command": [
@@ -152,11 +152,11 @@
       "--config",
       "$PROJECT/distribution/services/catalog/service.json",
       "--case",
-      "$PROJECT/target/acceptance05/generated/catalog/reduced",
+      "$PROJECT/target/acceptance06/generated/catalog/reduced",
       "--out",
-      "$PROJECT/target/acceptance05/generated/catalog/export"
+      "$PROJECT/target/acceptance06/generated/catalog/export"
     ],
     "exit": 0,
-    "seconds": 0.722
+    "seconds": 0.775
   }
 ]

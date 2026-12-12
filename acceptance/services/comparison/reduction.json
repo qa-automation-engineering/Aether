@@ -1,10 +1,10 @@
 {
-  "runtime": "c39af3cbec9c14f3f59813f0891377e4f36dbe5e7846f1eda157e71671584d37",
+  "runtime": "4931b9529531f4c0c725034eeee5c77482018c4c14af78057f79c4ef60c66a04",
   "rows": [
     {
       "fixture": "document",
       "orderBudget": 0,
-      "seconds": 18.999,
+      "seconds": 22.441,
       "status": "ACTIONS_MINIMIZED",
       "retained": [
         "publish",
@@ -23,7 +23,7 @@
     {
       "fixture": "document",
       "orderBudget": 1,
-      "seconds": 19.391,
+      "seconds": 21.22,
       "status": "PARTIAL_MINIMIZATION",
       "retained": [
         "publish",
@@ -65,7 +65,7 @@
     {
       "fixture": "document",
       "orderBudget": 64,
-      "seconds": 22.103,
+      "seconds": 24.997,
       "status": "MINIMIZED",
       "retained": [
         "publish",
@@ -103,7 +103,7 @@
     {
       "fixture": "catalog",
       "orderBudget": 0,
-      "seconds": 6.467,
+      "seconds": 6.481,
       "status": "ACTIONS_MINIMIZED",
       "retained": [
         "decomposed",
@@ -119,7 +119,7 @@
     {
       "fixture": "catalog",
       "orderBudget": 1,
-      "seconds": 6.955,
+      "seconds": 6.114,
       "status": "PARTIAL_MINIMIZATION",
       "retained": [
         "decomposed",
@@ -149,7 +149,7 @@
     {
       "fixture": "catalog",
       "orderBudget": 64,
-      "seconds": 8.162,
+      "seconds": 7.822,
       "status": "MINIMIZED",
       "retained": [
         "decomposed",

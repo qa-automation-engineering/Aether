@@ -1,6 +1,7 @@
 name: Verify Aether
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
 permissions:
@@ -46,6 +47,7 @@ jobs:
           for app in catalog document; do
             java -jar distribution/aether-0.3.0.jar contract --config distribution/services/$app/service.json --out target/contract-$app
           done
+          python3 tools/verify_stalled_service.py distribution/aether-0.3.0.jar distribution/services/catalog distribution/services/aether-service-sdk-0.3.0.jar target/stalled
           python3 tools/check_service_interrupt.py distribution/aether-0.3.0.jar distribution/services/document/service.json target/service-interrupt
           python3 tools/check-interrupt.py distribution/aether-0.3.0.jar target/legacy-interrupt
       - name: Generate portable tests and run input controls
@@ -75,6 +77,9 @@ jobs:
             target/surefire-reports/
             target/contract-*/contract.json
             target/*interrupt/evidence.json
+            target/stalled/receipt.json
+            target/application-tests/commands.json
+            acceptance/services/index.json
             target/service-controls/controls.json
             target/hardening/checks.json
             target/mutations/summary.json

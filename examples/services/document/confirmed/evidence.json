@@ -16,8 +16,8 @@
     "phase" : "process-replaced",
     "object" : "1",
     "logicalObject" : "1",
-    "expected" : "2572",
-    "actual" : "2866",
+    "expected" : "2687",
+    "actual" : "3003",
     "outcome" : "PENDING"
   }
 }, {

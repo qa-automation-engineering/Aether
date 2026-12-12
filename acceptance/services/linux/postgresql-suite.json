@@ -1,5 +1,8 @@
 {
   "command": "./mvnw -B -ntp -o verify",
+  "jdk": "21.0.13.1",
+  "database": "PostgreSQL 16.6",
+  "seconds": 20.238,
   "exit": 0,
   "suites": [
     {

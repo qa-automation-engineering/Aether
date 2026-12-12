@@ -1,0 +1,49 @@
+{
+  "method": "All Git-tracked *.java files including blank lines and comments. Excludes generated and vendored binaries. The src group contains source templates for exported JUnit tests.",
+  "groups": {
+    "benchmarks": {
+      "files": 4,
+      "lines": 197
+    },
+    "engine main": {
+      "files": 31,
+      "lines": 2237
+    },
+    "engine tests": {
+      "files": 16,
+      "lines": 695
+    },
+    "examples": {
+      "files": 10,
+      "lines": 276
+    },
+    "src": {
+      "files": 3,
+      "lines": 85
+    }
+  },
+  "files": 64,
+  "lines": 3490,
+  "referenceComponents": {
+    "causalqa": {
+      "commit": "12d10bab20a72ed58a31c5393ca6290a3f688308",
+      "main": 4007,
+      "tests": 1131
+    },
+    "modelforge": {
+      "commit": "5de51aa9a98f6bed513e8226bc5f43063eed2009",
+      "main": 2031,
+      "tests": 370
+    },
+    "incidentlab": {
+      "commit": "9f957bae1b75316ca94514818f26a79b76d0eff7",
+      "main": 365,
+      "tests": 328
+    },
+    "orderflow": {
+      "commit": "0a6aadf72c0a0473d7bbb0a157579594dc70b7d3",
+      "main": 1978,
+      "tests": 2218
+    }
+  }
+}

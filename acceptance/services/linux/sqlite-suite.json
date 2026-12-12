@@ -1,5 +1,8 @@
 {
   "command": "./mvnw -B -ntp -o verify",
+  "jdk": "21.0.13.1",
+  "database": "SQLite",
+  "seconds": 21.775,
   "exit": 0,
   "suites": [
     {

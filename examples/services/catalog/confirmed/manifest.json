@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 2,
-  "caseId" : "81c2f0c9-82bd-4f86-87de-2caca2d4bba5",
+  "caseId" : "526982a3-637e-45c8-a01d-477b72da9d86",
   "seed" : 0,
   "engineVersion" : "0.3.0",
   "javaVersion" : "21.0.13.1",
@@ -10,9 +10,9 @@
   "rule" : "read-title-in-nfc",
   "applicationSha256" : "7487edd867ac23d367961277d180e5fe6ed4d472110e60ee3e49b1f9ffdf1841",
   "files" : {
-    "events.jsonl" : "3b2e9b49f65ebddeeb037242485350a6d9255fa8c7928ef2bc2fff83d8a1719d",
-    "evidence.json" : "b6002760baf9f98a9a17d5f17629305d1417607a171b565023a799099420e95e",
+    "events.jsonl" : "2788b8fcadc9492ce26a1cd6823c0e57e51209a1a41573147f82290a7d80105d",
+    "evidence.json" : "2b6610f1949d6067fda02a78bdf625804a214bd5f90d85ca4b29b9a045b09263",
     "recipe.json" : "4f3d63f15c10bb87193fd8ba02614785d8389144736fe9bb04e18d9829631967",
-    "result.json" : "440854c0e844479abcd8485be2c264c194a550167f51c5c45c0076961290101b"
+    "result.json" : "4bb45227901418152d95d62124bdcc211389b09fe2f11b8fceb41862748c1485"
   }
 }

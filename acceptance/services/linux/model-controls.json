@@ -1,80 +1,80 @@
 {
-  "runtimeSha256": "c39af3cbec9c14f3f59813f0891377e4f36dbe5e7846f1eda157e71671584d37",
+  "runtimeSha256": "4931b9529531f4c0c725034eeee5c77482018c4c14af78057f79c4ef60c66a04",
   "checks": [
     {
       "case": "provider constructor changes evidence",
       "exit": 40,
-      "seconds": 0.453
+      "seconds": 0.517
     },
     {
       "case": "abnormal worker exit",
       "exit": 30,
-      "seconds": 0.469
+      "seconds": 0.475
     },
     {
       "case": "one-time violation",
       "exit": 40,
-      "seconds": 0.497
+      "seconds": 0.491
     },
     {
       "case": "premature success exit",
       "exit": 30,
-      "seconds": 0.449
+      "seconds": 0.508
     },
     {
       "case": "inconsistent replay",
       "exit": 40,
-      "seconds": 0.612
+      "seconds": 0.614
     },
     {
       "case": "inconsistent export",
       "exit": 40,
-      "seconds": 0.61
+      "seconds": 0.508
     },
     {
       "case": "stalled model",
       "exit": 30,
-      "seconds": 2.143
+      "seconds": 2.151
     },
     {
       "case": "retry after timeout",
       "exit": 10,
-      "seconds": 0.603
+      "seconds": 0.541
     },
     {
       "case": "changed bundled recipe",
       "exit": 20,
-      "seconds": 0.39
+      "seconds": 0.372
     },
     {
       "case": "missing receipt",
       "exit": 20,
-      "seconds": 0.343
+      "seconds": 0.393
     },
     {
       "case": "duplicate receipt",
       "exit": 20,
-      "seconds": 0.394
+      "seconds": 0.348
     },
     {
       "case": "loose recipe compatibility",
       "exit": 10,
-      "seconds": 0.533
+      "seconds": 0.459
     },
     {
       "case": "duplicate key",
       "exit": 20,
-      "seconds": 0.5
+      "seconds": 0.501
     },
     {
       "case": "trailing object",
       "exit": 20,
-      "seconds": 0.451
+      "seconds": 0.351
     },
     {
       "case": "numeric action",
       "exit": 20,
-      "seconds": 0.377
+      "seconds": 0.345
     },
     {
       "case": "two publishers",
@@ -86,12 +86,12 @@
     {
       "case": "winner is reproducible",
       "exit": 10,
-      "seconds": 0.554
+      "seconds": 0.58
     },
     {
       "case": "export",
       "exit": 0,
-      "seconds": 0.476
+      "seconds": 0.566
     },
     {
       "case": "modified exported recipe with fixed application",

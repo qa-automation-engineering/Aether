@@ -1,12 +1,12 @@
 {
+  "lastStartMillis" : 5862,
   "budgetMillis" : 599999,
   "inconclusive" : 0,
   "strategy" : "guided",
-  "elapsedMillis" : 10073,
+  "elapsedMillis" : 10428,
   "executed" : 3,
   "exit" : 10,
   "seed" : 17,
   "checked" : 3,
-  "stop" : "finding",
-  "lastStartMillis" : 5200
+  "stop" : "finding"
 }

@@ -1,0 +1,19 @@
+{
+  "engine": "0.3.0",
+  "runtime": "4931b9529531f4c0c725034eeee5c77482018c4c14af78057f79c4ef60c66a04",
+  "application": {
+    "schemaVersion": 2,
+    "adapter": "catalog",
+    "adapterVersion": 1,
+    "rule": "read-title-in-nfc",
+    "actions": [
+      "decomposed",
+      "read"
+    ],
+    "signature": "read-title-in-nfc|title-entry|read-back|U+00E9|U+0065 U+0301",
+    "adapterSha256": "7a03e784ed2c82222cdcb633a997a4ecf05783bef601827e76f5aab04ce8aba0",
+    "baselineSha256": "7487edd867ac23d367961277d180e5fe6ed4d472110e60ee3e49b1f9ffdf1841",
+    "durableSha256": "3c1cdb8e0de961aa40f20c285d493835049f4c04727c183838a3c4745c9d6207"
+  },
+  "fixture": "PostgreSQL"
+}

@@ -1,39 +1,39 @@
 {
   "attempts" : [ {
     "execution" : "INVALID_REPLAY",
-    "verdict" : "UNKNOWN",
+    "accepted" : false,
     "candidate" : [ "replace", "read" ],
-    "accepted" : false
+    "verdict" : "UNKNOWN"
   }, {
     "execution" : "INVALID_REPLAY",
-    "verdict" : "UNKNOWN",
+    "accepted" : false,
     "candidate" : [ "note", "read" ],
-    "accepted" : false
+    "verdict" : "UNKNOWN"
   }, {
     "execution" : "INCOMPLETE",
-    "verdict" : "UNKNOWN",
+    "accepted" : false,
     "candidate" : [ "note", "publish" ],
-    "accepted" : false
+    "verdict" : "UNKNOWN"
   }, {
     "execution" : "COMPLETED",
-    "verdict" : "VIOLATED",
+    "accepted" : true,
     "candidate" : [ "publish", "replace", "read" ],
-    "accepted" : true
+    "verdict" : "VIOLATED"
   }, {
     "execution" : "INVALID_REPLAY",
-    "verdict" : "UNKNOWN",
+    "accepted" : false,
     "candidate" : [ "replace", "read" ],
-    "accepted" : false
+    "verdict" : "UNKNOWN"
   }, {
     "execution" : "INVALID_REPLAY",
-    "verdict" : "UNKNOWN",
+    "accepted" : false,
     "candidate" : [ "publish", "read" ],
-    "accepted" : false
+    "verdict" : "UNKNOWN"
   }, {
     "execution" : "INCOMPLETE",
-    "verdict" : "UNKNOWN",
+    "accepted" : false,
     "candidate" : [ "publish", "replace" ],
-    "accepted" : false
+    "verdict" : "UNKNOWN"
   } ],
   "order" : {
     "actions" : [ "publish", "replace", "read" ],
@@ -49,14 +49,14 @@
     "complete" : true
   },
   "schedules" : [ {
-    "runId" : "114f07ff-4033-47a5-a0d1-e672fa2ae106",
+    "runId" : "52682012-f8cc-448c-896d-45ad34aa6252",
     "rule" : "published-title-survives-restart",
     "execution" : "INVALID_REPLAY",
     "verdict" : "UNKNOWN",
     "events" : [ ],
     "detail" : "Required action absent"
   }, {
-    "runId" : "40591722-a13d-40fa-9925-4d6e0fd06c8e",
+    "runId" : "356e3c45-fa72-4d76-8385-94484d6dc17d",
     "rule" : "published-title-survives-restart",
     "execution" : "INVALID_REPLAY",
     "verdict" : "UNKNOWN",

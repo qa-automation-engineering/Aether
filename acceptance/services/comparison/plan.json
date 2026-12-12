@@ -1,0 +1,28 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "strategies": [
+    "guided",
+    "random",
+    "jqwik"
+  ],
+  "fixtures": [
+    "document",
+    "catalog"
+  ],
+  "maxTrials": 12,
+  "depth": 12,
+  "seconds": 600,
+  "jqwik": "1.8.5",
+  "database": "PostgreSQL 16"
+}

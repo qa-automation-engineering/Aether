@@ -6,7 +6,7 @@ Aether превращает функциональную регрессию Java
 
 ## Первый запуск
 
-Скачайте ZIP из GitHub Releases или комплекта поставки, распакуйте и откройте каталог Aether. Команда одинакова для Linux и Windows. Для этого примера достаточно Java 21. Aether сам создаст временную SQLite и запустит процесс на loopback.
+Скачайте Aether_0.3.0.zip, распакуйте и откройте каталог Aether. [Загрузить релиз](https://github.com/qa-automation-engineering/Aether/releases/tag/v0.3.0). Команда одинакова для Linux и Windows. Для этого примера достаточно Java 21. Aether сам создаст временную SQLite и запустит процесс на loopback.
 
 ```sh
 java -jar distribution/aether-0.3.0.jar replay --config distribution/services/catalog/service.json --case examples/services/catalog/confirmed --mode durable
@@ -65,6 +65,16 @@ python3 tools/normalize_runtime.py target/aether-0.3.0.jar distribution/aether-0
 ```
 
 Готовый пример использует PostgreSQL при заданных AETHER_PG_URL, AETHER_PG_USER и AETHER_PG_PASSWORD. URL содержит адрес 127.0.0.1, порт и имя выделенной тестовой БД. Кратковременный кластер можно поднять с помощью tools/with_postgres.py. Команды fixtures и cleanup-fixture убирают ресурсы после аварии с проверкой владельца.
+
+## Если запуск завершился с ошибкой
+
+| Что вы видите | Что проверить |
+| --- | --- |
+| Java сообщает, что версия классов не поддерживается | Выполните `java -version`. В PATH должен быть JDK 21. |
+| Код 20 при повторном экспорте | Укажите новый каталог. При ошибке digest возьмите исходный ZIP и сверьте SHA256SUMS. |
+| Код 30 при подключении PostgreSQL | Сверьте порт и имя выделенной базы, выполните doctor с той же конфигурацией. Для первого запуска через SQLite откройте терминал без AETHER_PG_URL. |
+| Код 40 | Откройте result.json и проверьте execution и последнее наблюдение. Данных оказалось недостаточно для вывода о регрессии. |
+| Прерванный поиск | CLI печатает путь к частичному журналу. Команды recover, fixtures и cleanup-fixture описаны в [руководстве](docs/SERVICES.md). |
 
 ## Совместимость и ограничения
 

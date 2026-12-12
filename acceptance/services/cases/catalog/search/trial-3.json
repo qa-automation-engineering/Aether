@@ -1,5 +1,5 @@
 {
-  "runId" : "956f22aa-3ddc-4929-b8c3-4c5dd0bc2140",
+  "runId" : "be833f69-db9b-413e-8385-414b05ad1898",
   "rule" : "read-title-in-nfc",
   "execution" : "COMPLETED",
   "verdict" : "VIOLATED",
@@ -8,7 +8,7 @@
     "action" : "decomposed",
     "observed" : {
       "phase" : "created",
-      "object" : "24cad5ea-8f0d-4dca-8b9a-ab87a443dab2",
+      "object" : "c2a696d2-0c72-440b-89b9-13751976fe1a",
       "logicalObject" : "title-entry",
       "expected" : "U+0065 U+0301",
       "actual" : "U+0065 U+0301",
@@ -19,7 +19,7 @@
     "action" : "read",
     "observed" : {
       "phase" : "read-back",
-      "object" : "24cad5ea-8f0d-4dca-8b9a-ab87a443dab2",
+      "object" : "c2a696d2-0c72-440b-89b9-13751976fe1a",
       "logicalObject" : "title-entry",
       "expected" : "U+00E9",
       "actual" : "U+0065 U+0301",

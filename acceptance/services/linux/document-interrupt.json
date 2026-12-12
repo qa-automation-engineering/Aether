@@ -1,17 +1,17 @@
 {
   "exit": 130,
   "search": {
+    "checked": 0,
     "inconclusive": 0,
     "max": 24,
     "strategy": "guided",
     "seed": 17,
     "executed": 1,
     "exit": 130,
-    "budgetSeconds": 600,
-    "checked": 0
+    "budgetSeconds": 600
   },
   "result": {
-    "runId": "0678d186-862d-48f6-9c75-41221d266c17",
+    "runId": "7235561f-55ba-40fe-a717-c880801f73b4",
     "execution": "INTERRUPTED",
     "verdict": "UNKNOWN",
     "evidence": [],

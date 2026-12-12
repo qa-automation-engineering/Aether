@@ -1,0 +1,114 @@
+{
+  "runtime": "4931b9529531f4c0c725034eeee5c77482018c4c14af78057f79c4ef60c66a04",
+  "checks": [
+    {
+      "scenario": "legacy-baseline",
+      "args": [
+        "replay",
+        "--case",
+        "examples/document/reduced",
+        "--mode",
+        "baseline"
+      ],
+      "exit": 10,
+      "seconds": 4.068,
+      "output": "{\n  \"runId\" : \"e287263c-dec1-48c0-bf8c-ec7d8a443519\",\n  \"execution\" : \"COMPLETED\",\n  \"verdict\" : \"VIOLATED\",\n  \"evidence\" : [ {\n    \"step\" : \"PUBLISH\",\n    \"phase\" : \"acknowledged\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  }, {\n    \"step\" : \"RESTART\",\n    \"phase\" : \"process-replaced\",\n    \"expected\" : \"34\",\n    \"actual\" : \"72\"\n  }, {\n    \"step\" : \"READ\",\n    \"phase\" : \"read-back\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Draft\"\n  } ],\n  \"detail\" : \"\"\n}"
+    },
+    {
+      "scenario": "legacy-durable",
+      "args": [
+        "replay",
+        "--case",
+        "examples/document/reduced",
+        "--mode",
+        "durable"
+      ],
+      "exit": 0,
+      "seconds": 3.91,
+      "output": "{\n  \"runId\" : \"db5e4c43-c59b-4385-b1f6-881ae59ccc34\",\n  \"execution\" : \"COMPLETED\",\n  \"verdict\" : \"SATISFIED\",\n  \"evidence\" : [ {\n    \"step\" : \"PUBLISH\",\n    \"phase\" : \"acknowledged\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  }, {\n    \"step\" : \"RESTART\",\n    \"phase\" : \"process-replaced\",\n    \"expected\" : \"138\",\n    \"actual\" : \"178\"\n  }, {\n    \"step\" : \"READ\",\n    \"phase\" : \"read-back\",\n    \"expected\" : \"Published\",\n    \"actual\" : \"Published\"\n  } ],\n  \"detail\" : \"\"\n}"
+    },
+    {
+      "scenario": "unreachable-database",
+      "args": [
+        "doctor",
+        "--config",
+        "distribution/services/catalog/service.json"
+      ],
+      "exit": 30,
+      "seconds": 0.625,
+      "output": "org.postgresql.util.PSQLException: Connection to 127.0.0.1:1 refused. Check that the hostname and port are correct and that the postmaster is accepting TCP/IP connections."
+    },
+    {
+      "app": "catalog",
+      "bundle": "search/finding",
+      "documents": [
+        "manifest",
+        "recipe",
+        "evidence",
+        "result"
+      ],
+      "events": 2,
+      "seconds": 0.015
+    },
+    {
+      "app": "catalog",
+      "bundle": "reduced",
+      "documents": [
+        "manifest",
+        "recipe",
+        "evidence",
+        "result"
+      ],
+      "events": 2,
+      "seconds": 0.015
+    },
+    {
+      "app": "catalog",
+      "bundle": "durable",
+      "documents": [
+        "manifest",
+        "recipe",
+        "evidence",
+        "result"
+      ],
+      "events": 2,
+      "seconds": 0.015
+    },
+    {
+      "app": "document",
+      "bundle": "search/finding",
+      "documents": [
+        "manifest",
+        "recipe",
+        "evidence",
+        "result"
+      ],
+      "events": 4,
+      "seconds": 0.019
+    },
+    {
+      "app": "document",
+      "bundle": "reduced",
+      "documents": [
+        "manifest",
+        "recipe",
+        "evidence",
+        "result"
+      ],
+      "events": 3,
+      "seconds": 0.018
+    },
+    {
+      "app": "document",
+      "bundle": "durable",
+      "documents": [
+        "manifest",
+        "recipe",
+        "evidence",
+        "result"
+      ],
+      "events": 3,
+      "seconds": 0.017
+    }
+  ]
+}
