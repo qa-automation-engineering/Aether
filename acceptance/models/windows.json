@@ -1,5 +1,5 @@
 {
-  "runtime": "0ee09abb46f905002f7aa6f866193e5b11fe756df12e787735c6504819157ff0",
+  "runtime": "a1100f5a627a1639851bda8ce8d6aca9af56da22f7b6d5f8a3de00945003bf86",
   "exportFiles": {
     "src/test/resources/recipe.json": "9672d23354f5d52dfc2a07e432996a63d48405270d2a624382e68e37913f1c94",
     "src/test/java/ModelRegressionTest.java": "c24759a9e4110c8486e9915faa0c1588e09f0705a63b315653af5fcfa82d27e0",
@@ -15,7 +15,7 @@
       "executions": 17,
       "checked": 18,
       "length": 8,
-      "seconds": 0.5
+      "seconds": 0.75
     },
     {
       "strategy": "random",
@@ -25,7 +25,7 @@
       "executions": 27,
       "checked": 28,
       "length": 12,
-      "seconds": 0.469
+      "seconds": 0.75
     },
     {
       "strategy": "random",
@@ -35,7 +35,7 @@
       "executions": 50,
       "checked": 51,
       "length": 10,
-      "seconds": 0.468
+      "seconds": 0.641
     },
     {
       "strategy": "random",
@@ -45,7 +45,7 @@
       "executions": 111,
       "checked": 112,
       "length": 11,
-      "seconds": 0.516
+      "seconds": 0.625
     },
     {
       "strategy": "random",
@@ -55,7 +55,7 @@
       "executions": 23,
       "checked": 24,
       "length": 10,
-      "seconds": 0.547
+      "seconds": 0.687
     },
     {
       "strategy": "random",
@@ -65,7 +65,7 @@
       "executions": 28,
       "checked": 29,
       "length": 10,
-      "seconds": 0.5
+      "seconds": 0.688
     },
     {
       "strategy": "random",
@@ -75,7 +75,7 @@
       "executions": 68,
       "checked": 69,
       "length": 12,
-      "seconds": 0.516
+      "seconds": 0.594
     },
     {
       "strategy": "random",
@@ -85,7 +85,7 @@
       "executions": 10,
       "checked": 11,
       "length": 9,
-      "seconds": 0.515
+      "seconds": 0.578
     },
     {
       "strategy": "random",
@@ -95,7 +95,7 @@
       "executions": 116,
       "checked": 117,
       "length": 7,
-      "seconds": 0.516
+      "seconds": 0.547
     },
     {
       "strategy": "random",
@@ -105,7 +105,7 @@
       "executions": 21,
       "checked": 22,
       "length": 8,
-      "seconds": 0.484
+      "seconds": 0.546
     },
     {
       "strategy": "coverage",
@@ -115,7 +115,7 @@
       "executions": 29,
       "checked": 30,
       "length": 8,
-      "seconds": 0.485
+      "seconds": 0.516
     },
     {
       "strategy": "coverage",
@@ -125,7 +125,7 @@
       "executions": 54,
       "checked": 55,
       "length": 4,
-      "seconds": 0.531
+      "seconds": 0.563
     },
     {
       "strategy": "coverage",
@@ -135,7 +135,7 @@
       "executions": 27,
       "checked": 28,
       "length": 8,
-      "seconds": 0.5
+      "seconds": 0.593
     },
     {
       "strategy": "coverage",
@@ -145,7 +145,7 @@
       "executions": 15,
       "checked": 16,
       "length": 7,
-      "seconds": 0.515
+      "seconds": 0.532
     },
     {
       "strategy": "coverage",
@@ -155,7 +155,7 @@
       "executions": 28,
       "checked": 29,
       "length": 9,
-      "seconds": 0.5
+      "seconds": 0.546
     },
     {
       "strategy": "coverage",
@@ -165,7 +165,7 @@
       "executions": 26,
       "checked": 27,
       "length": 8,
-      "seconds": 0.547
+      "seconds": 0.579
     },
     {
       "strategy": "coverage",
@@ -175,7 +175,7 @@
       "executions": 15,
       "checked": 16,
       "length": 6,
-      "seconds": 0.532
+      "seconds": 0.625
     },
     {
       "strategy": "coverage",
@@ -185,7 +185,7 @@
       "executions": 22,
       "checked": 23,
       "length": 7,
-      "seconds": 0.515
+      "seconds": 0.562
     },
     {
       "strategy": "coverage",
@@ -195,7 +195,7 @@
       "executions": 28,
       "checked": 29,
       "length": 7,
-      "seconds": 0.516
+      "seconds": 0.625
     },
     {
       "strategy": "coverage",
@@ -205,7 +205,7 @@
       "executions": 18,
       "checked": 19,
       "length": 8,
-      "seconds": 0.594
+      "seconds": 0.609
     }
   ],
   "found": {
@@ -420,7 +420,7 @@
     {
       "variant": "before",
       "mavenExit": 1,
-      "seconds": 5.141,
+      "seconds": 6.812,
       "evidence": {
         "rule": "editor.visible-text",
         "object": "model",
@@ -433,7 +433,7 @@
     {
       "variant": "after",
       "mavenExit": 0,
-      "seconds": 5.813,
+      "seconds": 6.843,
       "evidence": {
         "rule": "editor.visible-text",
         "object": "model",

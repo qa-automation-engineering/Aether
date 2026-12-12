@@ -17,5 +17,26 @@
     "failures": 0,
     "errors": 0,
     "skipped": 1
+  },
+  "afterWindowsCleanupCorrection": {
+    "checkpoint": "Aether_20261212T182209747411Z.zip",
+    "sourceRevision": "86e0a031351145c23be570bd16c799cfb16f14a7",
+    "filesVerified": 897,
+    "invalidLatestRejected": true,
+    "restoredJarDoctor": "Database OK: SQLite initial=Draft",
+    "commands": [
+      "./aether doctor",
+      "mvn -o -q verify"
+    ],
+    "exit": [
+      0,
+      0
+    ],
+    "suite": {
+      "tests": 36,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    }
   }
 }
