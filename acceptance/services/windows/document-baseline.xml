@@ -1,0 +1,263 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="ServiceRegressionTest" time="200.284" tests="20" errors="0" skipped="0" failures="20">
+  <testcase name="serviceContract()[1]" classname="ServiceRegressionTest" time="9.115">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[2]" classname="ServiceRegressionTest" time="8.093">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[3]" classname="ServiceRegressionTest" time="8.678">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[4]" classname="ServiceRegressionTest" time="8.064">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[5]" classname="ServiceRegressionTest" time="9.447">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[6]" classname="ServiceRegressionTest" time="12.433">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[7]" classname="ServiceRegressionTest" time="16.632">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[8]" classname="ServiceRegressionTest" time="19.908">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[9]" classname="ServiceRegressionTest" time="9.147">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[10]" classname="ServiceRegressionTest" time="9.425">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[11]" classname="ServiceRegressionTest" time="8.855">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[12]" classname="ServiceRegressionTest" time="8.679">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[13]" classname="ServiceRegressionTest" time="9.292">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[14]" classname="ServiceRegressionTest" time="8.84">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[15]" classname="ServiceRegressionTest" time="9.044">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[16]" classname="ServiceRegressionTest" time="8.947">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[17]" classname="ServiceRegressionTest" time="9.287">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[18]" classname="ServiceRegressionTest" time="8.46">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[19]" classname="ServiceRegressionTest" time="8.929">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[20]" classname="ServiceRegressionTest" time="8.923">
+    <failure message="published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: published-title-survives-restart ==&gt; expected: &lt;Published&gt; but was: &lt;Draft&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+</testsuite>

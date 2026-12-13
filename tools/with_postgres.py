@@ -7,7 +7,7 @@ import socket
 import subprocess
 import tempfile
 
-def run(bin_dir, command, root=None):
+def run(bin_dir, command, root=None, log_file=None):
     with tempfile.TemporaryDirectory(prefix="aether-pg-",dir=root) as tmp:
         folder=Path(tmp)
         with socket.socket() as listener:
@@ -22,16 +22,20 @@ def run(bin_dir, command, root=None):
                    AETHER_STATE_DIR=str(folder/"owners"))
         flags=f"-h 127.0.0.1 -p {port} -c shared_buffers=32MB"
         if os.name!="nt": flags+=" -c unix_socket_directories=''"
-        launch=subprocess.run([pg_ctl,"-D",str(folder/"data"),"-o",flags,"-l",str(folder/"postgres.log"),"-w","start"])
+        log_path = log_file.resolve() if log_file else folder / "postgres.log"
+        if log_file:
+            log_path.open("x").close()
+        launch=subprocess.run([pg_ctl,"-D",str(folder/"data"),"-o",flags,"-l",str(log_path),"-w","start"])
         if launch.returncode:
-            raise RuntimeError((folder/"postgres.log").read_text(errors="replace"))
+            raise RuntimeError(log_path.read_text(errors="replace"))
         try:
             return subprocess.run(command,env=env).returncode
         finally:
             subprocess.run([pg_ctl,"-D",str(folder/"data"),"-m","fast","-w","stop"],check=True)
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--log-file",type=Path,help="Retain this isolated server's diagnostic log at a new path.")
     p.add_argument("pg_bin",type=Path)
     p.add_argument("command",nargs=argparse.REMAINDER)
     a=p.parse_args()
-    raise SystemExit(run(a.pg_bin.resolve(),a.command))
+    raise SystemExit(run(a.pg_bin.resolve(),a.command,log_file=a.log_file))

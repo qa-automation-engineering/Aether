@@ -1,0 +1,263 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="ServiceRegressionTest" time="136.083" tests="20" errors="0" skipped="0" failures="20">
+  <testcase name="serviceContract()[1]" classname="ServiceRegressionTest" time="11.236">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[2]" classname="ServiceRegressionTest" time="8.047">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[3]" classname="ServiceRegressionTest" time="8.281">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[4]" classname="ServiceRegressionTest" time="8.218">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[5]" classname="ServiceRegressionTest" time="8.799">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[6]" classname="ServiceRegressionTest" time="7.65">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[7]" classname="ServiceRegressionTest" time="6.13">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[8]" classname="ServiceRegressionTest" time="6.831">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[9]" classname="ServiceRegressionTest" time="6.853">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[10]" classname="ServiceRegressionTest" time="5.686">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[11]" classname="ServiceRegressionTest" time="5.956">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[12]" classname="ServiceRegressionTest" time="6.007">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[13]" classname="ServiceRegressionTest" time="6.132">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[14]" classname="ServiceRegressionTest" time="5.34">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[15]" classname="ServiceRegressionTest" time="5.997">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[16]" classname="ServiceRegressionTest" time="5.772">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[17]" classname="ServiceRegressionTest" time="5.796">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[18]" classname="ServiceRegressionTest" time="5.703">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[19]" classname="ServiceRegressionTest" time="5.943">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="serviceContract()[20]" classname="ServiceRegressionTest" time="5.606">
+    <failure message="read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: read-title-in-nfc ==&gt; expected: &lt;U+00E9&gt; but was: &lt;U+0065 U+0301&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ServiceRegressionTest.lambda$serviceContract$0(ServiceRegressionTest.java:24)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+</testsuite>

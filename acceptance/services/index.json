@@ -1,0 +1,274 @@
+{
+  "version": "0.3.0",
+  "scope": "Document durability and catalog Unicode normalization",
+  "runtimeSha256": "4931b9529531f4c0c725034eeee5c77482018c4c14af78057f79c4ef60c66a04",
+  "engineRevision": "60e5c4d8be54141d3d97c4f9ea50dcd04bfb7671",
+  "originalVersion1": "OPEN",
+  "tests": [
+    {
+      "id": "Q01",
+      "title": "Чистая сборка и запуск CLI",
+      "requirements": [
+        "R12",
+        "R18"
+      ],
+      "expected": "Все применимые тесты двух ОС проходят. Недоступная БД даёт 30.",
+      "observed": "Linux и Windows с PostgreSQL по 43/43. В Linux с SQLite прошли 42 проверки, одна предназначена для PostgreSQL.",
+      "status": "PASS",
+      "evidence": [
+        "acceptance/services/linux/postgresql-suite.json",
+        "acceptance/services/linux/sqlite-suite.json",
+        "acceptance/services/windows/native-suite.json",
+        "acceptance/services/windows/environment.json",
+        "acceptance/services/linux/cli.json",
+        "acceptance/services/windows/native-cli.json",
+        "acceptance/services/linux/compatibility.json",
+        "acceptance/services/windows/unreachable.json"
+      ]
+    },
+    {
+      "id": "Q02",
+      "title": "Самостоятельный поиск и контроли",
+      "requirements": [
+        "R01",
+        "R02",
+        "R10"
+      ],
+      "expected": "Два реальных нарушения обнаружены и подтверждены. ASCII и NFC проходят в обеих версиях.",
+      "observed": "После перезапуска получен Draft вместо Published. Для каталога получены две кодовые точки вместо U+00E9. Четыре контроля прошли.",
+      "status": "PASS",
+      "evidence": [
+        "acceptance/services/cases/document/search/search.json",
+        "acceptance/services/cases/document/search/confirmation.json",
+        "acceptance/services/cases/catalog/search/search.json",
+        "acceptance/services/cases/catalog/search/confirmation.json",
+        "acceptance/services/linux/service-controls.json"
+      ]
+    },
+    {
+      "id": "Q03",
+      "title": "Доставка HTTP и замена процесса",
+      "requirements": [
+        "R01",
+        "R07",
+        "R09"
+      ],
+      "expected": "До передачи, после ответа сервиса и при подтверждённой доставке наблюдения различаются. Результат при отсутствии обязательного наблюдения неопределён.",
+      "observed": "HttpBoundaryTest выполнил фазы на loopback. В записях документа подтверждаются разные PID до и после замены.",
+      "status": "PASS",
+      "evidence": [
+        "engine/src/test/java/io/aether/HttpBoundaryTest.java",
+        "acceptance/services/linux/postgresql-suite.json",
+        "acceptance/services/cases/document/search/confirmation.json",
+        "acceptance/services/linux/service-controls.json"
+      ]
+    },
+    {
+      "id": "Q04",
+      "title": "Сокращение действий и порядка",
+      "requirements": [
+        "R11"
+      ],
+      "expected": "Удаляется лишнее действие, сохраняется сигнатура, частичный перебор обозначен явно.",
+      "observed": "Удалён note. Для обоих сервисов испытаны бюджеты порядка 0, 1 и 64. Сохранены исходные действия, проверенные варианты и необходимые рёбра.",
+      "status": "PASS",
+      "evidence": [
+        "acceptance/services/comparison/reduction.json",
+        "acceptance/services/cases/document/reduced/minimization.json",
+        "acceptance/services/cases/catalog/reduced/minimization.json"
+      ]
+    },
+    {
+      "id": "Q05",
+      "title": "Перенос Linux → Windows",
+      "requirements": [
+        "R03",
+        "R09"
+      ],
+      "expected": "Каждый сервис даёт 20 отказов бизнес-утверждения и 20 успешных проверок. Файлы переданы без изменений.",
+      "observed": "80 отдельных runId и полных наблюдений. XML содержит 40 ожидаемых отказов утверждения, 40 успехов, ноль ошибок исполнения и пропусков.",
+      "status": "PASS",
+      "evidence": [
+        "acceptance/services/cases/catalog/export-sha256.txt",
+        "acceptance/services/cases/document/export-sha256.txt",
+        "acceptance/services/windows/catalog-40.json",
+        "acceptance/services/windows/document-40.json",
+        "acceptance/services/windows/catalog-baseline.xml",
+        "acceptance/services/windows/catalog-durable.xml",
+        "acceptance/services/windows/document-baseline.xml",
+        "acceptance/services/windows/document-durable.xml"
+      ]
+    },
+    {
+      "id": "Q06",
+      "title": "Контракт внешнего адаптера",
+      "requirements": [
+        "R05",
+        "R06"
+      ],
+      "expected": "Оба внешних JAR проходят один контракт на одном runtime.",
+      "observed": "Проверены изолированные сессии, сброс, истёкший срок и повторное закрытие. Движок совпадает побайтно для обоих сервисов.",
+      "status": "PASS",
+      "evidence": [
+        "acceptance/services/linux/catalog-contract.json",
+        "acceptance/services/linux/document-contract.json",
+        "docs/SERVICES.md",
+        "examples/services/catalog/pom.xml",
+        "examples/services/document/pom.xml",
+        "acceptance/services/cases/catalog/identity.json",
+        "acceptance/services/cases/document/identity.json"
+      ]
+    },
+    {
+      "id": "Q07",
+      "title": "Неполные наблюдения и сроки",
+      "requirements": [
+        "R07",
+        "R12",
+        "R15"
+      ],
+      "expected": "Медленный, нестабильный или вышедший раньше времени исполнитель не даёт подтверждённого нарушения.",
+      "observed": "Отсутствующее наблюдение даёт 40. Ошибка процесса и зависание дают 30. Монотонный тест различает удовлетворение правила, просрочку и неизвестный исход.",
+      "status": "PASS",
+      "evidence": [
+        "acceptance/services/linux/service-controls.json",
+        "acceptance/services/linux/model-controls.json",
+        "engine/src/test/java/io/aether/EventualTest.java",
+        "acceptance/services/linux/stalled.json",
+        "acceptance/services/windows/stalled.json"
+      ]
+    },
+    {
+      "id": "Q08",
+      "title": "Форматы и совместимость",
+      "requirements": [
+        "R08",
+        "R09",
+        "R14"
+      ],
+      "expected": "Старые рецепты читаются, ошибочные входы диагностируются.",
+      "observed": "Старый рецепт документа дал 10 и 0. Шесть новых комплектов прошли JSON Schema. Отдельные контроли охватывают digest, версию, путь и цикл.",
+      "status": "PASS",
+      "evidence": [
+        "acceptance/services/linux/compatibility.json",
+        "acceptance/services/linux/model-controls.json",
+        "acceptance/services/linux/service-controls.json",
+        "engine/src/test/java/io/aether/HistoryTest.java",
+        "schemas/service/manifest.schema.json"
+      ]
+    },
+    {
+      "id": "Q09",
+      "title": "Изоляция, авария и восстановление",
+      "requirements": [
+        "R13",
+        "R14"
+      ],
+      "expected": "После аварии чужая схема или файл защищены, свою фикстуру можно убрать повторно.",
+      "observed": "Пять проверок FixtureOwnershipTest в общей сборке. При SIGINT сохранено последнее целое событие, хвост в пять байтов распознан, завершённая повреждённая запись дала 20.",
+      "status": "PASS",
+      "evidence": [
+        "engine/src/test/java/io/aether/FixtureOwnershipTest.java",
+        "acceptance/services/linux/postgresql-suite.json",
+        "acceptance/services/linux/service-interrupt.json",
+        "acceptance/services/linux/document-interrupt.json",
+        "acceptance/services/windows/stalled.json"
+      ]
+    },
+    {
+      "id": "Q10",
+      "title": "Бюджет целой группы и сравнение",
+      "requirements": [
+        "R15",
+        "R16"
+      ],
+      "expected": "2 логических CPU, 4 ГиБ. Новые опыты прекращаются к 600 секундам, завершение в пределах дополнительных 30 секунд.",
+      "observed": "Исполнено 101 опытов. Последний начат через 598.15 с. Поиск завершён через 600.09 с, полная группа с PostgreSQL завершилась через 619.422 с, пик группы 1099.0 МиБ. Сравнение содержит 60 отдельных запусков.",
+      "status": "PASS",
+      "evidence": [
+        "acceptance/services/windows/resource-group.json",
+        "acceptance/services/windows/budget.json",
+        "acceptance/services/windows/budget-cleanup.json",
+        "acceptance/services/windows/budget-interruption.json",
+        "acceptance/services/windows/stalled-resource.json",
+        "acceptance/services/windows/stalled.json",
+        "acceptance/services/windows/timeout-retest.json",
+        "acceptance/services/comparison/plan.json",
+        "acceptance/services/comparison/results.json",
+        "acceptance/services/comparison/trial-evidence.zip",
+        "acceptance/services/comparison/release-holdout-results.json",
+        "acceptance/services/comparison/filibuster.md"
+      ]
+    },
+    {
+      "id": "Q11",
+      "title": "Распакованная поставка и внешний контроль",
+      "requirements": [
+        "R03",
+        "R09",
+        "R18"
+      ],
+      "expected": "Первый запуск и обе автономные Maven-проверки работают. Четыре мутации алгоритмов обнаруживаются.",
+      "observed": "В чистом каталоге с пробелами пройдены команды README. Оба экспортированных теста различили версии. Apache Commons Lang дал исключение в 3.12.0 и число 15 в 3.14.0.",
+      "status": "PASS",
+      "evidence": [
+        "acceptance/services/linux/package-smoke.json",
+        "acceptance/services/linux/apache.json",
+        "acceptance/services/linux/mutations.json",
+        "tools/smoke_release.py",
+        "tools/pack_release.py"
+      ]
+    },
+    {
+      "id": "Q12",
+      "title": "Контрольные точки и восстановление",
+      "requirements": [
+        "R17"
+      ],
+      "expected": "Не менее 65 минут наблюдений и не более 30 минут между подтверждениями. Чистое восстановление при повреждении последнего архива.",
+      "observed": "Интервал наблюдений 65.86 мин, наибольший разрыв 18.59 мин. Проверены 967 файлов и сборка из предыдущей копии с незакоммиченными изменениями.",
+      "status": "PASS",
+      "evidence": [
+        "acceptance/services/linux/checkpoints.json",
+        "acceptance/services/linux/recovery.json",
+        "tools/checkpoint.py",
+        "tools/restore.py"
+      ]
+    },
+    {
+      "id": "Q13",
+      "title": "Согласованность готовых снимков",
+      "requirements": [
+        "R04",
+        "R18"
+      ],
+      "expected": "Проверки готовых данных различают SATISFIED, VIOLATED и UNKNOWN.",
+      "observed": "Проверены снимки проводок, запасов и штатные операции исправленной фикстуры с отдельным чтением БД. Исходные AT02, AT05 и AT06 открыты.",
+      "status": "PASS",
+      "evidence": [
+        "engine/src/test/java/io/aether/IntegrityTest.java",
+        "engine/src/test/java/io/aether/LedgerSnapshotIntegrationTest.java",
+        "engine/src/test/java/io/aether/ReservationSnapshotTest.java",
+        "acceptance/services/linux/postgresql-suite.json",
+        "acceptance/services/ORIGINAL.md"
+      ]
+    },
+    {
+      "id": "Q14",
+      "title": "Коды CLI, запись и конфиденциальность",
+      "requirements": [
+        "R12",
+        "R14"
+      ],
+      "expected": "Коды 0, 10, 20, 30, 40, 130 различимы. Один конкурентный экспорт выигрывает, искусственные секреты не попадают в вывод.",
+      "observed": "Два конкурентных экспорта вернули 0 и 20. В контролях проверено 25646 записей, совпадений двух синтетических маркеров ноль.",
+      "status": "PASS",
+      "evidence": [
+        "acceptance/services/linux/service-controls.json",
+        "acceptance/services/linux/service-interrupt.json",
+        "acceptance/services/linux/model-controls.json",
+        "acceptance/services/linux/package-smoke.json"
+      ]
+    }
+  ]
+}

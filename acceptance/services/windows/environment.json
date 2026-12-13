@@ -1,0 +1,12 @@
+{
+  "os": "Windows-10-10.0.19045-SP0",
+  "python": "3.11.9",
+  "runtime": "4931b9529531f4c0c725034eeee5c77482018c4c14af78057f79c4ef60c66a04",
+  "java": "openjdk version \"21.0.13.1\" 2026-11-17 LTS",
+  "manifestSha256": {
+    "catalog": "dab2826ccfe27d61fe6b3a0030641a6f69491b68f84a8a6c7df847206550f3b7",
+    "document": "83bf07440ecc572dd463bbfacaf01fff5ea5f51e8c18522f1e934c31f6723115"
+  },
+  "database": "PostgreSQL 16",
+  "distinctRuns": 80
+}

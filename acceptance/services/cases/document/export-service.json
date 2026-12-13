@@ -1,0 +1,10 @@
+{
+  "schemaVersion" : 2,
+  "fixture" : "service",
+  "adapter" : "adapter.jar",
+  "baseline" : "baseline.jar",
+  "durable" : "durable.jar",
+  "id" : "document",
+  "version" : 1,
+  "rule" : "published-title-survives-restart"
+}

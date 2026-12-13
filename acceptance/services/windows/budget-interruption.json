@@ -1,0 +1,50 @@
+{
+  "source": "Interrupted budget on the previous Windows session",
+  "trial": 40,
+  "previousSearch": {
+    "executed": 40,
+    "elapsedMillis": 289160,
+    "strategy": "guided",
+    "inconclusive": 0,
+    "budgetMillis": 599992,
+    "lastStartMillis": 288389,
+    "stop": "inconclusive-or-failure",
+    "checked": 39,
+    "seed": 17,
+    "exit": 30
+  },
+  "trialResult": {
+    "runId": "9384eb8c-b1e8-4d6a-bf3a-15517f82e6e2",
+    "rule": "read-title-in-nfc",
+    "execution": "ENV_ERROR",
+    "verdict": "UNKNOWN",
+    "events": [],
+    "detail": "PSQLException"
+  },
+  "trialWriteUtc": "2026-12-12T21:00:38.867936+00:00",
+  "trialSha256": "906f8f30724badb77fd5baa31ac1d38f7325808c6b43eef1b48e214e49436fc2",
+  "postgresLogSha256": "32820185c8a792ea1cfc388bed9bc783e66fd3b37433e1f418bdd889d77e534e",
+  "postgresEvents": [
+    "2026-12-13 00:00:38.871 MSK [32172] LOG:  server process (PID 56124) was terminated by exception 0xC000026B",
+    "2026-12-13 00:00:38.871 MSK [32172] LOG:  terminating any other active server processes",
+    "2026-12-13 00:00:39.678 MSK [32172] LOG:  startup process (PID 40380) was terminated by exception 0xC000026B",
+    "2026-12-13 00:00:39.680 MSK [32172] LOG:  database system is shut down"
+  ],
+  "windowsShutdown": [
+    {
+      "id": 1074,
+      "provider": "User32",
+      "utc": "2026-12-12T21:00:42.7547020Z"
+    },
+    {
+      "id": 6006,
+      "provider": "EventLog",
+      "utc": "2026-12-12T21:00:43.0204919Z"
+    },
+    {
+      "id": 109,
+      "provider": "Microsoft-Windows-Kernel-Power",
+      "utc": "2026-12-12T21:00:48.3429367Z"
+    }
+  ]
+}

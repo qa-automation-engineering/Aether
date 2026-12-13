@@ -35,7 +35,9 @@ jobs:
           java-version: '21'
           cache: maven
       - name: Validate published acceptance records
-        run: python3 tools/audit_release.py
+        run: |
+          python3 tools/audit_release.py
+          python3 tools/test_audit_release.py
       - name: Compile, test and build external adapters
         run: |
           ./mvnw -B -ntp verify

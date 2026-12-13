@@ -1,0 +1,12 @@
+{
+  "command": [
+    "java",
+    "-jar",
+    "runtime.jar",
+    "doctor",
+    "--config",
+    "catalog/fixture/service.json"
+  ],
+  "exit": 30,
+  "port": 1
+}

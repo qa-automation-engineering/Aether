@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="io.aether.EngineTest" time="0.681" tests="7" errors="0" skipped="0" failures="0">
+  <testcase name="invalidVersionAndNonCanonicalFilesAreRejected" classname="io.aether.EngineTest" time="0.403" />
+  <testcase name="failedOracleIsNotPass" classname="io.aether.EngineTest" time="0.021" />
+  <testcase name="absentFaultIsUnknown" classname="io.aether.EngineTest" time="0.01" />
+  <testcase name="corruptBundleIsRejected" classname="io.aether.EngineTest" time="0.187" />
+  <testcase name="seedOrderAndEnumeration" classname="io.aether.EngineTest" time="0.011" />
+  <testcase name="shrinkingDropsIndependentNote" classname="io.aether.EngineTest" time="0.005" />
+  <testcase name="absentRuleCheckIsUnknown" classname="io.aether.EngineTest" time="0.004" />
+</testsuite>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="io.aether.ModelSearchTest" time="0.038" tests="6" errors="0" skipped="0" failures="0">
+  <testcase name="foreignIdentityAndDisabledActionCannotConfirmARecipe" classname="io.aether.ModelSearchTest" time="0.016" />
+  <testcase name="reductionDropsNoiseButPreservesRepeatedRequiredActions" classname="io.aether.ModelSearchTest" time="0.001" />
+  <testcase name="checksBudgetExhaustionAndUnobservedOutcomes" classname="io.aether.ModelSearchTest" time="0.002" />
+  <testcase name="repeatedActionsAndCollidingStateKeysStillFindTheFailure" classname="io.aether.ModelSearchTest" time="0.009" />
+  <testcase name="invalidAdapterActionsAreRejected" classname="io.aether.ModelSearchTest" time="0.002" />
+  <testcase name="initialViolationHasAnEmptyReproducibleHistory" classname="io.aether.ModelSearchTest" time="0.002" />
+</testsuite>

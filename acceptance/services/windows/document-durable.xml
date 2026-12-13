@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="ServiceRegressionTest" time="205.313" tests="20" errors="0" skipped="0" failures="0">
+  <testcase name="serviceContract()[1]" classname="ServiceRegressionTest" time="9.737" />
+  <testcase name="serviceContract()[2]" classname="ServiceRegressionTest" time="9.308" />
+  <testcase name="serviceContract()[3]" classname="ServiceRegressionTest" time="9.598" />
+  <testcase name="serviceContract()[4]" classname="ServiceRegressionTest" time="8.955" />
+  <testcase name="serviceContract()[5]" classname="ServiceRegressionTest" time="9.087" />
+  <testcase name="serviceContract()[6]" classname="ServiceRegressionTest" time="9.141" />
+  <testcase name="serviceContract()[7]" classname="ServiceRegressionTest" time="10.272" />
+  <testcase name="serviceContract()[8]" classname="ServiceRegressionTest" time="10.656" />
+  <testcase name="serviceContract()[9]" classname="ServiceRegressionTest" time="10.441" />
+  <testcase name="serviceContract()[10]" classname="ServiceRegressionTest" time="9.884" />
+  <testcase name="serviceContract()[11]" classname="ServiceRegressionTest" time="9.506" />
+  <testcase name="serviceContract()[12]" classname="ServiceRegressionTest" time="9.821" />
+  <testcase name="serviceContract()[13]" classname="ServiceRegressionTest" time="11.072" />
+  <testcase name="serviceContract()[14]" classname="ServiceRegressionTest" time="9.098" />
+  <testcase name="serviceContract()[15]" classname="ServiceRegressionTest" time="10.348" />
+  <testcase name="serviceContract()[16]" classname="ServiceRegressionTest" time="10.203" />
+  <testcase name="serviceContract()[17]" classname="ServiceRegressionTest" time="9.964" />
+  <testcase name="serviceContract()[18]" classname="ServiceRegressionTest" time="10.176" />
+  <testcase name="serviceContract()[19]" classname="ServiceRegressionTest" time="11.959" />
+  <testcase name="serviceContract()[20]" classname="ServiceRegressionTest" time="16.002" />
+</testsuite>

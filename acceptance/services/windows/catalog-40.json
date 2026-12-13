@@ -1,0 +1,1437 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "runtime": "4931b9529531f4c0c725034eeee5c77482018c4c14af78057f79c4ef60c66a04",
+  "files": {
+    ".mvn/wrapper/maven-wrapper.properties": "9e702bcd7e68ba1cace0a3382a7082e6e1e1b321688a7a3fbf4d5ae7eb0af533",
+    "README.md": "e51180987157d9ab8edcb6545f782ff64107c892d00f81b9373fbe5f55dcc519",
+    "case/events.jsonl": "2788b8fcadc9492ce26a1cd6823c0e57e51209a1a41573147f82290a7d80105d",
+    "case/evidence.json": "2b6610f1949d6067fda02a78bdf625804a214bd5f90d85ca4b29b9a045b09263",
+    "case/manifest.json": "45fd49ecd3aabe5dcdeb953503f4dc10b59d86e2bfa7c962ccc3bc0d68aec5f0",
+    "case/recipe.json": "4f3d63f15c10bb87193fd8ba02614785d8389144736fe9bb04e18d9829631967",
+    "case/result.json": "4bb45227901418152d95d62124bdcc211389b09fe2f11b8fceb41862748c1485",
+    "fixture/adapter.jar": "7a03e784ed2c82222cdcb633a997a4ecf05783bef601827e76f5aab04ce8aba0",
+    "fixture/baseline.jar": "7487edd867ac23d367961277d180e5fe6ed4d472110e60ee3e49b1f9ffdf1841",
+    "fixture/durable.jar": "3c1cdb8e0de961aa40f20c285d493835049f4c04727c183838a3c4745c9d6207",
+    "fixture/service.json": "55000adf48512ce9e2ff7f9a27688d8d113d7e2e559097ebee8d3441be9f44e1",
+    "lib/aether.jar": "4931b9529531f4c0c725034eeee5c77482018c4c14af78057f79c4ef60c66a04",
+    "mvnw": "cae96cef89ebea3531221f4ae17c23cf8edf67d00eae8306d4186ae1bbed4d02",
+    "mvnw.cmd": "46eedb8419bd14fe70d5bb2916d7b6f51806e51b39d5b76a42610384ca929c1c",
+    "pom.xml": "7a98181a61eeee280b4f9de0bba726bed64327194a5a86adf5caa757e3a4ab71",
+    "src/test/java/ServiceRegressionTest.java": "61641d22445bb95e69401e7713f5cb609cdb4d6993e31eacceed2b1ea2596cf2"
+  },
+  "postgres": true,
+  "series": [
+    {
+      "phase": "baseline",
+      "process": {
+        "command": [
+          "mvnw.cmd",
+          "-B",
+          "-ntp",
+          "-o",
+          "verify",
+          "-Daether.mode=baseline",
+          "-Daether.repeats=20"
+        ],
+        "exit": 1,
+        "seconds": 146.406
+      },
+      "suite": {
+        "tests": "20",
+        "errors": "0",
+        "failures": "20",
+        "skipped": "0"
+      },
+      "runs": [
+        {
+          "runId": "0e140d37-6d79-4aaf-a4f5-62fed3a90a07",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "dba521b1-d63b-45e5-9d2d-4fdbd63f276c",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "dba521b1-d63b-45e5-9d2d-4fdbd63f276c",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "23179978-80f2-437d-8ac3-4588cc95913b",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "3be34e7b-6ef7-402a-981a-c5513ee0d013",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "3be34e7b-6ef7-402a-981a-c5513ee0d013",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "478623c0-f5f5-4bd1-a40a-bbb98177492b",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "44a18926-4009-4167-95d2-db8695b04ee2",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "44a18926-4009-4167-95d2-db8695b04ee2",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "5028662c-c38d-4beb-bd22-0accf28a9bdd",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "deaa867e-4a7a-489c-83ca-a1d5af14ae76",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "deaa867e-4a7a-489c-83ca-a1d5af14ae76",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "50715712-95e5-4c65-87df-86fd6f0850d2",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "789abe57-3e17-417e-9032-f0a575a6b0f8",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "789abe57-3e17-417e-9032-f0a575a6b0f8",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "756cea71-ce4e-470e-badf-6a3c91aa7196",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "d9f9e6b8-add8-4d2e-b6d6-709ffb11d5fb",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "d9f9e6b8-add8-4d2e-b6d6-709ffb11d5fb",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "77295014-aded-4650-a475-1deba4c4db4f",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "d651ec98-77a3-4b85-b996-4a0d2bcffa5d",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "d651ec98-77a3-4b85-b996-4a0d2bcffa5d",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "7b273640-c0bc-4229-921c-2535e038e4e2",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "9e684e3e-e42a-4a18-966b-46f3de62ee58",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "9e684e3e-e42a-4a18-966b-46f3de62ee58",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "7fc937d2-4652-4467-bc38-30e60187aa4a",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "a136ff5f-8afb-4ea7-b097-892f88c491c2",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "a136ff5f-8afb-4ea7-b097-892f88c491c2",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "806d0218-5ad1-4f92-bfec-9b0948f79ece",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "f41d181b-84ea-4c51-ad5a-f707478b28fe",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "f41d181b-84ea-4c51-ad5a-f707478b28fe",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "82261a42-bb1f-4a74-b933-dafec766fa69",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "94128a2e-6da9-4f96-9ba9-4741c19c9599",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "94128a2e-6da9-4f96-9ba9-4741c19c9599",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "883dbb18-d883-4837-b487-2767d41ea9e7",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "c0ab16e4-58ee-4a72-854e-b7b361211f0d",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "c0ab16e4-58ee-4a72-854e-b7b361211f0d",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "8c6fec8e-4a8e-4070-a2ce-2b01d7b38a7f",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "9a214408-faa8-46a9-9a04-d35941e93ce7",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "9a214408-faa8-46a9-9a04-d35941e93ce7",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "9030ebad-36db-4f0c-b766-bb36bb361612",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "0ef8d5fd-2051-4fc9-96c8-8bfac4fc9084",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "0ef8d5fd-2051-4fc9-96c8-8bfac4fc9084",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "9c77780b-bb66-4548-9340-98bbe25198f6",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "843dddca-5444-4d42-8338-fe742a22d6e8",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "843dddca-5444-4d42-8338-fe742a22d6e8",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "a4fd66ff-11f0-4bbd-ae53-2afb7fb5a4f5",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "d9562e5d-2d0b-43f4-bd56-12dcc7d718c9",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "d9562e5d-2d0b-43f4-bd56-12dcc7d718c9",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "a67fee43-817d-49ff-b3f9-df61240b4993",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "cffb5663-344f-458d-aa15-fa6b28096eda",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "cffb5663-344f-458d-aa15-fa6b28096eda",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "a728622e-2301-4860-8bfc-7fcc53f2f827",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "43f29711-b081-4232-a0be-1bd1ba72085e",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "43f29711-b081-4232-a0be-1bd1ba72085e",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "e7a42222-6fa7-4674-8e9a-609db2ba7274",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "7683be80-2e28-4c5f-bd14-6a06fe7ec2d6",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "7683be80-2e28-4c5f-bd14-6a06fe7ec2d6",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "eb4a0d46-3d98-458f-b3f3-f8794bf88cca",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "6fda2636-5857-482d-b159-bcd2baa47ec0",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "6fda2636-5857-482d-b159-bcd2baa47ec0",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+0065 U+0301",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        }
+      ],
+      "testcaseRunIds": {
+        "serviceContract()[1]": "a67fee43-817d-49ff-b3f9-df61240b4993",
+        "serviceContract()[2]": "50715712-95e5-4c65-87df-86fd6f0850d2",
+        "serviceContract()[3]": "756cea71-ce4e-470e-badf-6a3c91aa7196",
+        "serviceContract()[4]": "0e140d37-6d79-4aaf-a4f5-62fed3a90a07",
+        "serviceContract()[5]": "9c77780b-bb66-4548-9340-98bbe25198f6",
+        "serviceContract()[6]": "a4fd66ff-11f0-4bbd-ae53-2afb7fb5a4f5",
+        "serviceContract()[7]": "883dbb18-d883-4837-b487-2767d41ea9e7",
+        "serviceContract()[8]": "82261a42-bb1f-4a74-b933-dafec766fa69",
+        "serviceContract()[9]": "806d0218-5ad1-4f92-bfec-9b0948f79ece",
+        "serviceContract()[10]": "77295014-aded-4650-a475-1deba4c4db4f",
+        "serviceContract()[11]": "478623c0-f5f5-4bd1-a40a-bbb98177492b",
+        "serviceContract()[12]": "eb4a0d46-3d98-458f-b3f3-f8794bf88cca",
+        "serviceContract()[13]": "7fc937d2-4652-4467-bc38-30e60187aa4a",
+        "serviceContract()[14]": "5028662c-c38d-4beb-bd22-0accf28a9bdd",
+        "serviceContract()[15]": "a728622e-2301-4860-8bfc-7fcc53f2f827",
+        "serviceContract()[16]": "7b273640-c0bc-4229-921c-2535e038e4e2",
+        "serviceContract()[17]": "8c6fec8e-4a8e-4070-a2ce-2b01d7b38a7f",
+        "serviceContract()[18]": "23179978-80f2-437d-8ac3-4588cc95913b",
+        "serviceContract()[19]": "9030ebad-36db-4f0c-b766-bb36bb361612",
+        "serviceContract()[20]": "e7a42222-6fa7-4674-8e9a-609db2ba7274"
+      }
+    },
+    {
+      "phase": "durable",
+      "process": {
+        "command": [
+          "mvnw.cmd",
+          "-B",
+          "-ntp",
+          "-o",
+          "verify",
+          "-Daether.mode=durable",
+          "-Daether.repeats=20"
+        ],
+        "exit": 0,
+        "seconds": 124.796
+      },
+      "suite": {
+        "tests": "20",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0"
+      },
+      "runs": [
+        {
+          "runId": "16215bdd-12e1-40f6-89dc-368b4c5986bf",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "854cb53c-59c6-478a-92c6-dd851e522575",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "854cb53c-59c6-478a-92c6-dd851e522575",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "1bb014ec-2484-4d52-b21f-4bd6620fb388",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "0a96c6d1-96b5-4d53-a582-176e542a0f38",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "0a96c6d1-96b5-4d53-a582-176e542a0f38",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "1caf0e5a-856e-4606-8578-8a000826129e",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "2e453d45-26da-48de-ae18-ea895aa03c13",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "2e453d45-26da-48de-ae18-ea895aa03c13",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "216d8359-a3ae-4f7c-8c90-447cd31e9f1e",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "1a1a9e52-4ca7-4b8b-83be-799650b809f9",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1a1a9e52-4ca7-4b8b-83be-799650b809f9",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "21bb6883-996a-4414-8a2b-b33b229209ea",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "11549f04-6589-4b6a-a9ad-bc1578c6d550",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "11549f04-6589-4b6a-a9ad-bc1578c6d550",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "28ad1044-a889-40f2-b01d-78dbd36c9bc9",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "ef735afa-a60d-44ea-a1b8-e38d79102f1e",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "ef735afa-a60d-44ea-a1b8-e38d79102f1e",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "2a8583f6-4c6c-4ae1-84e3-f34213e52165",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "3b48d76e-faaa-4722-b680-feaf92ff20d9",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "3b48d76e-faaa-4722-b680-feaf92ff20d9",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "2addc226-0b6b-459a-b415-b78b18536d73",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "c1549d05-d22a-4ee4-af19-4e2117112f8c",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "c1549d05-d22a-4ee4-af19-4e2117112f8c",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "3cccaf0d-c02e-40be-9d03-928cf8775b76",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "6706ff61-2b3f-4e16-89df-62c9504cc18f",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "6706ff61-2b3f-4e16-89df-62c9504cc18f",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "5138b620-b27d-4b3a-8f4e-7b097255dcd0",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "95397a8b-3520-47ec-b769-f644d505567e",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "95397a8b-3520-47ec-b769-f644d505567e",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "6cbb9e45-bed3-4902-bed3-98513f0b4c73",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "a79b1570-cd21-4482-8eea-05d509047d55",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "a79b1570-cd21-4482-8eea-05d509047d55",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "83158e75-e81d-42c3-861c-fd4c92e2be5c",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "959f0cc3-a6ee-48dd-ae8b-807c23a89474",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "959f0cc3-a6ee-48dd-ae8b-807c23a89474",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "8a56625a-57cc-43c5-aede-7171882fb80b",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "07ab51f7-4b85-40b1-967e-ff4966cddf2f",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "07ab51f7-4b85-40b1-967e-ff4966cddf2f",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "991ba36c-2e14-43fe-b7b1-8fda18116c51",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "4eb4b354-c3a0-4e38-a06b-457a59ad4e47",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "4eb4b354-c3a0-4e38-a06b-457a59ad4e47",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "bee7acda-c2a3-4da1-89f0-874d62ec2652",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "d84e32ab-ef09-473a-8eba-a7980b035888",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "d84e32ab-ef09-473a-8eba-a7980b035888",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "cb319c47-8327-4d7e-8ce1-567bf70afdc9",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "6171fc2f-36ef-493f-8fe0-915465c9bfbf",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "6171fc2f-36ef-493f-8fe0-915465c9bfbf",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "cc53004e-266a-41cb-bcde-c632e9889f72",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "368b520a-fabb-4cb1-a401-87dd799bab90",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "368b520a-fabb-4cb1-a401-87dd799bab90",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "d0364152-7f37-4a4d-89ce-f9e5f6f627d8",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "c9b057e6-9fb4-4860-a527-b34524b0fe5d",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "c9b057e6-9fb4-4860-a527-b34524b0fe5d",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "d3e8a402-a7da-45cc-8c91-81be05dcb870",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "434da847-46d9-4a35-9e1a-7e84c945a14e",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "434da847-46d9-4a35-9e1a-7e84c945a14e",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "d7349d17-f5da-4610-8b68-4c79cfa04629",
+          "rule": "read-title-in-nfc",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "decomposed",
+              "observed": {
+                "phase": "created",
+                "object": "1afe3176-c436-430f-a1e9-a32849f78564",
+                "logicalObject": "title-entry",
+                "expected": "U+0065 U+0301",
+                "actual": "U+0065 U+0301",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1afe3176-c436-430f-a1e9-a32849f78564",
+                "logicalObject": "title-entry",
+                "expected": "U+00E9",
+                "actual": "U+00E9",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        }
+      ],
+      "testcaseRunIds": {
+        "serviceContract()[1]": "1caf0e5a-856e-4606-8578-8a000826129e",
+        "serviceContract()[2]": "28ad1044-a889-40f2-b01d-78dbd36c9bc9",
+        "serviceContract()[3]": "5138b620-b27d-4b3a-8f4e-7b097255dcd0",
+        "serviceContract()[4]": "83158e75-e81d-42c3-861c-fd4c92e2be5c",
+        "serviceContract()[5]": "cc53004e-266a-41cb-bcde-c632e9889f72",
+        "serviceContract()[6]": "d0364152-7f37-4a4d-89ce-f9e5f6f627d8",
+        "serviceContract()[7]": "cb319c47-8327-4d7e-8ce1-567bf70afdc9",
+        "serviceContract()[8]": "216d8359-a3ae-4f7c-8c90-447cd31e9f1e",
+        "serviceContract()[9]": "2a8583f6-4c6c-4ae1-84e3-f34213e52165",
+        "serviceContract()[10]": "d3e8a402-a7da-45cc-8c91-81be05dcb870",
+        "serviceContract()[11]": "991ba36c-2e14-43fe-b7b1-8fda18116c51",
+        "serviceContract()[12]": "d7349d17-f5da-4610-8b68-4c79cfa04629",
+        "serviceContract()[13]": "2addc226-0b6b-459a-b415-b78b18536d73",
+        "serviceContract()[14]": "bee7acda-c2a3-4da1-89f0-874d62ec2652",
+        "serviceContract()[15]": "6cbb9e45-bed3-4902-bed3-98513f0b4c73",
+        "serviceContract()[16]": "3cccaf0d-c02e-40be-9d03-928cf8775b76",
+        "serviceContract()[17]": "1bb014ec-2484-4d52-b21f-4bd6620fb388",
+        "serviceContract()[18]": "21bb6883-996a-4414-8a2b-b33b229209ea",
+        "serviceContract()[19]": "16215bdd-12e1-40f6-89dc-368b4c5986bf",
+        "serviceContract()[20]": "8a56625a-57cc-43c5-aede-7171882fb80b"
+      }
+    }
+  ]
+}

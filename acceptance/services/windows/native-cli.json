@@ -1,0 +1,162 @@
+[
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT\\distribution\\native.jar",
+      "doctor",
+      "--config",
+      "$PROJECT\\distribution\\services\\document\\service.json"
+    ],
+    "exit": 0,
+    "seconds": 1.75
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT\\distribution\\native.jar",
+      "explore",
+      "--config",
+      "$PROJECT\\distribution\\services\\document\\service.json",
+      "--seed",
+      "17",
+      "--max",
+      "10",
+      "--out",
+      "$PROJECT\\target\\own-cli\\document\\search"
+    ],
+    "exit": 10,
+    "seconds": 17.406
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT\\distribution\\native.jar",
+      "minimize",
+      "--config",
+      "$PROJECT\\distribution\\services\\document\\service.json",
+      "--case",
+      "$PROJECT\\target\\own-cli\\document\\search\\finding",
+      "--out",
+      "$PROJECT\\target\\own-cli\\document\\reduced"
+    ],
+    "exit": 0,
+    "seconds": 51.454
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT\\distribution\\native.jar",
+      "replay",
+      "--config",
+      "$PROJECT\\distribution\\services\\document\\service.json",
+      "--case",
+      "$PROJECT\\target\\own-cli\\document\\reduced",
+      "--mode",
+      "durable",
+      "--out",
+      "$PROJECT\\target\\own-cli\\document\\durable"
+    ],
+    "exit": 0,
+    "seconds": 9.671
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT\\distribution\\native.jar",
+      "export-junit",
+      "--config",
+      "$PROJECT\\distribution\\services\\document\\service.json",
+      "--case",
+      "$PROJECT\\target\\own-cli\\document\\reduced",
+      "--out",
+      "$PROJECT\\target\\own-cli\\document\\export"
+    ],
+    "exit": 0,
+    "seconds": 1.657
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT\\distribution\\native.jar",
+      "doctor",
+      "--config",
+      "$PROJECT\\distribution\\services\\catalog\\service.json"
+    ],
+    "exit": 0,
+    "seconds": 1.797
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT\\distribution\\native.jar",
+      "explore",
+      "--config",
+      "$PROJECT\\distribution\\services\\catalog\\service.json",
+      "--seed",
+      "17",
+      "--max",
+      "10",
+      "--out",
+      "$PROJECT\\target\\own-cli\\catalog\\search"
+    ],
+    "exit": 10,
+    "seconds": 19.141
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT\\distribution\\native.jar",
+      "minimize",
+      "--config",
+      "$PROJECT\\distribution\\services\\catalog\\service.json",
+      "--case",
+      "$PROJECT\\target\\own-cli\\catalog\\search\\finding",
+      "--out",
+      "$PROJECT\\target\\own-cli\\catalog\\reduced"
+    ],
+    "exit": 0,
+    "seconds": 18.047
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT\\distribution\\native.jar",
+      "replay",
+      "--config",
+      "$PROJECT\\distribution\\services\\catalog\\service.json",
+      "--case",
+      "$PROJECT\\target\\own-cli\\catalog\\reduced",
+      "--mode",
+      "durable",
+      "--out",
+      "$PROJECT\\target\\own-cli\\catalog\\durable"
+    ],
+    "exit": 0,
+    "seconds": 6.281
+  },
+  {
+    "command": [
+      "java",
+      "-jar",
+      "$PROJECT\\distribution\\native.jar",
+      "export-junit",
+      "--config",
+      "$PROJECT\\distribution\\services\\catalog\\service.json",
+      "--case",
+      "$PROJECT\\target\\own-cli\\catalog\\reduced",
+      "--out",
+      "$PROJECT\\target\\own-cli\\catalog\\export"
+    ],
+    "exit": 0,
+    "seconds": 1.797
+  }
+]

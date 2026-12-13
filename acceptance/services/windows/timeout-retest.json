@@ -1,0 +1,18 @@
+{
+  "previousJob": {
+    "cpuIndices": [
+      0,
+      1
+    ],
+    "jobMemoryLimitBytes": 4294967296,
+    "peakJobCommitBytes": 1109979136,
+    "seconds": 54.531,
+    "timeout": false,
+    "exit": 1
+  },
+  "fixCommit": "60e5c4d",
+  "newEvidence": [
+    "stalled-resource.json",
+    "stalled.json"
+  ]
+}

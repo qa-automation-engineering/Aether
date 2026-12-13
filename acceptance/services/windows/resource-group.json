@@ -1,0 +1,11 @@
+{
+  "cpuIndices": [
+    0,
+    1
+  ],
+  "jobMemoryLimitBytes": 4294967296,
+  "peakJobCommitBytes": 1152372736,
+  "seconds": 619.422,
+  "timeout": false,
+  "exit": 0
+}

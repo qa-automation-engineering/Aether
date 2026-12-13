@@ -1,0 +1,1917 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "runtime": "4931b9529531f4c0c725034eeee5c77482018c4c14af78057f79c4ef60c66a04",
+  "files": {
+    ".mvn/wrapper/maven-wrapper.properties": "9e702bcd7e68ba1cace0a3382a7082e6e1e1b321688a7a3fbf4d5ae7eb0af533",
+    "README.md": "6335960204016ceb548d3de618d2bbffe209fab5a66caa89fc3cf64c544c4549",
+    "case/events.jsonl": "2125e2ac212215c4c0600decbb966cba8d377d4e4ad8f7bc91ff7e13e251ba7c",
+    "case/evidence.json": "62ee096448f5cab6c484d5178f2e0f8d4d7fbba6a41ee1353f1968ca3b480b9e",
+    "case/manifest.json": "b34c2932b70ad60608a68ad5f1e3362a0b56cc5cd571a1f6c2ae65e961266240",
+    "case/recipe.json": "3276c1b9a8af715ee587ae5a076b5afd4789a65d685f80168206ccf10585e1e0",
+    "case/result.json": "0b290ef5245eb2e5a154b02693f30c223de1946ce85c456f339206938f6b15c1",
+    "fixture/adapter.jar": "d71f17cabee09c599bbab0e71dc2fa1b29d730d6d89ee5298f658fd078918777",
+    "fixture/baseline.jar": "bc65df402ff7cc8f0457138b2741cecab85ae0a963d1927598d4e3c3817e8d5f",
+    "fixture/durable.jar": "a889e2eab164c2715de68fd78b6e0a9f76f902ad9bf43e27c5a2f2e67c5c1d95",
+    "fixture/service.json": "ce53f81f9aff2926854fa83a061c6999f0e98119430733159a3dd4dd66c5c152",
+    "lib/aether.jar": "4931b9529531f4c0c725034eeee5c77482018c4c14af78057f79c4ef60c66a04",
+    "mvnw": "cae96cef89ebea3531221f4ae17c23cf8edf67d00eae8306d4186ae1bbed4d02",
+    "mvnw.cmd": "46eedb8419bd14fe70d5bb2916d7b6f51806e51b39d5b76a42610384ca929c1c",
+    "pom.xml": "7a98181a61eeee280b4f9de0bba726bed64327194a5a86adf5caa757e3a4ab71",
+    "src/test/java/ServiceRegressionTest.java": "1b70895ab6173b43be7ce0d625ee9055a5cd510bb50b96ba53cf2845fd792141"
+  },
+  "postgres": true,
+  "series": [
+    {
+      "phase": "baseline",
+      "process": {
+        "command": [
+          "mvnw.cmd",
+          "-B",
+          "-ntp",
+          "-o",
+          "verify",
+          "-Daether.mode=baseline",
+          "-Daether.repeats=20"
+        ],
+        "exit": 1,
+        "seconds": 214.312
+      },
+      "suite": {
+        "tests": "20",
+        "errors": "0",
+        "failures": "20",
+        "skipped": "0"
+      },
+      "runs": [
+        {
+          "runId": "144ebffc-907a-4302-9277-14e39b2fbd61",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "5508",
+                "actual": "2508",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "18f5bbcd-bb15-4e6b-8457-daa931fa9d06",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "12912",
+                "actual": "22704",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "190c6415-619e-47eb-bfad-c93bc432c7fc",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "6260",
+                "actual": "10640",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "1ab8ce46-68e5-426f-ad4e-446bec3494cc",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "2220",
+                "actual": "4252",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "1fbde490-7374-4620-8c6b-acb59b037966",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "25148",
+                "actual": "26440",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "45771860-fc7b-440a-a541-4f89d1a246f4",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "7372",
+                "actual": "24608",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "47c85db3-c571-4918-a1b7-42b37aaa3370",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "13468",
+                "actual": "16224",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "49eff680-8584-4556-b4c7-0e83c136c5b1",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "988",
+                "actual": "18416",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "4e480c05-9a8c-46c7-be82-f40953c436ee",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "22992",
+                "actual": "7572",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "4ec025fc-d766-4ae8-8e78-244f1a3735fd",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "6696",
+                "actual": "11920",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "7211250f-37e7-4a5e-8e99-10d9e1dc8e95",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "23776",
+                "actual": "13540",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "812e0412-61f7-4a7a-a41e-7a8a22405942",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "4256",
+                "actual": "7640",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "9dae7fc5-f823-462d-99a1-02436a4dacba",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "23964",
+                "actual": "24656",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "adf170de-ecea-41d8-94f3-067fd912e8b9",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "14600",
+                "actual": "7724",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "af5abb48-234d-473c-90fe-2ff606dce831",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "14572",
+                "actual": "18964",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "ca338831-8dac-4822-8c0c-97d08e230ca6",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "2860",
+                "actual": "8108",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "e06823e0-ac01-4c2b-a2b9-a7c1734a9be2",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "4280",
+                "actual": "13496",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "f38b8af9-e02a-446f-9f14-1a518aff3f6e",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "17396",
+                "actual": "4868",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "fba5aba6-b261-42ed-88e0-84b2f257cb78",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "22200",
+                "actual": "14680",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "ffa8a612-82d4-4967-9c18-506cd4399543",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "VIOLATED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "6928",
+                "actual": "13892",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Draft",
+                "outcome": "VIOLATED"
+              }
+            }
+          ],
+          "detail": ""
+        }
+      ],
+      "testcaseRunIds": {
+        "serviceContract()[1]": "4e480c05-9a8c-46c7-be82-f40953c436ee",
+        "serviceContract()[2]": "45771860-fc7b-440a-a541-4f89d1a246f4",
+        "serviceContract()[3]": "e06823e0-ac01-4c2b-a2b9-a7c1734a9be2",
+        "serviceContract()[4]": "ffa8a612-82d4-4967-9c18-506cd4399543",
+        "serviceContract()[5]": "812e0412-61f7-4a7a-a41e-7a8a22405942",
+        "serviceContract()[6]": "7211250f-37e7-4a5e-8e99-10d9e1dc8e95",
+        "serviceContract()[7]": "47c85db3-c571-4918-a1b7-42b37aaa3370",
+        "serviceContract()[8]": "4ec025fc-d766-4ae8-8e78-244f1a3735fd",
+        "serviceContract()[9]": "144ebffc-907a-4302-9277-14e39b2fbd61",
+        "serviceContract()[10]": "9dae7fc5-f823-462d-99a1-02436a4dacba",
+        "serviceContract()[11]": "fba5aba6-b261-42ed-88e0-84b2f257cb78",
+        "serviceContract()[12]": "1fbde490-7374-4620-8c6b-acb59b037966",
+        "serviceContract()[13]": "ca338831-8dac-4822-8c0c-97d08e230ca6",
+        "serviceContract()[14]": "49eff680-8584-4556-b4c7-0e83c136c5b1",
+        "serviceContract()[15]": "18f5bbcd-bb15-4e6b-8457-daa931fa9d06",
+        "serviceContract()[16]": "1ab8ce46-68e5-426f-ad4e-446bec3494cc",
+        "serviceContract()[17]": "af5abb48-234d-473c-90fe-2ff606dce831",
+        "serviceContract()[18]": "f38b8af9-e02a-446f-9f14-1a518aff3f6e",
+        "serviceContract()[19]": "adf170de-ecea-41d8-94f3-067fd912e8b9",
+        "serviceContract()[20]": "190c6415-619e-47eb-bfad-c93bc432c7fc"
+      }
+    },
+    {
+      "phase": "durable",
+      "process": {
+        "command": [
+          "mvnw.cmd",
+          "-B",
+          "-ntp",
+          "-o",
+          "verify",
+          "-Daether.mode=durable",
+          "-Daether.repeats=20"
+        ],
+        "exit": 0,
+        "seconds": 215.594
+      },
+      "suite": {
+        "tests": "20",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0"
+      },
+      "runs": [
+        {
+          "runId": "0bc14ebe-f628-4ecc-ba7a-2dbdd404cd2c",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "17204",
+                "actual": "20992",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "168af839-0cc1-4a0f-b4ae-e15afe449e56",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "26152",
+                "actual": "6556",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "4afb9fa4-a0a2-4dad-b3be-7db76fcae5b6",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "7800",
+                "actual": "3536",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "61f7ec75-2be3-4913-9e9d-27c0247d012f",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "5576",
+                "actual": "16528",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "64d093c3-0f21-44c7-8cf8-7d55e1ff2633",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "27144",
+                "actual": "5724",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "6b94cfb7-42b4-4fdb-b008-286e70cc9ac7",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "8668",
+                "actual": "22040",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "7666c5b5-9c67-42ca-a695-d0298eef4d8b",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "8852",
+                "actual": "10784",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "8bcb4f9b-6cc5-407f-9613-7ac280d39334",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "12332",
+                "actual": "1008",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "8c5a7832-08ac-45fe-a7e2-1454694c8d54",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "12608",
+                "actual": "21604",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "9e0e8f67-6444-4b9f-90bd-28ec7ac98fcf",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "6244",
+                "actual": "9428",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "ad3b669e-8187-490e-912b-d0640b1dc6ad",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "27528",
+                "actual": "15520",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "b66dd673-34bf-4cf9-bcfe-2d31fe8c8e2c",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "6972",
+                "actual": "11824",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "bb1b312a-461e-4769-887d-90e1ac823c82",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "2604",
+                "actual": "26720",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "c1e5a19d-da6b-4c8c-90f3-f08d7902a2c1",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "11404",
+                "actual": "26960",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "c8fea0e2-b45c-434d-b597-b708b512a8f1",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "25072",
+                "actual": "23876",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "c97e47bf-82fb-469e-b733-d0792a92fd34",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "16044",
+                "actual": "17532",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "c98bb5f6-d2df-47d7-96f3-24949782253c",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "1980",
+                "actual": "11228",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "d5b13475-b672-48c0-a15a-ac5f959a71f8",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "8148",
+                "actual": "17484",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "d9cda889-6f87-403b-b143-bee6472c0bbd",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "12900",
+                "actual": "26912",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        },
+        {
+          "runId": "e74076cb-0de4-4da0-a64d-0d80743cc17a",
+          "rule": "published-title-survives-restart",
+          "execution": "COMPLETED",
+          "verdict": "SATISFIED",
+          "events": [
+            {
+              "ordinal": 1,
+              "action": "publish",
+              "observed": {
+                "phase": "acknowledged",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 2,
+              "action": "replace",
+              "observed": {
+                "phase": "process-replaced",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "2772",
+                "actual": "26144",
+                "outcome": "PENDING"
+              }
+            },
+            {
+              "ordinal": 3,
+              "action": "read",
+              "observed": {
+                "phase": "read-back",
+                "object": "1",
+                "logicalObject": "1",
+                "expected": "Published",
+                "actual": "Published",
+                "outcome": "SATISFIED"
+              }
+            }
+          ],
+          "detail": ""
+        }
+      ],
+      "testcaseRunIds": {
+        "serviceContract()[1]": "61f7ec75-2be3-4913-9e9d-27c0247d012f",
+        "serviceContract()[2]": "7666c5b5-9c67-42ca-a695-d0298eef4d8b",
+        "serviceContract()[3]": "e74076cb-0de4-4da0-a64d-0d80743cc17a",
+        "serviceContract()[4]": "8c5a7832-08ac-45fe-a7e2-1454694c8d54",
+        "serviceContract()[5]": "168af839-0cc1-4a0f-b4ae-e15afe449e56",
+        "serviceContract()[6]": "0bc14ebe-f628-4ecc-ba7a-2dbdd404cd2c",
+        "serviceContract()[7]": "c8fea0e2-b45c-434d-b597-b708b512a8f1",
+        "serviceContract()[8]": "c98bb5f6-d2df-47d7-96f3-24949782253c",
+        "serviceContract()[9]": "9e0e8f67-6444-4b9f-90bd-28ec7ac98fcf",
+        "serviceContract()[10]": "d5b13475-b672-48c0-a15a-ac5f959a71f8",
+        "serviceContract()[11]": "bb1b312a-461e-4769-887d-90e1ac823c82",
+        "serviceContract()[12]": "c1e5a19d-da6b-4c8c-90f3-f08d7902a2c1",
+        "serviceContract()[13]": "64d093c3-0f21-44c7-8cf8-7d55e1ff2633",
+        "serviceContract()[14]": "ad3b669e-8187-490e-912b-d0640b1dc6ad",
+        "serviceContract()[15]": "d9cda889-6f87-403b-b143-bee6472c0bbd",
+        "serviceContract()[16]": "4afb9fa4-a0a2-4dad-b3be-7db76fcae5b6",
+        "serviceContract()[17]": "b66dd673-34bf-4cf9-bcfe-2d31fe8c8e2c",
+        "serviceContract()[18]": "8bcb4f9b-6cc5-407f-9613-7ac280d39334",
+        "serviceContract()[19]": "6b94cfb7-42b4-4fdb-b008-286e70cc9ac7",
+        "serviceContract()[20]": "c97e47bf-82fb-469e-b733-d0792a92fd34"
+      }
+    }
+  ]
+}
