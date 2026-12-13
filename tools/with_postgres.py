@@ -34,8 +34,9 @@ def run(bin_dir, command, root=None, log_file=None):
             subprocess.run([pg_ctl,"-D",str(folder/"data"),"-m","fast","-w","stop"],check=True)
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--cluster-parent",type=Path,help="Existing directory for isolated, automatically removed database clusters.")
     p.add_argument("--log-file",type=Path,help="Retain this isolated server's diagnostic log at a new path.")
     p.add_argument("pg_bin",type=Path)
     p.add_argument("command",nargs=argparse.REMAINDER)
     a=p.parse_args()
-    raise SystemExit(run(a.pg_bin.resolve(),a.command,log_file=a.log_file))
+    raise SystemExit(run(a.pg_bin.resolve(),a.command,root=a.cluster_parent,log_file=a.log_file))

@@ -102,7 +102,7 @@ jobs:
           cache: maven
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.11.9'
       - uses: actions/download-artifact@v4
         with:
           name: portable-service-tests
@@ -110,15 +110,20 @@ jobs:
       - name: Clean PostgreSQL build on Windows
         shell: pwsh
         run: |
+          $clusterParent = Join-Path $env:RUNNER_TEMP 'aether-clusters'
+          New-Item -ItemType Directory -Path $clusterParent -ErrorAction Stop | Out-Null
+          # initdb starts PostgreSQL with a restricted Windows token on elevated CI workers.
+          & icacls.exe $clusterParent /grant '*S-1-5-32-545:(OI)(CI)M'
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
           python tools/fetch_test_postgres.py pg16
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
-          python tools/with_postgres.py pg16/bin "$PWD/mvnw.cmd" -B -ntp verify
+          python tools/with_postgres.py --cluster-parent "$clusterParent" pg16/bin "$PWD/mvnw.cmd" -B -ntp verify
           exit $LASTEXITCODE
       - name: Replay 80 independent service fixtures
         shell: pwsh
         run: |
           foreach ($app in 'catalog','document') {
-            python tools/with_postgres.py pg16/bin python tools/verify_services.py repeat "transferred/$app/export" "target/$app-series" --count 20 --maven "$PWD/mvnw.cmd"
+            python tools/with_postgres.py --cluster-parent "$env:RUNNER_TEMP/aether-clusters" pg16/bin python tools/verify_services.py repeat "transferred/$app/export" "target/$app-series" --count 20 --maven "$PWD/mvnw.cmd"
             if ($LASTEXITCODE) { exit $LASTEXITCODE }
           }
       - uses: actions/upload-artifact@v4
